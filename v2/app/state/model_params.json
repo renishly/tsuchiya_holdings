@@ -893,7 +893,7 @@
   "approved_at": "2026-10-30T08:22:58+09:00"
  },
  "md": {
-  "fitted": "2026-11-22T08:34:42+09:00",
+  "fitted": "2026-11-29T08:58:33+09:00",
   "tsuchiya_revenue": 31456837000.0,
   "standing_approval": {
    "date": "2026-10-30",
@@ -954,7 +954,7 @@
   }
  },
  "pending": {
-  "version": "2026-11-22-n284",
+  "version": "2026-11-29-n284",
   "status": "pending approval",
   "m1": {
    "year_effects": {
@@ -1068,7 +1068,7 @@
      "months": 8,
      "mean_ic": 0.1367,
      "t": 2.48,
-     "top_minus_bottom": 0.0792,
+     "top_minus_bottom": 0.0798,
      "hit_rate": 0.49,
      "median_abs_error": 0.291
     },
@@ -1076,7 +1076,7 @@
      "months": 7,
      "mean_ic": 0.0702,
      "t": 0.71,
-     "top_minus_bottom": 0.0261,
+     "top_minus_bottom": 0.0268,
      "hit_rate": 0.488,
      "median_abs_error": 0.191
     },
@@ -1084,7 +1084,7 @@
      "months": 9,
      "mean_ic": 0.0232,
      "t": 0.67,
-     "top_minus_bottom": -0.0112,
+     "top_minus_bottom": -0.0107,
      "hit_rate": 0.474,
      "median_abs_error": 0.369
     },
@@ -1108,7 +1108,7 @@
      "months": 7,
      "mean_ic": -0.019,
      "t": -0.23,
-     "top_minus_bottom": 0.0932,
+     "top_minus_bottom": 0.0921,
      "hit_rate": 0.455,
      "median_abs_error": 0.384
     },
@@ -1126,7 +1126,7 @@
      "months": 91,
      "mean_ic": 0.1465,
      "t": 5.28,
-     "top_minus_bottom": 0.1146,
+     "top_minus_bottom": 0.1149,
      "hit_rate": 0.513,
      "median_abs_error": 0.268
     },
@@ -1134,7 +1134,7 @@
      "months": 76,
      "mean_ic": 0.0336,
      "t": 0.64,
-     "top_minus_bottom": -0.0039,
+     "top_minus_bottom": -0.0037,
      "hit_rate": 0.484,
      "median_abs_error": 0.195
     },
@@ -1142,7 +1142,7 @@
      "months": 109,
      "mean_ic": 0.0086,
      "t": 0.27,
-     "top_minus_bottom": -0.0465,
+     "top_minus_bottom": -0.0463,
      "hit_rate": 0.463,
      "median_abs_error": 0.37
     },
@@ -1150,7 +1150,7 @@
      "months": 109,
      "mean_ic": 0.1492,
      "t": 4.99,
-     "top_minus_bottom": 0.118,
+     "top_minus_bottom": 0.1182,
      "hit_rate": 0.53,
      "median_abs_error": 0.34
     },
@@ -1158,7 +1158,7 @@
      "months": 76,
      "mean_ic": 0.1872,
      "t": 5.2,
-     "top_minus_bottom": 0.1989,
+     "top_minus_bottom": 0.199,
      "hit_rate": 0.539,
      "median_abs_error": 0.499
     },
@@ -1166,7 +1166,7 @@
      "months": 76,
      "mean_ic": -0.0302,
      "t": -0.56,
-     "top_minus_bottom": -0.0592,
+     "top_minus_bottom": -0.0593,
      "hit_rate": 0.461,
      "median_abs_error": 0.353
     },
@@ -1226,7 +1226,7 @@
     "year_effect": "2026"
    }
   },
-  "created": "2026-11-22T08:34:46+09:00",
+  "created": "2026-11-29T08:58:38+09:00",
   "screen": {
    "1419": {
     "share": 0.706,
@@ -1842,6 +1842,6 @@
    "rows": 284,
    "companies": 32
   },
-  "summary": "**Research run 2026-11-22-n284 (pending approval AR-20261122-01)**\n\n**Universe & panel** — 32 companies pass the ≥50% residential revenue screen (土屋ホールディングス 1840 at 100%). Panel: 284 company‑years.\n\n**M1 equations** — P/B: log P/B = 6.40·ROE − 0.30·growth + 0.02·log revenue (scale 0.36, n=284). EV/EBITDA: log(EV/3yr avg EBITDA) = −3.80·margin + 0.46·growth − 0.06·log revenue (scale 0.46, n=241). Year effects included; robust regression.\n\n**Tsuchiya fitted multiples (2026 year effect)** — P/B 0.48 (0.31–0.77). EV/EBITDA 13.6 (7.5–24.7). Inputs: ROE 0.97%, growth −3.2%, margin 0.4%.\n\n**Backtest (annual, 9‑month horizon, 2016‑10 to 2025‑11, non‑overlapping years)** — Accepted (mean IC>0, t≥2): M1 P/B (IC 0.14, t 2.48), P/E peers trailing (IC 0.14, t 2.64), M1 EV/EBITDA (IC 0.18, t 3.85). Not accepted: P/B own history (t 0.71), P/B peers (t 0.67), EV/EBITDA own history (t −0.23), EV/EBITDA peers (t 1.77). Monthly reference shows stronger t‑stats but uses overlapping windows.\n\n**Proposed weights** — M1 P/B 22.2%, P/E 22.7%, M1 EV/EBITDA 26.6%; the four rejected methods each receive 7.1% (½ equal + ½ by accepted IC).\n\n**Key weaknesses** — Small panel (32 names); annual backtest has only 7‑9 non‑overlapping observations per method; four of seven methods fail the t≥2 threshold; live P/E and EV/EBITDA use forward figures while their backtest uses trailing (no point‑in‑time forecast history); survivorship bias from missing prices of delisted firms; wide fitted ranges for Tsuchiya.\n\n(Code check: 2 number(s) not found in the results and not verified: 20261122, 1840)"
+  "summary": "Panel: 284 observations across 32 housebuilders (Tsuchiya 1840 土屋ホールディングス in universe, 100% residential share). M1 P/B: ROE 6.40, growth −0.30, log revenue 0.02 (scale 0.36, n=284). M1 EV/EBITDA: margin −3.80, growth 0.46, log revenue −0.06 (scale 0.46, n=241). Tsuchiya fitted: P/B 0.48 (0.31–0.77), EV/EBITDA 13.6 (7.5–24.7), year effect 2026.\n\nAnnual backtest (9-mo hold, 2016–2025): three methods accepted (mean IC>0, t≥2) — M1 EV/EBITDA (IC 0.18, t=3.85), M1 P/B (IC 0.14, t=2.48), P/E peers trailing (IC 0.14, t=2.64). Four rejected: P/B own history (t=0.71), P/B peers (t=0.67), EV/EBITDA own history (t=−0.23), EV/EBITDA peers (t=1.77).\n\nProposed weights: M1 EV/EBITDA 26.6%, P/E 22.7%, M1 P/B 22.2%, each other method 7.1%. Live P/E and EV/EBITDA use forward figures; backtest uses trailing (no point-in-time forecast history). Universe small (32 names); survivorship bias from missing delisted prices; half the methods failed acceptance.\n\n(Code check: 1 number(s) not found in the results and not verified: 1840)"
  }
 }

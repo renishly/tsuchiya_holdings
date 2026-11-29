@@ -72,3 +72,10 @@ Approve by writing `APPROVE <id>` (or `REJECT <id>`) on its own line in state/ap
 - reason: Research run: see reports/backtest_latest.html for the backtest, the M1 fit and the proposed weights.
 - requested: 2026-11-22T08:34:46+09:00 (run R-20261122-083410)
 
+## AR-20261129-01 — Use the new M1 coefficients and method weights in the daily valuation
+- kind: model_params
+- target: state/model_params.json
+- params: {"version": "2026-11-29-n284"}
+- reason: Research run: see reports/backtest_latest.html for the backtest, the M1 fit and the proposed weights.
+- requested: 2026-11-29T08:58:38+09:00 (run R-20261129-085807)
+
