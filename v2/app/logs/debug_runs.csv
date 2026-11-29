@@ -127,3 +127,5 @@ R-20261129-010943,2026-11-29T01:11:59+09:00,scheduled,no,,,0,0,0,,baseline,"stea
 R-20261129-010943,2026-11-29T01:11:59+09:00,scheduled,no,,,0,0,0,,research,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
 R-20261129-085807,2026-11-29T08:59:13+09:00,research,no,,,2,6284,1083,nvidia/nemotron-3-ultra-550b-a55b:free,baseline,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
 R-20261129-085807,2026-11-29T08:59:13+09:00,research,no,,,2,6284,1083,nvidia/nemotron-3-ultra-550b-a55b:free,research,research,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
+R-20261129-110222,2026-11-29T11:03:57+09:00,scheduled,no,,,0,0,0,,baseline,"steady, run P9",no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
+R-20261129-110222,2026-11-29T11:03:57+09:00,scheduled,no,,,0,0,0,,research,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
