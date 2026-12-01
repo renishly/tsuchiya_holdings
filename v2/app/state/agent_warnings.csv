@@ -508,11 +508,11 @@ W00506,2026-11-30T01:15:11+09:00,unresolved,"REINFOLIB_API_KEY not set: no land-
 W00507,2026-11-30T01:15:11+09:00,unresolved,No quarterly orders for this fiscal year yet.,Baseline Metrics,dbd297ed19c25fa6d81a,https://www.tsuchiya.co.jp/ir/news/,open
 W00508,2026-11-30T01:15:11+09:00,unresolved,Logged only: coefficient 0 (A53). Export to 2026-10-01; computed in the marketing data.,Baseline Metrics,fec776ee9cb56f95e005,https://trends.google.com/,open
 W00509,2026-11-30T01:15:11+09:00,unresolved,Inputs missing.,Baseline Metrics,4ff9ecc3ead9a99e57e2,https://www.tsuchiya.co.jp/ir/news/,open
-W00510,2026-12-01T05:13:33+09:00,unresolved,Forecast EPS missing.,Baseline Metrics,d649c9d0eadba62fd445,https://www.tsuchiya.co.jp/ir/news/,open
-W00511,2026-12-01T05:13:33+09:00,unresolved,Forecast DPS or price missing.,Baseline Metrics,f87f4e15156b1cce293d,https://www.tsuchiya.co.jp/ir/news/,open
+W00510,2026-12-01T18:56:11+09:00,unresolved,Forecast EPS missing.,Baseline Metrics,d649c9d0eadba62fd445,https://www.tsuchiya.co.jp/ir/news/,open
+W00511,2026-12-01T18:56:11+09:00,unresolved,Forecast DPS or price missing.,Baseline Metrics,f87f4e15156b1cce293d,https://www.tsuchiya.co.jp/ir/news/,open
 W00512,2026-12-01T05:13:33+09:00,unresolved,Forecast OP or D&A missing.,Baseline Metrics,8fe7c52d66e861d42dc7,https://www.tsuchiya.co.jp/ir/news/,open
 W00513,2026-12-01T05:13:53+09:00,unresolved,Target P/E or forecast EPS missing.,Baseline Metrics,d97352f276da73aa9378,https://www.tsuchiya.co.jp/ir/news/,open
-W00514,2026-12-01T05:13:53+09:00,unresolved,Target price by P/E not available.,Baseline Metrics,611ff6e3ac579677f51d,https://www.tsuchiya.co.jp/ir/news/,open
+W00514,2026-12-01T18:56:28+09:00,unresolved,Target price by P/E not available.,Baseline Metrics,611ff6e3ac579677f51d,https://www.tsuchiya.co.jp/ir/news/,open
 W00515,2026-12-01T05:13:53+09:00,unresolved,"Inputs missing (target multiple, forward EBITDA, net debt or shares).",Baseline Metrics,5c1700f582b554f1043f,https://disclosure2.edinet-fsa.go.jp/,open
 W00516,2026-12-01T05:13:53+09:00,unresolved,Forecast operating profit or depreciation missing.,Baseline Metrics,725877bd242c04668fc3,https://www.tsuchiya.co.jp/ir/news/,open
 W00517,2026-12-01T05:13:54+09:00,unresolved,"guidance date unknown. Coefficient 0 yen per 1% (rejected: unexpected sign, |t| = 1.06 < 2).",Baseline Metrics,367d8b938d56c7a6e167,https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001,open
@@ -533,4 +533,4 @@ W00531,2026-10-09T12:57:09+09:00,unresolved,Wayback Machine has no 200 snapshot 
 W00532,2026-10-09T12:58:08+09:00,unresolved,Wayback Machine has no 200 snapshot of this page in 2022.,Alternative Data,3f689113a201a3456529,https://web.archive.org/web/2022*/https://tsuchiyafudosan.jp/service,open
 W00533,2026-10-09T13:00:45+09:00,unresolved,Wayback Machine has no 200 snapshot of this page in 2021.,Alternative Data,902ba184c87fa57350d2,https://web.archive.org/web/2021*/https://tsuchiyafudosan.jp/store,open
 W00534,2026-10-09T13:01:38+09:00,unresolved,Wayback Machine has no 200 snapshot of this page in 2022.,Alternative Data,3268b08a41d21bdea054,https://web.archive.org/web/2022*/https://tsuchiyafudosan.jp/store,open
-W00535,2026-12-01T05:14:56+09:00,pending approval,AR-20261129-01: model_params,,,,open
+W00535,2026-12-01T19:00:31+09:00,pending approval,AR-20261129-01: model_params,,,,open
