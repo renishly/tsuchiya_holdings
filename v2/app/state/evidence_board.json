@@ -2211,35 +2211,35 @@
  "last_check": "2026-12-02T20:21:07+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-02T20:19:32+09:00",
+   "checked": "2026-12-03T01:48:55+09:00",
    "error": null,
    "seen": 10,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-02T20:19:36+09:00",
+   "checked": "2026-12-03T01:49:00+09:00",
    "error": null,
    "seen": 12,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-02T20:19:37+09:00",
+   "checked": "2026-12-03T01:49:00+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-02T20:19:37+09:00",
+   "checked": "2026-12-03T01:49:02+09:00",
    "error": null,
    "seen": 1,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-02T20:19:37+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-02T20:20:28+09:00",
+   "checked": "2026-12-03T01:49:56+09:00",
    "error": "429: server busy or error",
    "seen": 16,
    "added": 8,
