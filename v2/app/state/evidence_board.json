@@ -2186,40 +2186,60 @@
    "topic": "housing policy and finance",
    "excerpt": "【フラット35】借入金利 2026年12月: 最も多い金利 年3.850%（範囲 年3.850%〜年5.770%、融資率9割以下・21〜35年）",
    "first_seen": "2026-12-01T18:56:33+09:00"
+  },
+  "E-c69faff5": {
+   "id": "E-c69faff5",
+   "date": "2026-12-02",
+   "ticker": "",
+   "title": "貸出約定平均金利（10月）",
+   "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-02T20:19:32+09:00"
+  },
+  "E-5573e333": {
+   "id": "E-5573e333",
+   "date": "2026-12-02",
+   "ticker": "1911",
+   "title": "住友林業株式会社: 臨時報告書",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL9Z",
+   "source": "EDINET (universe companies)",
+   "topic": "company and peers",
+   "first_seen": "2026-12-02T20:19:37+09:00"
   }
  },
- "last_check": "2026-12-01T18:59:02+09:00",
+ "last_check": "2026-12-02T20:21:07+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-01T18:56:29+09:00",
+   "checked": "2026-12-02T20:19:32+09:00",
    "error": null,
-   "seen": 9,
-   "added": 0,
-   "added_at": "2026-12-01T05:14:01+09:00"
+   "seen": 10,
+   "added": 1,
+   "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-01T18:56:33+09:00",
+   "checked": "2026-12-02T20:19:36+09:00",
    "error": null,
    "seen": 12,
-   "added": 4,
+   "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-01T18:56:33+09:00",
+   "checked": "2026-12-02T20:19:37+09:00",
    "error": null,
    "seen": 1,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-01T18:56:35+09:00",
+   "checked": "2026-12-02T20:19:37+09:00",
    "error": null,
-   "seen": 2,
-   "added": 0,
-   "added_at": "2026-12-01T05:14:04+09:00"
+   "seen": 1,
+   "added": 1,
+   "added_at": "2026-12-02T20:19:37+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-01T18:57:28+09:00",
+   "checked": "2026-12-02T20:20:28+09:00",
    "error": "429: server busy or error",
    "seen": 16,
    "added": 8,

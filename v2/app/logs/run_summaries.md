@@ -77,3 +77,45 @@ Model calls: 14; tokens in/out: 25159/5215; models: nvidia/nemotron-3-ultra-550b
 
 ### Next planned
 steady
+
+## R-20261202-201825 — scheduled
+
+- Start / end (JST): 2026-12-02T20:18:25+09:00 / 2026-12-02T20:21:52+09:00
+- Iterations: 25; web requests by domain: {"www.tsuchiya.co.jp": 4, "irbank.net": 4, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 3, "www.grandy.co.jp": 2, "www.stat-search.boj.or.jp": 1, "api.edinet-fsa.go.jp": 2, "www.tsuchiyahome.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: ['filings'].
+Review events: daily check (first run after the TSE close today); md debate: 2 new item(s), 0 flagged, stopped gate 1 (scouts flagged nothing); Debate Signal ¥0 (live mode)
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 60, "changed": 0, "conflicts": 0, "total": 2681}, "filings": {"new": []}, "marketing": {"filings": {"values": 83, "gaps": ["土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31", "土屋ホールディングス FY ending 2017-10-31: o
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Review: Daily check completed; no valuation output moved >3% since last review.
+
+Peer タマホーム (1419) price fell 4.6% (2,178 → 2,079), dragging its forward P/E from 15.78 to 15.07 and EV/EBITDA from 9.19 to 8.73. This pushed 1840's target P/E down 1.9% (11.11 → 10.90) and target EV/EBITDA down 1.3% (10.75 → 10.61), but average valuated price barely changed (−0.3% to ¥179.4). 1840's own price was flat (¥205 → ¥206). Forecast EPS remains zero; P/E-based prices not meaningful. MD debate signal ¥0, no flags. Nothing unresolved for the baseline.
+Model calls: 8; tokens in/out: 14309/2778; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 2681 rows total; 60 written this run
+- Alternative Data: 5586 rows total; 129 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261129-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady
