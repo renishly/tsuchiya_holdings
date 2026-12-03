@@ -1,0 +1,254 @@
+[
+  {
+    "id": "J01",
+    "company": "Housebuilder A",
+    "revenue_last_year_jpy_bn": 14.29,
+    "operating_profit_last_year_jpy_bn": 1.15,
+    "operating_margin_last_year_pct": 8.06,
+    "operating_profit_two_years_ago_jpy_bn": 1.28,
+    "order_intake_growth_this_year_pct": 0.3
+  },
+  {
+    "id": "J02",
+    "company": "Housebuilder B",
+    "revenue_last_year_jpy_bn": 56.35,
+    "operating_profit_last_year_jpy_bn": 0.41,
+    "operating_margin_last_year_pct": 0.73,
+    "operating_profit_two_years_ago_jpy_bn": 1.43,
+    "order_intake_growth_this_year_pct": -12.2
+  },
+  {
+    "id": "J03",
+    "company": "Housebuilder C",
+    "revenue_last_year_jpy_bn": 13.56,
+    "operating_profit_last_year_jpy_bn": 1.28,
+    "operating_margin_last_year_pct": 9.42,
+    "operating_profit_two_years_ago_jpy_bn": 1.5,
+    "order_intake_growth_this_year_pct": -3.7
+  },
+  {
+    "id": "J04",
+    "company": "Housebuilder D",
+    "revenue_last_year_jpy_bn": 53.49,
+    "operating_profit_last_year_jpy_bn": 0.78,
+    "operating_margin_last_year_pct": 1.46,
+    "operating_profit_two_years_ago_jpy_bn": 0.41,
+    "order_intake_growth_this_year_pct": 14.2
+  },
+  {
+    "id": "J05",
+    "company": "Housebuilder E",
+    "revenue_last_year_jpy_bn": 43.96,
+    "operating_profit_last_year_jpy_bn": 2.72,
+    "operating_margin_last_year_pct": 6.18,
+    "operating_profit_two_years_ago_jpy_bn": null,
+    "order_intake_growth_this_year_pct": 5.3
+  },
+  {
+    "id": "J06",
+    "company": "Housebuilder F",
+    "revenue_last_year_jpy_bn": 218.09,
+    "operating_profit_last_year_jpy_bn": 11.0,
+    "operating_margin_last_year_pct": 5.04,
+    "operating_profit_two_years_ago_jpy_bn": 9.87,
+    "order_intake_growth_this_year_pct": 1.9
+  },
+  {
+    "id": "J07",
+    "company": "Housebuilder G",
+    "revenue_last_year_jpy_bn": 33.28,
+    "operating_profit_last_year_jpy_bn": 0.15,
+    "operating_margin_last_year_pct": 0.46,
+    "operating_profit_two_years_ago_jpy_bn": 0.39,
+    "order_intake_growth_this_year_pct": -2.6
+  },
+  {
+    "id": "J08",
+    "company": "Housebuilder H",
+    "revenue_last_year_jpy_bn": 34.72,
+    "operating_profit_last_year_jpy_bn": 0.15,
+    "operating_margin_last_year_pct": 0.43,
+    "operating_profit_two_years_ago_jpy_bn": 0.59,
+    "order_intake_growth_this_year_pct": -8.3
+  },
+  {
+    "id": "J09",
+    "company": "Housebuilder I",
+    "revenue_last_year_jpy_bn": 34.98,
+    "operating_profit_last_year_jpy_bn": 2.33,
+    "operating_margin_last_year_pct": 6.68,
+    "operating_profit_two_years_ago_jpy_bn": -1.27,
+    "order_intake_growth_this_year_pct": 3.2
+  },
+  {
+    "id": "J10",
+    "company": "Housebuilder J",
+    "revenue_last_year_jpy_bn": 256.06,
+    "operating_profit_last_year_jpy_bn": 13.26,
+    "operating_margin_last_year_pct": 5.18,
+    "operating_profit_two_years_ago_jpy_bn": 11.89,
+    "order_intake_growth_this_year_pct": -13.9
+  },
+  {
+    "id": "J11",
+    "company": "Housebuilder K",
+    "revenue_last_year_jpy_bn": 47.02,
+    "operating_profit_last_year_jpy_bn": 1.96,
+    "operating_margin_last_year_pct": 4.17,
+    "operating_profit_two_years_ago_jpy_bn": 2.14,
+    "order_intake_growth_this_year_pct": 11.6
+  },
+  {
+    "id": "J12",
+    "company": "Housebuilder L",
+    "revenue_last_year_jpy_bn": 25.02,
+    "operating_profit_last_year_jpy_bn": -0.51,
+    "operating_margin_last_year_pct": -2.04,
+    "operating_profit_two_years_ago_jpy_bn": 0.06,
+    "order_intake_growth_this_year_pct": 13.6
+  },
+  {
+    "id": "J13",
+    "company": "Housebuilder M",
+    "revenue_last_year_jpy_bn": 157.0,
+    "operating_profit_last_year_jpy_bn": 3.9,
+    "operating_margin_last_year_pct": 2.48,
+    "operating_profit_two_years_ago_jpy_bn": null,
+    "order_intake_growth_this_year_pct": 7.0
+  },
+  {
+    "id": "J14",
+    "company": "Housebuilder N",
+    "revenue_last_year_jpy_bn": 120.71,
+    "operating_profit_last_year_jpy_bn": 6.43,
+    "operating_margin_last_year_pct": 5.32,
+    "operating_profit_two_years_ago_jpy_bn": 5.95,
+    "order_intake_growth_this_year_pct": 34.1
+  },
+  {
+    "id": "J15",
+    "company": "Housebuilder O",
+    "revenue_last_year_jpy_bn": 200.82,
+    "operating_profit_last_year_jpy_bn": 4.11,
+    "operating_margin_last_year_pct": 2.05,
+    "operating_profit_two_years_ago_jpy_bn": 12.59,
+    "order_intake_growth_this_year_pct": 3.4
+  },
+  {
+    "id": "J16",
+    "company": "Housebuilder P",
+    "revenue_last_year_jpy_bn": 209.21,
+    "operating_profit_last_year_jpy_bn": 9.87,
+    "operating_margin_last_year_pct": 4.72,
+    "operating_profit_two_years_ago_jpy_bn": 7.37,
+    "order_intake_growth_this_year_pct": 23.3
+  },
+  {
+    "id": "J17",
+    "company": "Housebuilder Q",
+    "revenue_last_year_jpy_bn": 53.96,
+    "operating_profit_last_year_jpy_bn": 1.21,
+    "operating_margin_last_year_pct": 2.25,
+    "operating_profit_two_years_ago_jpy_bn": 1.18,
+    "order_intake_growth_this_year_pct": -0.3
+  },
+  {
+    "id": "J18",
+    "company": "Housebuilder R",
+    "revenue_last_year_jpy_bn": 4380.21,
+    "operating_profit_last_year_jpy_bn": 381.11,
+    "operating_margin_last_year_pct": 8.7,
+    "operating_profit_two_years_ago_jpy_bn": 372.19,
+    "order_intake_growth_this_year_pct": -7.0
+  },
+  {
+    "id": "J19",
+    "company": "Housebuilder S",
+    "revenue_last_year_jpy_bn": 55.21,
+    "operating_profit_last_year_jpy_bn": 3.33,
+    "operating_margin_last_year_pct": 6.03,
+    "operating_profit_two_years_ago_jpy_bn": 4.02,
+    "order_intake_growth_this_year_pct": 1.4
+  },
+  {
+    "id": "J20",
+    "company": "Housebuilder T",
+    "revenue_last_year_jpy_bn": 155.75,
+    "operating_profit_last_year_jpy_bn": 12.56,
+    "operating_margin_last_year_pct": 8.07,
+    "operating_profit_two_years_ago_jpy_bn": 6.43,
+    "order_intake_growth_this_year_pct": 11.9
+  },
+  {
+    "id": "J21",
+    "company": "Housebuilder U",
+    "revenue_last_year_jpy_bn": 28.74,
+    "operating_profit_last_year_jpy_bn": -0.5,
+    "operating_margin_last_year_pct": -1.74,
+    "operating_profit_two_years_ago_jpy_bn": 0.35,
+    "order_intake_growth_this_year_pct": 18.2
+  },
+  {
+    "id": "J22",
+    "company": "Housebuilder V",
+    "revenue_last_year_jpy_bn": 186.87,
+    "operating_profit_last_year_jpy_bn": 7.37,
+    "operating_margin_last_year_pct": 3.94,
+    "operating_profit_two_years_ago_jpy_bn": 4.65,
+    "order_intake_growth_this_year_pct": -16.9
+  },
+  {
+    "id": "J23",
+    "company": "Housebuilder W",
+    "revenue_last_year_jpy_bn": 2446.9,
+    "operating_profit_last_year_jpy_bn": 186.52,
+    "operating_margin_last_year_pct": 7.62,
+    "operating_profit_two_years_ago_jpy_bn": 205.26,
+    "order_intake_growth_this_year_pct": 13.3
+  },
+  {
+    "id": "J24",
+    "company": "Housebuilder X",
+    "revenue_last_year_jpy_bn": 4126.77,
+    "operating_profit_last_year_jpy_bn": 357.12,
+    "operating_margin_last_year_pct": 8.65,
+    "operating_profit_two_years_ago_jpy_bn": 381.11,
+    "order_intake_growth_this_year_pct": 14.8
+  },
+  {
+    "id": "J25",
+    "company": "Housebuilder Y",
+    "revenue_last_year_jpy_bn": 44.45,
+    "operating_profit_last_year_jpy_bn": 3.13,
+    "operating_margin_last_year_pct": 7.04,
+    "operating_profit_two_years_ago_jpy_bn": 2.7,
+    "order_intake_growth_this_year_pct": 0.1
+  },
+  {
+    "id": "J26",
+    "company": "Housebuilder Z",
+    "revenue_last_year_jpy_bn": 30.42,
+    "operating_profit_last_year_jpy_bn": 0.35,
+    "operating_margin_last_year_pct": 1.15,
+    "operating_profit_two_years_ago_jpy_bn": -0.51,
+    "order_intake_growth_this_year_pct": -10.2
+  },
+  {
+    "id": "J27",
+    "company": "Housebuilder A1",
+    "revenue_last_year_jpy_bn": 45.54,
+    "operating_profit_last_year_jpy_bn": 2.14,
+    "operating_margin_last_year_pct": 4.7,
+    "operating_profit_two_years_ago_jpy_bn": 3.13,
+    "order_intake_growth_this_year_pct": 9.2
+  },
+  {
+    "id": "J28",
+    "company": "Housebuilder B1",
+    "revenue_last_year_jpy_bn": 22.01,
+    "operating_profit_last_year_jpy_bn": 0.63,
+    "operating_margin_last_year_pct": 2.84,
+    "operating_profit_two_years_ago_jpy_bn": 0.69,
+    "order_intake_growth_this_year_pct": 16.9
+  }
+]

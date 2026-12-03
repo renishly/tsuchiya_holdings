@@ -1,0 +1,13 @@
+{
+  "_note": "Data-risk inputs for the optimization. 'observed' fields are written by `python bench.py --probe` (a 1-token call per model with and without OpenRouter's data_collection=deny / zdr routing). 'judged' fields are the student's assessment: VERIFY each against the provider's current terms before using them, and cite the page in the report. Scores: 0 = no concern, 1 = unacceptable for confidential data.",
+  "sensitive_tasks": ["judge"],
+  "approved_rule": "a model may process a sensitive task only if a provider route exists that does not store or train on prompts (observed: deny probe succeeded)",
+  "risk_impact_usd": 5000,
+  "models": {
+    "anthropic/claude-sonnet-5.5": {"judged": {"open_weights": false, "trains_on_api_data_by_default": "VERIFY (Anthropic commercial terms)", "risk_score": 0.1, "why": "commercial API; first-party and major cloud hosts (Bedrock, Vertex, Azure) listed on OpenRouter"}},
+    "anthropic/claude-haiku-5.5": {"judged": {"open_weights": false, "trains_on_api_data_by_default": "VERIFY (Anthropic commercial terms)", "risk_score": 0.1, "why": "same terms and hosts as Sonnet"}},
+    "deepseek/deepseek-v4.1-flash": {"judged": {"open_weights": "VERIFY", "trains_on_api_data_by_default": "depends on the host: OpenRouter lists US hosts (Wafer, Together, Fireworks…) as well as others; DeepSeek's own API is a different contract", "risk_score": 0.3, "why": "many third-party hosts of varying policy; can be pinned to one host or self-hosted if weights are open"}},
+    "qwen/qwen3.7-plus": {"judged": {"open_weights": "VERIFY (Plus models are usually API-only)", "trains_on_api_data_by_default": "VERIFY (Alibaba Cloud Model Studio terms)", "risk_score": 0.3, "why": "single host (Alibaba Cloud, incl. a us-east-1 route)"}},
+    "nvidia/nemotron-3-ultra-550b-a55b:free": {"judged": {"open_weights": true, "trains_on_api_data_by_default": "free endpoints may log or train on prompts (OpenRouter free-model policy: VERIFY)", "risk_score": 0.7, "why": "free tier: the price is paid with data; the paid route of the same model has normal hosts"}}
+  }
+}

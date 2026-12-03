@@ -1,0 +1,62 @@
+name: LLM benchmark (seminar Dec 4)
+
+# Manual only. Runs the two finance-skill tasks on the models in v2/experiments/llm_bench/config.json through
+# OpenRouter, probes each model's data routes, scores, optimises and commits the results. Paid models (Claude,
+# DeepSeek, Qwen) need credit on the OpenRouter account behind LLM_API_KEY; a model without credit is logged as 402.
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Comma-separated OpenRouter model ids (blank = config.json)"
+        required: false
+        default: ""
+      repeats:
+        description: "Repeats per model × task × condition"
+        required: false
+        default: "3"
+      deny_pass:
+        description: "Also run a second pass with data_collection=deny (Scenario C evidence)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: llm-bench
+  cancel-in-progress: false
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: v2/experiments/llm_bench
+    env:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy scipy matplotlib
+      - name: Probe data routes
+        run: python bench.py --probe --models "${{ inputs.models }}"
+      - name: Benchmark
+        run: python bench.py --models "${{ inputs.models }}" --repeats "${{ inputs.repeats }}"
+      - name: Benchmark (data_collection=deny)
+        if: inputs.deny_pass
+        run: python bench.py --models "${{ inputs.models }}" --repeats 1 --deny-data-collection
+      - name: Score, optimise, report
+        run: |
+          for d in results/*/; do
+            [ -f "$d/calls.jsonl" ] && [ ! -f "$d/report.html" ] && python report.py "$d"
+          done
+      - name: Commit results
+        run: |
+          git config user.name "llm-bench"
+          git config user.email "actions@users.noreply.github.com"
+          git add results risk.json
+          git commit -m "llm-bench run $(date -u +%Y-%m-%dT%H%MZ)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done

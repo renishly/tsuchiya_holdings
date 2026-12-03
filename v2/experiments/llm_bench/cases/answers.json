@@ -1,0 +1,350 @@
+{
+  "calc": {
+    "C01": {
+      "target_pe": 11.9814,
+      "target_ev_ebitda": 6.355,
+      "target_price_pe": 91.3394480718,
+      "target_price_ev_ebitda": 171.0463549726716,
+      "expected_return_pe": -0.6346422077128,
+      "expected_return_ev_ebitda": -0.3158145801093136,
+      "combined_value": 131.1929015222358
+    },
+    "C02": {
+      "target_pe": 11.33068,
+      "target_ev_ebitda": 6.085,
+      "target_price_pe": 87.94641083832799,
+      "target_price_ev_ebitda": 167.81789798303927,
+      "expected_return_pe": -0.6002435870985091,
+      "expected_return_ev_ebitda": -0.23719137280436697,
+      "combined_value": 127.88215441068363
+    },
+    "C03": {
+      "target_pe": 11.40826,
+      "target_ev_ebitda": 6.105,
+      "target_price_pe": 88.7740596856,
+      "target_price_ev_ebitda": 121.80912269392013,
+      "expected_return_pe": -0.5752437335617225,
+      "expected_return_ev_ebitda": -0.41718123112956873,
+      "combined_value": 105.29159118976006
+    },
+    "C04": {
+      "target_pe": 11.19469,
+      "target_ev_ebitda": 6.025,
+      "target_price_pe": 87.1121519164,
+      "target_price_ev_ebitda": null,
+      "expected_return_pe": -0.5644392404180001,
+      "expected_return_ev_ebitda": null,
+      "combined_value": 87.1121519164
+    },
+    "C05": {
+      "target_pe": 10.824025,
+      "target_ev_ebitda": 5.9,
+      "target_price_pe": 84.227799979,
+      "target_price_ev_ebitda": 119.95481050682487,
+      "expected_return_pe": -0.5950586539471154,
+      "expected_return_ev_ebitda": -0.4232941802556497,
+      "combined_value": 102.09130524291243
+    },
+    "C06": {
+      "target_pe": 10.759644999999999,
+      "target_ev_ebitda": 5.9,
+      "target_price_pe": 83.72682314619999,
+      "target_price_ev_ebitda": 119.95481050682487,
+      "expected_return_pe": -0.6105729155990698,
+      "expected_return_ev_ebitda": -0.44207064880546576,
+      "combined_value": 101.84081682651242
+    },
+    "C07": {
+      "target_pe": 10.301155,
+      "target_ev_ebitda": 5.715,
+      "target_price_pe": 80.1590557018,
+      "target_price_ev_ebitda": 118.28140682578767,
+      "expected_return_pe": -0.6108783703796117,
+      "expected_return_ev_ebitda": -0.4258184134670502,
+      "combined_value": 99.22023126379383
+    },
+    "C08": {
+      "target_pe": 10.057995,
+      "target_ev_ebitda": 5.6,
+      "target_price_pe": 78.2668915722,
+      "target_price_ev_ebitda": null,
+      "expected_return_pe": -0.6125401407316832,
+      "expected_return_ev_ebitda": null,
+      "combined_value": 78.2668915722
+    },
+    "C09": {
+      "target_pe": 11.408256666666666,
+      "target_ev_ebitda": 9.666666666666668,
+      "target_price_pe": 88.77403374706667,
+      "target_price_ev_ebitda": 154.02591248109573,
+      "expected_return_pe": -0.5772665059663492,
+      "expected_return_ev_ebitda": -0.26654327389954413,
+      "combined_value": 121.3999731140812
+    },
+    "C10": {
+      "target_pe": 10.902523333333333,
+      "target_ev_ebitda": 9.459999999999999,
+      "target_price_pe": 84.83863946973332,
+      "target_price_ev_ebitda": 152.15652458516226,
+      "expected_return_pe": -0.5881619443216829,
+      "expected_return_ev_ebitda": -0.2613760942467851,
+      "combined_value": 118.49758202744779
+    }
+  },
+  "judge": {
+    "J01": {
+      "actual_change_pct_of_revenue": 0.28189550085064935,
+      "rose": true,
+      "benchmark_loo_ols_pct": 0.36874134203088305
+    },
+    "J02": {
+      "actual_change_pct_of_revenue": 0.6555111047170773,
+      "rose": true,
+      "benchmark_loo_ols_pct": -1.2110059443937782
+    },
+    "J03": {
+      "actual_change_pct_of_revenue": -0.9226066363262218,
+      "rose": false,
+      "benchmark_loo_ols_pct": -0.021595241501069784
+    },
+    "J04": {
+      "actual_change_pct_of_revenue": -0.4360497861115542,
+      "rose": false,
+      "benchmark_loo_ols_pct": 2.0524465264924143
+    },
+    "J05": {
+      "actual_change_pct_of_revenue": -0.045251963748477605,
+      "rose": false,
+      "benchmark_loo_ols_pct": 0.956823363057548
+    },
+    "J06": {
+      "actual_change_pct_of_revenue": 0.4099187498853695,
+      "rose": true,
+      "benchmark_loo_ols_pct": 0.5518566606392695
+    },
+    "J07": {
+      "actual_change_pct_of_revenue": -0.8284095644578509,
+      "rose": false,
+      "benchmark_loo_ols_pct": 0.09646405248337976
+    },
+    "J08": {
+      "actual_change_pct_of_revenue": 0.7054424081306914,
+      "rose": true,
+      "benchmark_loo_ols_pct": -0.6864002537273153
+    },
+    "J09": {
+      "actual_change_pct_of_revenue": 0.1286449399656947,
+      "rose": true,
+      "benchmark_loo_ols_pct": 0.7107504147897613
+    },
+    "J10": {
+      "actual_change_pct_of_revenue": -0.264776521586316,
+      "rose": false,
+      "benchmark_loo_ols_pct": -1.325284000693639
+    },
+    "J11": {
+      "actual_change_pct_of_revenue": 4.388928659709911,
+      "rose": true,
+      "benchmark_loo_ols_pct": 1.4733486231235702
+    },
+    "J12": {
+      "actual_change_pct_of_revenue": 3.440109328419929,
+      "rose": true,
+      "benchmark_loo_ols_pct": 1.7382388191673401
+    },
+    "J13": {
+      "actual_change_pct_of_revenue": 0.47897784090547196,
+      "rose": true,
+      "benchmark_loo_ols_pct": 1.1324167967301157
+    },
+    "J14": {
+      "actual_change_pct_of_revenue": 5.0832335204432555,
+      "rose": true,
+      "benchmark_loo_ols_pct": 3.7441988355173317
+    },
+    "J15": {
+      "actual_change_pct_of_revenue": -0.13494873441989472,
+      "rose": false,
+      "benchmark_loo_ols_pct": 0.7433840167747992
+    },
+    "J16": {
+      "actual_change_pct_of_revenue": 0.5382229084112864,
+      "rose": true,
+      "benchmark_loo_ols_pct": 3.2454967116449964
+    },
+    "J17": {
+      "actual_change_pct_of_revenue": 1.26106254263912,
+      "rose": true,
+      "benchmark_loo_ols_pct": 0.26239651138259484
+    },
+    "J18": {
+      "actual_change_pct_of_revenue": -0.5477592507572128,
+      "rose": false,
+      "benchmark_loo_ols_pct": -0.42404631878878674
+    },
+    "J19": {
+      "actual_change_pct_of_revenue": -3.901820703903152,
+      "rose": false,
+      "benchmark_loo_ols_pct": 0.6667211624137587
+    },
+    "J20": {
+      "actual_change_pct_of_revenue": 7.125154469428903,
+      "rose": true,
+      "benchmark_loo_ols_pct": 1.3649541545411064
+    },
+    "J21": {
+      "actual_change_pct_of_revenue": 3.8000048782828415,
+      "rose": true,
+      "benchmark_loo_ols_pct": 2.208020726230073
+    },
+    "J22": {
+      "actual_change_pct_of_revenue": 1.3415456403780086,
+      "rose": true,
+      "benchmark_loo_ols_pct": -2.051647745086548
+    },
+    "J23": {
+      "actual_change_pct_of_revenue": 1.7835190918810055,
+      "rose": true,
+      "benchmark_loo_ols_pct": 1.8048629450237834
+    },
+    "J24": {
+      "actual_change_pct_of_revenue": 0.6333041660437015,
+      "rose": true,
+      "benchmark_loo_ols_pct": 2.052865442999764
+    },
+    "J25": {
+      "actual_change_pct_of_revenue": -2.224737847416834,
+      "rose": false,
+      "benchmark_loo_ols_pct": 0.45819767803524797
+    },
+    "J26": {
+      "actual_change_pct_of_revenue": -2.800334955806342,
+      "rose": false,
+      "benchmark_loo_ols_pct": -0.5804777559349388
+    },
+    "J27": {
+      "actual_change_pct_of_revenue": -0.4021807493094116,
+      "rose": false,
+      "benchmark_loo_ols_pct": 1.4256931590903161
+    },
+    "J28": {
+      "actual_change_pct_of_revenue": 4.061792285749707,
+      "rose": true,
+      "benchmark_loo_ols_pct": 2.047789958082723
+    }
+  },
+  "judge_identity": {
+    "J01": {
+      "ticker": "3293",
+      "fy_end": "2022-03-31"
+    },
+    "J02": {
+      "ticker": "1420",
+      "fy_end": "2021-03-31"
+    },
+    "J03": {
+      "ticker": "3293",
+      "fy_end": "2021-03-31"
+    },
+    "J04": {
+      "ticker": "1420",
+      "fy_end": "2022-03-31"
+    },
+    "J05": {
+      "ticker": "8999",
+      "fy_end": "2018-03-31"
+    },
+    "J06": {
+      "ticker": "1419",
+      "fy_end": "2022-05-31"
+    },
+    "J07": {
+      "ticker": "1840",
+      "fy_end": "2025-10-31"
+    },
+    "J08": {
+      "ticker": "1840",
+      "fy_end": "2023-10-31"
+    },
+    "J09": {
+      "ticker": "1873",
+      "fy_end": "2026-04-30"
+    },
+    "J10": {
+      "ticker": "1419",
+      "fy_end": "2024-05-31"
+    },
+    "J11": {
+      "ticker": "8999",
+      "fy_end": "2022-03-31"
+    },
+    "J12": {
+      "ticker": "1840",
+      "fy_end": "2019-10-31"
+    },
+    "J13": {
+      "ticker": "1419",
+      "fy_end": "2018-05-31"
+    },
+    "J14": {
+      "ticker": "3465",
+      "fy_end": "2021-03-31"
+    },
+    "J15": {
+      "ticker": "1419",
+      "fy_end": "2026-05-31"
+    },
+    "J16": {
+      "ticker": "1419",
+      "fy_end": "2021-05-31"
+    },
+    "J17": {
+      "ticker": "8999",
+      "fy_end": "2026-03-31"
+    },
+    "J18": {
+      "ticker": "1925",
+      "fy_end": "2021-03-31"
+    },
+    "J19": {
+      "ticker": "8999",
+      "fy_end": "2024-03-31"
+    },
+    "J20": {
+      "ticker": "3465",
+      "fy_end": "2022-03-31"
+    },
+    "J21": {
+      "ticker": "1840",
+      "fy_end": "2021-10-31"
+    },
+    "J22": {
+      "ticker": "1419",
+      "fy_end": "2020-05-31"
+    },
+    "J23": {
+      "ticker": "1928",
+      "fy_end": "2022-01-31"
+    },
+    "J24": {
+      "ticker": "1925",
+      "fy_end": "2022-03-31"
+    },
+    "J25": {
+      "ticker": "8999",
+      "fy_end": "2020-03-31"
+    },
+    "J26": {
+      "ticker": "1840",
+      "fy_end": "2020-10-31"
+    },
+    "J27": {
+      "ticker": "8999",
+      "fy_end": "2021-03-31"
+    },
+    "J28": {
+      "ticker": "2983",
+      "fy_end": "2022-01-31"
+    }
+  }
+}

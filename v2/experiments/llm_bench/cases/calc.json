@@ -1,0 +1,236 @@
+[
+  {
+    "id": "C01",
+    "ebitda_basis": "forward (company forecast operating profit + forward depreciation)",
+    "peers_forward_pe": {
+      "1419": 20.4725,
+      "1873": 3.4903
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 7.68,
+      "1873": 5.03
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.158123,
+    "ebitda_jpy": 429529564.0,
+    "md_operating_profit_jpy": 5855783.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 250.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C02",
+    "ebitda_basis": "forward (company forecast operating profit + forward depreciation)",
+    "peers_forward_pe": {
+      "1419": 19.2043,
+      "1873": 3.45706
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 7.17,
+      "1873": 5.0
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0197654,
+    "ebitda_jpy": 429529564.0,
+    "md_operating_profit_jpy": 731973.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 220.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C03",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 19.3927,
+      "1873": 3.42382
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 7.25,
+      "1873": 4.96
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 209.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C04",
+    "ebitda_basis": "not available",
+    "peers_forward_pe": {
+      "1419": 18.9434,
+      "1873": 3.44598
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 7.06,
+      "1873": 4.99
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": null,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 200.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C05",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 18.1245,
+      "1873": 3.52355
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 6.73,
+      "1873": 5.07
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 208.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C06",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 17.9071,
+      "1873": 3.61219
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 6.64,
+      "1873": 5.16
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 215.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C07",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 17.0012,
+      "1873": 3.60111
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 6.28,
+      "1873": 5.15
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 206.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C08",
+    "ebitda_basis": "not available",
+    "peers_forward_pe": {
+      "1419": 16.5592,
+      "1873": 3.55679
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 6.1,
+      "1873": 5.1
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": null,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 202.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C09",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 16.6099,
+      "1873": 3.62327,
+      "8999": 13.9916
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 6.12,
+      "1873": 5.17,
+      "8999": 17.71
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 210.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  },
+  {
+    "id": "C10",
+    "ebitda_basis": "trailing (last reported fiscal year)",
+    "peers_forward_pe": {
+      "1419": 15.0663,
+      "1873": 3.62327,
+      "8999": 14.018
+    },
+    "peers_forward_ev_ebitda": {
+      "1419": 5.49,
+      "1873": 5.17,
+      "8999": 17.72
+    },
+    "eps_basis_jpy": 7.78156,
+    "md_eps_jpy": 0.0,
+    "ebitda_jpy": 233146000.0,
+    "md_operating_profit_jpy": 0.0,
+    "net_debt_jpy": -1716276000.0,
+    "shares": 25775018.0,
+    "price_jpy": 206.0,
+    "weights": {
+      "pe": 0.5,
+      "ev_ebitda": 0.5
+    }
+  }
+]

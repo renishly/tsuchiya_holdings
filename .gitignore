@@ -28,3 +28,5 @@ v2/app/.dashboard.env
 v2/**/__pycache__/
 v2/app/prompt2.org
 v2/resources/
+v2/experiments/llm_bench/results_mock/
+v2/experiments/**/__pycache__/

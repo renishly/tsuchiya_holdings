@@ -1,0 +1,23 @@
+{
+  "_note": "Edit this file to change the models or the volumes. Prices are read live from OpenRouter at run time; cost per call is OpenRouter's own billed figure (usage.cost) when it is returned.",
+  "models": [
+    {"id": "anthropic/claude-sonnet-5.5", "label": "Claude Sonnet 5.5", "family": "Claude (baseline)", "developer_country": "US"},
+    {"id": "anthropic/claude-haiku-5.5", "label": "Claude Haiku 5.5", "family": "Claude", "developer_country": "US"},
+    {"id": "deepseek/deepseek-v4.1-flash", "label": "DeepSeek V4.1 Flash", "family": "Chinese-developed", "developer_country": "CN"},
+    {"id": "qwen/qwen3.7-plus", "label": "Qwen 3.7 Plus", "family": "Chinese-developed", "developer_country": "CN"},
+    {"id": "nvidia/nemotron-3-ultra-550b-a55b:free", "label": "Nemotron 3 Ultra (free)", "family": "Current agent model", "developer_country": "US"}
+  ],
+  "baseline_model": "anthropic/claude-sonnet-5.5",
+  "repeats": 3,
+  "temperature": 0,
+  "max_tokens": 12000,
+  "tasks": {
+    "calc": {"skill": "peer-multiples + valuation-combine", "skill_kind": "shared", "runs_per_month": 60,
+             "conditions": ["skill"], "sensitive": false,
+             "review_minutes_if_failed": 10},
+    "judge": {"skill": "forecast-discount (Md)", "skill_kind": "individual", "runs_per_month": 8,
+              "conditions": ["skill", "no_skill"], "sensitive": true,
+              "review_minutes_if_failed": 20}
+  },
+  "reviewer_cost_usd_per_hour": 10.0
+}
