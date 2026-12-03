@@ -1,0 +1,577 @@
+{
+  "run": "20261203T1401Z",
+  "mock": false,
+  "inputs": {
+    "anthropic/claude-haiku-5.5 | calc": {
+      "q": 1.0,
+      "success": 0.5,
+      "exec": 0.003695,
+      "retry": 0.0,
+      "sec": 26.573505878448486,
+      "rho": 0.1,
+      "approved": true
+    },
+    "anthropic/claude-haiku-5.5 | judge": {
+      "q": 0.5357142857142857,
+      "success": 0.5,
+      "exec": 0.0021281,
+      "retry": 0.0,
+      "sec": 13.00024676322937,
+      "rho": 0.1,
+      "approved": true
+    },
+    "anthropic/claude-sonnet-5.5 | calc": {
+      "q": 1.0,
+      "success": 0.5,
+      "exec": 0.06697,
+      "retry": 0.0,
+      "sec": 39.93052387237549,
+      "rho": 0.1,
+      "approved": true
+    },
+    "anthropic/claude-sonnet-5.5 | judge": {
+      "q": 0.6428571428571429,
+      "success": 0.5,
+      "exec": 0.019242,
+      "retry": 0.0,
+      "sec": 5.727534294128418,
+      "rho": 0.1,
+      "approved": true
+    },
+    "deepseek/deepseek-v4.1-flash | calc": {
+      "q": 1.0,
+      "success": 0.5,
+      "exec": 0.00625734,
+      "retry": 0.0,
+      "sec": 32.72045040130615,
+      "rho": 0.3,
+      "approved": true
+    },
+    "deepseek/deepseek-v4.1-flash | judge": {
+      "q": 0.5714285714285714,
+      "success": 0.5,
+      "exec": 0.00913909,
+      "retry": 0.0,
+      "sec": 79.03978848457336,
+      "rho": 0.3,
+      "approved": true
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b:free | calc": {
+      "q": 0.7428571428571429,
+      "success": 1.0,
+      "exec": 0.0,
+      "retry": 0.0,
+      "sec": 87.10432124137878,
+      "rho": 0.7,
+      "approved": false
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b:free | judge": {
+      "q": 0.625,
+      "success": 1.0,
+      "exec": 0.0,
+      "retry": 0.0,
+      "sec": 175.81170523166656,
+      "rho": 0.7,
+      "approved": false
+    },
+    "qwen/qwen3.7-plus | judge": {
+      "q": 0.6071428571428571,
+      "success": 0.5,
+      "exec": 0.01667424,
+      "retry": 0.0,
+      "sec": 196.7647578716278,
+      "rho": 0.3,
+      "approved": true
+    }
+  },
+  "q_min": {
+    "calc": 0.95,
+    "judge": 0.6071428571428571
+  },
+  "scenarios": {
+    "A Claude only": {
+      "feasible": true,
+      "allocation": {
+        "calc": "anthropic/claude-sonnet-5.5",
+        "judge": "anthropic/claude-sonnet-5.5"
+      },
+      "monthly_cost_usd": 72.2673740952381,
+      "cost_parts": {
+        "exec": 4.172136,
+        "retry": 0.0,
+        "verify": 68.09523809523809,
+        "risk": 0.0
+      },
+      "quality": {
+        "calc": 1.0,
+        "judge": 0.6428571428571429
+      },
+      "overall_quality": 0.9579831932773109,
+      "check_enumeration_equal": true
+    },
+    "B cost-optimal": {
+      "feasible": true,
+      "allocation": {
+        "calc": "anthropic/claude-haiku-5.5",
+        "judge": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "monthly_cost_usd": 60.22169999999999,
+      "cost_parts": {
+        "exec": 0.2217,
+        "retry": 0.0,
+        "verify": 59.99999999999999,
+        "risk": 0.0
+      },
+      "quality": {
+        "calc": 1.0,
+        "judge": 0.625
+      },
+      "overall_quality": 0.9558823529411764,
+      "check_enumeration_equal": true
+    },
+    "C security-constrained": {
+      "feasible": true,
+      "allocation": {
+        "calc": "anthropic/claude-haiku-5.5",
+        "judge": "anthropic/claude-sonnet-5.5"
+      },
+      "monthly_cost_usd": 68.47087409523809,
+      "cost_parts": {
+        "exec": 0.37563599999999997,
+        "retry": 0.0,
+        "verify": 68.09523809523809,
+        "risk": 0.0
+      },
+      "quality": {
+        "calc": 1.0,
+        "judge": 0.6428571428571429
+      },
+      "overall_quality": 0.9579831932773109,
+      "check_enumeration_equal": true
+    },
+    "E risk-constrained": {
+      "feasible": true,
+      "allocation": {
+        "calc": "anthropic/claude-haiku-5.5",
+        "judge": "anthropic/claude-sonnet-5.5"
+      },
+      "monthly_cost_usd": 102.4708740952381,
+      "cost_parts": {
+        "exec": 0.37563599999999997,
+        "retry": 0.0,
+        "verify": 68.09523809523809,
+        "risk": 34.0
+      },
+      "quality": {
+        "calc": 1.0,
+        "judge": 0.6428571428571429
+      },
+      "overall_quality": 0.9579831932773109,
+      "check_enumeration_equal": true
+    },
+    "F code allowed": {
+      "feasible": true,
+      "allocation": {
+        "calc": "code (agent pipeline, no LLM)",
+        "judge": "code (agent pipeline, no LLM)"
+      },
+      "monthly_cost_usd": 9.523809523809524,
+      "cost_parts": {
+        "exec": 0.0,
+        "retry": 0.0,
+        "verify": 9.523809523809524,
+        "risk": 0.0
+      },
+      "quality": {
+        "calc": 1.0,
+        "judge": 0.6428571428571429
+      },
+      "overall_quality": 0.9579831932773109,
+      "check_enumeration_equal": true
+    }
+  },
+  "sensitivity": {
+    "calc quality floor": [
+      {
+        "value": 0.8,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.85,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.9,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.95,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.98,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 1.0,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      }
+    ],
+    "judge quality floor": [
+      {
+        "value": 0.4,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.5,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.55,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.6,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.65,
+        "feasible": false
+      },
+      {
+        "value": 0.7,
+        "feasible": false
+      }
+    ],
+    "non-Claude price ×": [
+      {
+        "value": 0.5,
+        "feasible": true,
+        "allocation": {
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
+        },
+        "monthly_cost_usd": 68.4369,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 1,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 2,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 5,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 10,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 50,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      }
+    ],
+    "Claude price ×": [
+      {
+        "value": 0.25,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.1891,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.5,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.2831,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 1,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 2,
+        "feasible": true,
+        "allocation": {
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
+        },
+        "monthly_cost_usd": 68.7786,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 4,
+        "feasible": true,
+        "allocation": {
+          "calc": "deepseek/deepseek-v4.1-flash",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 69.0803,
+        "overall_quality": 0.954
+      }
+    ],
+    "retry/error frequency ×": [
+      {
+        "value": 1,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 2,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 127.0218,
+        "overall_quality": 0.954
+      },
+      {
+        "value": 3,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 127.0218,
+        "overall_quality": 0.954
+      },
+      {
+        "value": 5,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 127.0218,
+        "overall_quality": 0.954
+      },
+      {
+        "value": 10,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 127.0218,
+        "overall_quality": 0.954
+      }
+    ],
+    "risk cost λ (Scenario E)": [
+      {
+        "value": 0,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.0001,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 71.8709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.001,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 102.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.01,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 408.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 0.05,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 1768.4709,
+        "overall_quality": 0.958
+      }
+    ],
+    "reviewer cost USD/h": [
+      {
+        "value": 0,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "qwen/qwen3.7-plus"
+        },
+        "monthly_cost_usd": 0.3551,
+        "overall_quality": 0.954
+      },
+      {
+        "value": 5,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 34.4233,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 10,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 68.4709,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 30,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 204.6614,
+        "overall_quality": 0.958
+      },
+      {
+        "value": 60,
+        "feasible": true,
+        "allocation": {
+          "calc": "anthropic/claude-haiku-5.5",
+          "judge": "anthropic/claude-sonnet-5.5"
+        },
+        "monthly_cost_usd": 408.9471,
+        "overall_quality": 0.958
+      }
+    ]
+  }
+}

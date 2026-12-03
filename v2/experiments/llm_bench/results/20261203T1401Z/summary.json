@@ -1,0 +1,862 @@
+{
+  "run": "20261203T1401Z",
+  "mock": false,
+  "deny_data_collection": false,
+  "rows": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "task": "calc",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 1.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 3425,
+      "completion_tokens": 6705,
+      "reasoning_tokens": 5564,
+      "billed_usd_per_result": 0.003695,
+      "list_usd_per_result": 0.003695,
+      "seconds_per_result": 26.573505878448486,
+      "providers": [
+        "Claude Platform on AWS"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "by_field": {
+        "target_pe": 1.0,
+        "target_ev_ebitda": 1.0,
+        "target_price_pe": 1.0,
+        "target_price_ev_ebitda": 1.0,
+        "expected_return_pe": 1.0,
+        "expected_return_ev_ebitda": 1.0,
+        "combined_value": 1.0
+      }
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "task": "judge",
+      "condition": "no_skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ]
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "task": "judge",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 0.5357142857142857,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 4676,
+      "completion_tokens": 3321,
+      "reasoning_tokens": 2332,
+      "billed_usd_per_result": 0.0021281,
+      "list_usd_per_result": 0.0021281,
+      "seconds_per_result": 13.00024676322937,
+      "providers": [
+        "Claude Platform on AWS"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "mae_pp": 1.6379353645671337,
+      "brier": 0.230625
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "task": "calc",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 1.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 3425,
+      "completion_tokens": 6012,
+      "reasoning_tokens": 4881,
+      "billed_usd_per_result": 0.06697,
+      "list_usd_per_result": 0.06697,
+      "seconds_per_result": 39.93052387237549,
+      "providers": [
+        "Claude Platform on AWS"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "by_field": {
+        "target_pe": 1.0,
+        "target_ev_ebitda": 1.0,
+        "target_price_pe": 1.0,
+        "target_price_ev_ebitda": 1.0,
+        "expected_return_pe": 1.0,
+        "expected_return_ev_ebitda": 1.0,
+        "combined_value": 1.0
+      }
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "task": "judge",
+      "condition": "no_skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ]
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "task": "judge",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 0.6428571428571429,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 4676,
+      "completion_tokens": 989,
+      "reasoning_tokens": 0,
+      "billed_usd_per_result": 0.019242,
+      "list_usd_per_result": 0.019242000000000002,
+      "seconds_per_result": 5.727534294128418,
+      "providers": [
+        "Claude Platform on AWS"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "mae_pp": 1.6007194960603817,
+      "brier": 0.23137857142857143
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "task": "calc",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 1.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 2707,
+      "completion_tokens": 11865,
+      "reasoning_tokens": 10949,
+      "billed_usd_per_result": 0.00625734,
+      "list_usd_per_result": 0.005831903499999999,
+      "seconds_per_result": 32.72045040130615,
+      "providers": [
+        "Relace"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "by_field": {
+        "target_pe": 1.0,
+        "target_ev_ebitda": 1.0,
+        "target_price_pe": 1.0,
+        "target_price_ev_ebitda": 1.0,
+        "expected_return_pe": 1.0,
+        "expected_return_ev_ebitda": 1.0,
+        "combined_value": 1.0
+      }
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "task": "judge",
+      "condition": "no_skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "task": "judge",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 0.5714285714285714,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 3430,
+      "completion_tokens": 14643,
+      "reasoning_tokens": 13848,
+      "billed_usd_per_result": 0.00913909,
+      "list_usd_per_result": 0.007201854999999999,
+      "seconds_per_result": 79.03978848457336,
+      "providers": [
+        "InferenceNet"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "mae_pp": 1.6735623769964996,
+      "brier": 0.2617892857142857
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "task": "calc",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 2,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
+      "quality": 0.7428571428571429,
+      "quality_sd": 0.0,
+      "consistency": 0.7,
+      "prompt_tokens": 3083,
+      "completion_tokens": 2390,
+      "reasoning_tokens": 956,
+      "billed_usd_per_result": 0.0,
+      "list_usd_per_result": 0.0,
+      "seconds_per_result": 87.10432124137878,
+      "providers": [
+        "Nvidia"
+      ],
+      "errors": [],
+      "by_field": {
+        "target_pe": 1.0,
+        "target_ev_ebitda": 1.0,
+        "target_price_pe": 1.0,
+        "target_price_ev_ebitda": 0.4,
+        "expected_return_pe": 1.0,
+        "expected_return_ev_ebitda": 0.4,
+        "combined_value": 0.4
+      }
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "task": "judge",
+      "condition": "no_skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 2,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
+      "quality": 0.5714285714285714,
+      "quality_sd": 0.0,
+      "consistency": 1.0,
+      "prompt_tokens": 3089,
+      "completion_tokens": 10905,
+      "reasoning_tokens": 9948,
+      "billed_usd_per_result": 0.0,
+      "list_usd_per_result": 0.0,
+      "seconds_per_result": 310.2122371196747,
+      "providers": [
+        "Nvidia"
+      ],
+      "errors": [],
+      "mae_pp": 1.618586756291338,
+      "brier": 0.24065621660714287
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "task": "judge",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 2,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
+      "quality": 0.625,
+      "quality_sd": 0.017857142857142905,
+      "consistency": 0.8928571428571429,
+      "prompt_tokens": 3591,
+      "completion_tokens": 8105.5,
+      "reasoning_tokens": 7246.5,
+      "billed_usd_per_result": 0.0,
+      "list_usd_per_result": 0.0,
+      "seconds_per_result": 175.81170523166656,
+      "providers": [
+        "Nvidia"
+      ],
+      "errors": [],
+      "mae_pp": 1.6248729232566823,
+      "brier": 0.22760985714285714
+    },
+    {
+      "model": "qwen/qwen3.7-plus",
+      "task": "calc",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 3,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
+      "errors": [
+        "200: unparseable reply",
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ]
+    },
+    {
+      "model": "qwen/qwen3.7-plus",
+      "task": "judge",
+      "condition": "no_skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ]
+    },
+    {
+      "model": "qwen/qwen3.7-plus",
+      "task": "judge",
+      "condition": "skill",
+      "repeats": 2,
+      "attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "error_rate": 0.5,
+      "retries_per_result": 1.0,
+      "quality": 0.6071428571428571,
+      "quality_sd": 0.0,
+      "consistency": null,
+      "prompt_tokens": 3355,
+      "completion_tokens": 12188,
+      "reasoning_tokens": 11328,
+      "billed_usd_per_result": 0.01667424,
+      "list_usd_per_result": 0.01667424,
+      "seconds_per_result": 196.7647578716278,
+      "providers": [
+        "Alibaba"
+      ],
+      "errors": [
+        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+      ],
+      "mae_pp": 1.6233406270572601,
+      "brier": 0.22839285714285715
+    }
+  ],
+  "judge_benchmarks": {
+    "code_loo_regression": {
+      "quality": 0.6428571428571429,
+      "mae_pp": 1.6879863065165959
+    },
+    "always_rise": {
+      "quality": 0.6071428571428571,
+      "mae_pp": 1.7366480267744961,
+      "brier": 0.2385204081632653
+    }
+  },
+  "meta": {
+    "run_id": "20261203T1401Z",
+    "mock": false,
+    "deny_data_collection": false,
+    "repeats": 2,
+    "models": [
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen3.7-plus",
+      "nvidia/nemotron-3-ultra-550b-a55b:free"
+    ],
+    "temperature": 0,
+    "list_prices_usd_per_token": {
+      "anthropic/claude-sonnet-5.5": {
+        "prompt": 2e-06,
+        "completion": 1e-05
+      },
+      "anthropic/claude-haiku-5.5": {
+        "prompt": 1e-07,
+        "completion": 5e-07
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "prompt": 5.05e-08,
+        "completion": 4.8e-07
+      },
+      "qwen/qwen3.7-plus": {
+        "prompt": 3.2e-07,
+        "completion": 1.28e-06
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b:free": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    "endpoints": {
+      "anthropic/claude-sonnet-5.5": [
+        {
+          "provider": "Google",
+          "tag": "google-vertex/global",
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Amazon Bedrock",
+          "tag": "amazon-bedrock",
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Azure",
+          "tag": "azure/global",
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Claude Platform on AWS",
+          "tag": "claude-on-aws",
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Anthropic",
+          "tag": "anthropic",
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "quantization": "unknown"
+        }
+      ],
+      "anthropic/claude-haiku-5.5": [
+        {
+          "provider": "Google",
+          "tag": "google-vertex/global",
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Claude Platform on AWS",
+          "tag": "claude-on-aws",
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Azure",
+          "tag": "azure/global",
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Anthropic",
+          "tag": "anthropic",
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Amazon Bedrock",
+          "tag": "amazon-bedrock",
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "quantization": "unknown"
+        }
+      ],
+      "deepseek/deepseek-v4.1-flash": [
+        {
+          "provider": "Baidu",
+          "tag": "baidu/fp8",
+          "prompt": "0.0000000504",
+          "completion": "0.0000002016",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Wafer",
+          "tag": "wafer/us",
+          "prompt": "0.0000000505",
+          "completion": "0.00000048",
+          "quantization": "mxfp4"
+        },
+        {
+          "provider": "InferenceNet",
+          "tag": "inference-net/us",
+          "prompt": "0.000000103",
+          "completion": "0.0000006",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "InferenceNet",
+          "tag": "inference-net/fp8",
+          "prompt": "0.000000103",
+          "completion": "0.0000006",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8/flex",
+          "prompt": "0.000000112",
+          "completion": "0.000000336",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "River",
+          "tag": "river",
+          "prompt": "0.00000012",
+          "completion": "0.00000048",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Relace",
+          "tag": "relace/fp4",
+          "prompt": "0.00000012",
+          "completion": "0.0000005",
+          "quantization": "fp4"
+        },
+        {
+          "provider": "Reka",
+          "tag": "reka",
+          "prompt": "0.00000012",
+          "completion": "0.00000064",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "CoreWeave",
+          "tag": "coreweave/fp8",
+          "prompt": "0.00000013",
+          "completion": "0.00000059",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8",
+          "prompt": "0.00000014",
+          "completion": "0.00000042",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks/spot",
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Alibaba",
+          "tag": "alibaba",
+          "prompt": "0.00000018",
+          "completion": "0.00000072",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Wafer",
+          "tag": "wafer/mxfp4",
+          "prompt": "0.00000019",
+          "completion": "0.00000065",
+          "quantization": "mxfp4"
+        },
+        {
+          "provider": "Cohere",
+          "tag": "cohere/fp8",
+          "prompt": "0.000000195",
+          "completion": "0.00000066",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Ionstream",
+          "tag": "ionstream",
+          "prompt": "0.0000002",
+          "completion": "0.0000007",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp8/priority",
+          "prompt": "0.00000021",
+          "completion": "0.00000063",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Crusoe",
+          "tag": "crusoe/fp8",
+          "prompt": "0.0000002117",
+          "completion": "0.000000876",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Mancer 2",
+          "tag": "mancer/fp8",
+          "prompt": "0.0000002125",
+          "completion": "0.00000075",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "DigitalOcean",
+          "tag": "digitalocean",
+          "prompt": "0.000000225",
+          "completion": "0.0000009",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Makora",
+          "tag": "makora/fp8",
+          "prompt": "0.00000026",
+          "completion": "0.00000117",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Featherless",
+          "tag": "featherless/fp8",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Google",
+          "tag": "google-vertex/global",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "BaseTen",
+          "tag": "baseten/us",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Together",
+          "tag": "together",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Modal",
+          "tag": "modal",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "BaseTen",
+          "tag": "baseten",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Parasail",
+          "tag": "parasail/fp8",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Venice",
+          "tag": "venice/fp8",
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Together",
+          "tag": "together/us",
+          "prompt": "0.000000375",
+          "completion": "0.0000015",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Parasail",
+          "tag": "parasail/fast",
+          "prompt": "0.00000045",
+          "completion": "0.0000018",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks/us",
+          "prompt": "0.00000045",
+          "completion": "0.0000018",
+          "quantization": "unknown"
+        }
+      ],
+      "qwen/qwen3.7-plus": [
+        {
+          "provider": "Alibaba",
+          "tag": "alibaba/us-east-1",
+          "prompt": "0.00000032",
+          "completion": "0.00000128",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "Alibaba",
+          "tag": "alibaba",
+          "prompt": "0.00000032",
+          "completion": "0.00000128",
+          "quantization": "unknown"
+        }
+      ],
+      "nvidia/nemotron-3-ultra-550b-a55b:free": [
+        {
+          "provider": "KT",
+          "tag": "kt",
+          "prompt": "0.00000025",
+          "completion": "0.000002",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4/flex",
+          "prompt": "0.0000004",
+          "completion": "0.00000176",
+          "quantization": "fp4"
+        },
+        {
+          "provider": "CoreWeave",
+          "tag": "coreweave/bf16",
+          "prompt": "0.0000005",
+          "completion": "0.00000215",
+          "quantization": "bf16"
+        },
+        {
+          "provider": "Venice",
+          "tag": "venice/fp8",
+          "prompt": "0.0000005",
+          "completion": "0.0000022",
+          "quantization": "fp8"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "prompt": "0.0000005",
+          "completion": "0.0000022",
+          "quantization": "fp4"
+        },
+        {
+          "provider": "Fireworks",
+          "tag": "fireworks",
+          "prompt": "0.0000006",
+          "completion": "0.0000024",
+          "quantization": "unknown"
+        },
+        {
+          "provider": "BaseTen",
+          "tag": "baseten/fp4/us",
+          "prompt": "0.0000006",
+          "completion": "0.0000024",
+          "quantization": "fp4"
+        },
+        {
+          "provider": "DeepInfra",
+          "tag": "deepinfra/fp4/priority",
+          "prompt": "0.00000075",
+          "completion": "0.0000033",
+          "quantization": "fp4"
+        }
+      ]
+    },
+    "started": "2026-12-03T14:01:24.525907+00:00",
+    "finished": "2026-12-03T14:35:50.499441+00:00"
+  }
+}

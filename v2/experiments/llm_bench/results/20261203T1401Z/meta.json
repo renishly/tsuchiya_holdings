@@ -1,0 +1,421 @@
+{
+  "run_id": "20261203T1401Z",
+  "mock": false,
+  "deny_data_collection": false,
+  "repeats": 2,
+  "models": [
+    "anthropic/claude-sonnet-5.5",
+    "anthropic/claude-haiku-5.5",
+    "deepseek/deepseek-v4.1-flash",
+    "qwen/qwen3.7-plus",
+    "nvidia/nemotron-3-ultra-550b-a55b:free"
+  ],
+  "temperature": 0,
+  "list_prices_usd_per_token": {
+    "anthropic/claude-sonnet-5.5": {
+      "prompt": 2e-06,
+      "completion": 1e-05
+    },
+    "anthropic/claude-haiku-5.5": {
+      "prompt": 1e-07,
+      "completion": 5e-07
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "prompt": 5.05e-08,
+      "completion": 4.8e-07
+    },
+    "qwen/qwen3.7-plus": {
+      "prompt": 3.2e-07,
+      "completion": 1.28e-06
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "prompt": 0.0,
+      "completion": 0.0
+    }
+  },
+  "endpoints": {
+    "anthropic/claude-sonnet-5.5": [
+      {
+        "provider": "Google",
+        "tag": "google-vertex/global",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Amazon Bedrock",
+        "tag": "amazon-bedrock",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Azure",
+        "tag": "azure/global",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Claude Platform on AWS",
+        "tag": "claude-on-aws",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Anthropic",
+        "tag": "anthropic",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "quantization": "unknown"
+      }
+    ],
+    "anthropic/claude-haiku-5.5": [
+      {
+        "provider": "Google",
+        "tag": "google-vertex/global",
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Claude Platform on AWS",
+        "tag": "claude-on-aws",
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Azure",
+        "tag": "azure/global",
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Anthropic",
+        "tag": "anthropic",
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Amazon Bedrock",
+        "tag": "amazon-bedrock",
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "quantization": "unknown"
+      }
+    ],
+    "deepseek/deepseek-v4.1-flash": [
+      {
+        "provider": "Baidu",
+        "tag": "baidu/fp8",
+        "prompt": "0.0000000504",
+        "completion": "0.0000002016",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Wafer",
+        "tag": "wafer/us",
+        "prompt": "0.0000000505",
+        "completion": "0.00000048",
+        "quantization": "mxfp4"
+      },
+      {
+        "provider": "InferenceNet",
+        "tag": "inference-net/us",
+        "prompt": "0.000000103",
+        "completion": "0.0000006",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "InferenceNet",
+        "tag": "inference-net/fp8",
+        "prompt": "0.000000103",
+        "completion": "0.0000006",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp8/flex",
+        "prompt": "0.000000112",
+        "completion": "0.000000336",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "River",
+        "tag": "river",
+        "prompt": "0.00000012",
+        "completion": "0.00000048",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Relace",
+        "tag": "relace/fp4",
+        "prompt": "0.00000012",
+        "completion": "0.0000005",
+        "quantization": "fp4"
+      },
+      {
+        "provider": "Reka",
+        "tag": "reka",
+        "prompt": "0.00000012",
+        "completion": "0.00000064",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "CoreWeave",
+        "tag": "coreweave/fp8",
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "prompt": "0.00000014",
+        "completion": "0.00000042",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Fireworks",
+        "tag": "fireworks/spot",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Alibaba",
+        "tag": "alibaba",
+        "prompt": "0.00000018",
+        "completion": "0.00000072",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Wafer",
+        "tag": "wafer/mxfp4",
+        "prompt": "0.00000019",
+        "completion": "0.00000065",
+        "quantization": "mxfp4"
+      },
+      {
+        "provider": "Cohere",
+        "tag": "cohere/fp8",
+        "prompt": "0.000000195",
+        "completion": "0.00000066",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Ionstream",
+        "tag": "ionstream",
+        "prompt": "0.0000002",
+        "completion": "0.0000007",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp8/priority",
+        "prompt": "0.00000021",
+        "completion": "0.00000063",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Crusoe",
+        "tag": "crusoe/fp8",
+        "prompt": "0.0000002117",
+        "completion": "0.000000876",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Mancer 2",
+        "tag": "mancer/fp8",
+        "prompt": "0.0000002125",
+        "completion": "0.00000075",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "DigitalOcean",
+        "tag": "digitalocean",
+        "prompt": "0.000000225",
+        "completion": "0.0000009",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Makora",
+        "tag": "makora/fp8",
+        "prompt": "0.00000026",
+        "completion": "0.00000117",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Featherless",
+        "tag": "featherless/fp8",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Google",
+        "tag": "google-vertex/global",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "BaseTen",
+        "tag": "baseten/us",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Together",
+        "tag": "together",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "SiliconFlow",
+        "tag": "siliconflow/fp8",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Modal",
+        "tag": "modal",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "BaseTen",
+        "tag": "baseten",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Parasail",
+        "tag": "parasail/fp8",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Fireworks",
+        "tag": "fireworks",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Venice",
+        "tag": "venice/fp8",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Together",
+        "tag": "together/us",
+        "prompt": "0.000000375",
+        "completion": "0.0000015",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Parasail",
+        "tag": "parasail/fast",
+        "prompt": "0.00000045",
+        "completion": "0.0000018",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "Fireworks",
+        "tag": "fireworks/us",
+        "prompt": "0.00000045",
+        "completion": "0.0000018",
+        "quantization": "unknown"
+      }
+    ],
+    "qwen/qwen3.7-plus": [
+      {
+        "provider": "Alibaba",
+        "tag": "alibaba/us-east-1",
+        "prompt": "0.00000032",
+        "completion": "0.00000128",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "Alibaba",
+        "tag": "alibaba",
+        "prompt": "0.00000032",
+        "completion": "0.00000128",
+        "quantization": "unknown"
+      }
+    ],
+    "nvidia/nemotron-3-ultra-550b-a55b:free": [
+      {
+        "provider": "KT",
+        "tag": "kt",
+        "prompt": "0.00000025",
+        "completion": "0.000002",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp4/flex",
+        "prompt": "0.0000004",
+        "completion": "0.00000176",
+        "quantization": "fp4"
+      },
+      {
+        "provider": "CoreWeave",
+        "tag": "coreweave/bf16",
+        "prompt": "0.0000005",
+        "completion": "0.00000215",
+        "quantization": "bf16"
+      },
+      {
+        "provider": "Venice",
+        "tag": "venice/fp8",
+        "prompt": "0.0000005",
+        "completion": "0.0000022",
+        "quantization": "fp8"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp4",
+        "prompt": "0.0000005",
+        "completion": "0.0000022",
+        "quantization": "fp4"
+      },
+      {
+        "provider": "Fireworks",
+        "tag": "fireworks",
+        "prompt": "0.0000006",
+        "completion": "0.0000024",
+        "quantization": "unknown"
+      },
+      {
+        "provider": "BaseTen",
+        "tag": "baseten/fp4/us",
+        "prompt": "0.0000006",
+        "completion": "0.0000024",
+        "quantization": "fp4"
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/fp4/priority",
+        "prompt": "0.00000075",
+        "completion": "0.0000033",
+        "quantization": "fp4"
+      }
+    ]
+  },
+  "started": "2026-12-03T14:01:24.525907+00:00",
+  "finished": "2026-12-03T14:35:50.499441+00:00"
+}
