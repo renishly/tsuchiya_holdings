@@ -13,11 +13,11 @@ on:
       repeats:
         description: "Repeats per model × task × condition"
         required: false
-        default: "3"
+        default: "2"
       deny_pass:
         description: "Also run a second pass with data_collection=deny (Scenario C evidence)"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -29,7 +29,7 @@ concurrency:
 jobs:
   bench:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 170
     defaults:
       run:
         working-directory: v2/experiments/llm_bench
@@ -44,16 +44,23 @@ jobs:
       - name: Probe data routes
         run: python bench.py --probe --models "${{ inputs.models }}"
       - name: Benchmark
+        timeout-minutes: 110      # stop here rather than lose everything: later steps still score and commit
+        continue-on-error: true
         run: python bench.py --models "${{ inputs.models }}" --repeats "${{ inputs.repeats }}"
       - name: Benchmark (data_collection=deny)
-        if: inputs.deny_pass
+        if: always() && inputs.deny_pass
+        timeout-minutes: 30
+        continue-on-error: true
         run: python bench.py --models "${{ inputs.models }}" --repeats 1 --deny-data-collection
       - name: Score, optimise, report
+        if: always()
+        continue-on-error: true
         run: |
           for d in results/*/; do
-            [ -f "$d/calls.jsonl" ] && [ ! -f "$d/report.html" ] && python report.py "$d"
+            if [ -s "$d/calls.jsonl" ] && [ ! -f "$d/report.html" ]; then python report.py "$d" || echo "report failed for $d"; fi
           done
       - name: Commit results
+        if: always()
         run: |
           git config user.name "llm-bench"
           git config user.email "actions@users.noreply.github.com"

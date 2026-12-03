@@ -8,9 +8,9 @@
     {"id": "nvidia/nemotron-3-ultra-550b-a55b:free", "label": "Nemotron 3 Ultra (free)", "family": "Current agent model", "developer_country": "US"}
   ],
   "baseline_model": "anthropic/claude-sonnet-5.5",
-  "repeats": 3,
+  "repeats": 2,
   "temperature": 0,
-  "max_tokens": 12000,
+  "max_tokens": 16000,
   "tasks": {
     "calc": {"skill": "peer-multiples + valuation-combine", "skill_kind": "shared", "runs_per_month": 60,
              "conditions": ["skill"], "sensitive": false,

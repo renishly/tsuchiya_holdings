@@ -27,7 +27,8 @@ import requests
 HERE = Path(__file__).resolve().parent
 SKILLS = HERE.parent.parent / "app" / "skills"
 API = "https://openrouter.ai/api/v1"
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 2
+CALL_TIMEOUT = 300   # seconds; a slower reply counts as a failed attempt
 
 CALC_CARD = """You are a valuation calculator for a university research agent. Use only the numbers given.
 For each case compute, in this order:
@@ -84,17 +85,60 @@ def build_messages(task: str, condition: str, cases: list) -> list[dict]:
     return [{"role": "system", "content": system}, {"role": "user", "content": user}]
 
 
+_ID = re.compile(r"^[CJ]\d{2}$")
+
+
+def _clean_num(v):
+    """'12.3%', '¥1,234', '−0.2' → float; anything else unchanged."""
+    if isinstance(v, str):
+        t = v.strip().replace(",", "").replace("¥", "").replace("−", "-").replace("%", "")
+        if t.lower() in ("null", "none", "nan", "n/a", ""):
+            return None
+        try:
+            return float(t)
+        except ValueError:
+            return v
+    return v
+
+
+def _normalise(d):
+    """Accept {"answers": {...}}, {id: {...}}, a list of {"id": ..., ...}, or answers nested one level deeper."""
+    if isinstance(d, list):
+        d = {str(x.get("id") or x.get("case_id")): x for x in d if isinstance(x, dict) and (x.get("id") or x.get("case_id"))}
+    if not isinstance(d, dict):
+        return None
+    if "answers" in d:
+        return _normalise(d["answers"])
+    if any(_ID.match(str(k)) for k in d):
+        return {k: ({f: _clean_num(v) for f, v in x.items()} if isinstance(x, dict) else x) for k, x in d.items() if _ID.match(str(k))}
+    for v in d.values():                      # e.g. {"results": {...}}
+        n = _normalise(v) if isinstance(v, (dict, list)) else None
+        if n:
+            return n
+    return None
+
+
 def parse_answers(text: str) -> dict | None:
+    """Find the JSON answer in a reply, tolerating code fences, reasoning text before it, trailing commas, NaN and
+    numbers written as strings. Takes the largest JSON object or array in the text that contains case ids."""
     if not text:
         return None
-    t = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-    for cand in (t, t[t.find("{"): t.rfind("}") + 1] if "{" in t else ""):
-        try:
-            d = json.loads(cand)
-            return d.get("answers", d) if isinstance(d, dict) else None
-        except (json.JSONDecodeError, ValueError):
+    t = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
+    t = re.sub(r"```(?:json)?", "", t)
+    t = re.sub(r",\s*([}\]])", r"\1", t)                 # trailing commas
+    t = re.sub(r"\bNaN\b|\bNone\b", "null", t)
+    dec, best = json.JSONDecoder(), None
+    for i, ch in enumerate(t):
+        if ch not in "{[":
             continue
-    return None
+        try:
+            obj, end = dec.raw_decode(t, i)
+        except ValueError:
+            continue
+        n = _normalise(obj)
+        if n and (best is None or len(n) > len(best)):
+            best = n
+    return best
 
 
 def prices() -> dict:
@@ -124,7 +168,7 @@ def call(model: str, messages: list, cfg: dict, deny: bool, key: str) -> dict:
         body["provider"] = {"data_collection": "deny"}
     t0 = time.time()
     try:
-        r = requests.post(f"{API}/chat/completions", json=body, timeout=600,
+        r = requests.post(f"{API}/chat/completions", json=body, timeout=CALL_TIMEOUT,
                           headers={"Authorization": f"Bearer {key}", "X-Title": "Seminar LLM benchmark"})
         sec = time.time() - t0
         d = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
@@ -219,6 +263,7 @@ def main():
             "models": models, "temperature": cfg["temperature"], "list_prices_usd_per_token": {m: price.get(m) for m in models},
             "endpoints": {m: ([] if a.mock else endpoints(m)) for m in models}, "started": dt.datetime.now(dt.timezone.utc).isoformat()}
     rnd = random.Random(7)
+    (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))   # written first: a cut-off run can still be scored
     log = open(out / "calls.jsonl", "w", encoding="utf-8")
     order = [(m, t, c, r) for r in range(1, repeats + 1) for t in a.tasks.split(",") for c in cfg["tasks"][t]["conditions"] for m in models]
     for i, (m, t, c, r) in enumerate(order, 1):
@@ -230,7 +275,7 @@ def main():
             list_cost = ((res.get("prompt_tokens") or 0) * lp.get("prompt", 0) + (res.get("completion_tokens") or 0) * lp.get("completion", 0)) if lp else None
             row = {"model": m, "task": t, "condition": c, "repeat": r, "attempt": attempt, **{k: v for k, v in res.items() if k != "text"},
                    "list_cost_usd": list_cost, "parsed": parsed is not None, "answers": parsed,
-                   "raw_head": (res.get("text") or "")[:400] if parsed is None else ""}
+                   "raw": (res.get("text") or "")[:20000] if parsed is None else ""}
             log.write(json.dumps(row, ensure_ascii=False) + "\n")
             log.flush()
             print(f"[{i}/{len(order)}] {m} {t}/{c} r{r} a{attempt}: status {res.get('status')} parsed {parsed is not None} "
