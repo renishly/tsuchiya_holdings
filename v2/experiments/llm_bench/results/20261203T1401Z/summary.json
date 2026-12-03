@@ -21,12 +21,12 @@
       "reasoning_tokens": 5564,
       "billed_usd_per_result": 0.003695,
       "list_usd_per_result": 0.003695,
-      "seconds_per_result": 26.573505878448486,
+      "seconds_per_result": 26.47861385345459,
       "providers": [
         "Claude Platform on AWS"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "by_field": {
         "target_pe": 1.0,
@@ -59,7 +59,7 @@
       "seconds_per_result": null,
       "providers": [],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "reasoning_tokens": 2332,
       "billed_usd_per_result": 0.0021281,
       "list_usd_per_result": 0.0021281,
-      "seconds_per_result": 13.00024676322937,
+      "seconds_per_result": 12.986024379730225,
       "providers": [
         "Claude Platform on AWS"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "mae_pp": 1.6379353645671337,
       "brier": 0.230625
@@ -108,12 +108,12 @@
       "reasoning_tokens": 4881,
       "billed_usd_per_result": 0.06697,
       "list_usd_per_result": 0.06697,
-      "seconds_per_result": 39.93052387237549,
+      "seconds_per_result": 39.84920048713684,
       "providers": [
         "Claude Platform on AWS"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "by_field": {
         "target_pe": 1.0,
@@ -146,7 +146,7 @@
       "seconds_per_result": null,
       "providers": [],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ]
     },
     {
@@ -167,12 +167,12 @@
       "reasoning_tokens": 0,
       "billed_usd_per_result": 0.019242,
       "list_usd_per_result": 0.019242000000000002,
-      "seconds_per_result": 5.727534294128418,
+      "seconds_per_result": 5.643749713897705,
       "providers": [
         "Claude Platform on AWS"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "mae_pp": 1.6007194960603817,
       "brier": 0.23137857142857143
@@ -195,12 +195,12 @@
       "reasoning_tokens": 10949,
       "billed_usd_per_result": 0.00625734,
       "list_usd_per_result": 0.005831903499999999,
-      "seconds_per_result": 32.72045040130615,
+      "seconds_per_result": 32.94427180290222,
       "providers": [
         "Relace"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "by_field": {
         "target_pe": 1.0,
@@ -233,7 +233,7 @@
       "seconds_per_result": null,
       "providers": [],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ]
     },
     {
@@ -254,12 +254,12 @@
       "reasoning_tokens": 13848,
       "billed_usd_per_result": 0.00913909,
       "list_usd_per_result": 0.007201854999999999,
-      "seconds_per_result": 79.03978848457336,
+      "seconds_per_result": 79.07417964935303,
       "providers": [
         "InferenceNet"
       ],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ],
       "mae_pp": 1.6735623769964996,
       "brier": 0.2617892857142857
@@ -354,7 +354,7 @@
       "task": "calc",
       "condition": "skill",
       "repeats": 2,
-      "attempts": 3,
+      "attempts": 2,
       "successes": 0,
       "success_rate": 0.0,
       "error_rate": 1.0,
@@ -370,8 +370,7 @@
       "seconds_per_result": null,
       "providers": [],
       "errors": [
-        "200: unparseable reply",
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ]
     },
     {
@@ -395,7 +394,7 @@
       "seconds_per_result": null,
       "providers": [],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
       ]
     },
     {
@@ -404,27 +403,23 @@
       "condition": "skill",
       "repeats": 2,
       "attempts": 2,
-      "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
-      "quality": 0.6071428571428571,
+      "successes": 0,
+      "success_rate": 0.0,
+      "error_rate": 1.0,
+      "retries_per_result": null,
+      "quality": 0.0,
       "quality_sd": 0.0,
       "consistency": null,
-      "prompt_tokens": 3355,
-      "completion_tokens": 12188,
-      "reasoning_tokens": 11328,
-      "billed_usd_per_result": 0.01667424,
-      "list_usd_per_result": 0.01667424,
-      "seconds_per_result": 196.7647578716278,
-      "providers": [
-        "Alibaba"
-      ],
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "reasoning_tokens": null,
+      "billed_usd_per_result": null,
+      "list_usd_per_result": null,
+      "seconds_per_result": null,
+      "providers": [],
       "errors": [
-        "403: Workspace lifetime budget of $1.00 exceeded. Contact your org admin. $1.01 of $1.00 used; does not reset. Limit: Wo"
-      ],
-      "mae_pp": 1.6233406270572601,
-      "brier": 0.22839285714285715
+        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
+      ]
     }
   ],
   "judge_benchmarks": {
@@ -857,6 +852,16 @@
       ]
     },
     "started": "2026-12-03T14:01:24.525907+00:00",
-    "finished": "2026-12-03T14:35:50.499441+00:00"
+    "request_extra": {
+      "qwen/qwen3.7-plus": {
+        "reasoning": {
+          "max_tokens": 8000
+        }
+      }
+    },
+    "resumed": [
+      "2026-12-03T14:50:20.752673+00:00"
+    ],
+    "finished": "2026-12-03T14:50:22.523191+00:00"
   }
 }
