@@ -3,56 +3,56 @@
   "mock": false,
   "inputs": {
     "anthropic/claude-haiku-5.5 | calc": {
-      "q": 1.0,
+      "q": 0.9928571428571429,
       "success": 1.0,
-      "exec": 0.003695,
+      "exec": 0.00356375,
       "retry": 0.0,
-      "sec": 26.411481618881226,
+      "sec": 25.12116014957428,
       "rho": 0.1,
       "approved": true
     },
     "anthropic/claude-haiku-5.5 | judge": {
       "q": 0.5357142857142857,
       "success": 1.0,
-      "exec": 0.0021281,
+      "exec": 0.00202685,
       "retry": 0.0,
-      "sec": 12.941967248916626,
+      "sec": 12.223004460334778,
       "rho": 0.1,
       "approved": true
     },
     "anthropic/claude-sonnet-5.5 | calc": {
       "q": 1.0,
       "success": 1.0,
-      "exec": 0.06697,
+      "exec": 0.06858500000000001,
       "retry": 0.0,
-      "sec": 39.79267716407776,
+      "sec": 40.930148124694824,
       "rho": 0.1,
       "approved": true
     },
     "anthropic/claude-sonnet-5.5 | judge": {
-      "q": 0.6428571428571429,
+      "q": 0.625,
       "success": 1.0,
       "exec": 0.019242,
       "retry": 0.0,
-      "sec": 5.592364549636841,
+      "sec": 5.679312109947205,
       "rho": 0.1,
       "approved": true
     },
     "deepseek/deepseek-v4.1-flash | calc": {
       "q": 1.0,
       "success": 1.0,
-      "exec": 0.00625734,
+      "exec": 0.0070242099999999995,
       "retry": 0.0,
-      "sec": 32.659785985946655,
+      "sec": 35.060720562934875,
       "rho": 0.3,
       "approved": true
     },
     "deepseek/deepseek-v4.1-flash | judge": {
-      "q": 0.5714285714285714,
+      "q": 0.5535714285714286,
       "success": 1.0,
-      "exec": 0.00913909,
-      "retry": 0.0,
-      "sec": 78.96790409088135,
+      "exec": 0.0057791198,
+      "retry": 0.00392723875,
+      "sec": 96.8349221944809,
       "rho": 0.3,
       "approved": true
     },
@@ -73,6 +73,24 @@
       "sec": 175.81170523166656,
       "rho": 0.7,
       "approved": false
+    },
+    "qwen/qwen3.7-plus | calc": {
+      "q": 0.7642857142857142,
+      "success": 1.0,
+      "exec": 0.01334656,
+      "retry": 0.0,
+      "sec": 156.43233716487885,
+      "rho": 0.3,
+      "approved": true
+    },
+    "qwen/qwen3.7-plus | judge": {
+      "q": 0.6071428571428572,
+      "success": 1.0,
+      "exec": 0.01120864,
+      "retry": 0.0,
+      "sec": 129.15166926383972,
+      "rho": 0.3,
+      "approved": true
     }
   },
   "q_min": {
@@ -86,58 +104,58 @@
         "calc": "anthropic/claude-sonnet-5.5",
         "judge": "anthropic/claude-sonnet-5.5"
       },
-      "monthly_cost_usd": 13.695945523809524,
+      "monthly_cost_usd": 14.269036,
       "cost_parts": {
-        "exec": 4.172136,
+        "exec": 4.269036,
         "retry": 0.0,
-        "verify": 9.523809523809524,
+        "verify": 10.0,
         "risk": 0.0
       },
       "quality": {
         "calc": 1.0,
-        "judge": 0.6428571428571429
+        "judge": 0.625
       },
-      "overall_quality": 0.9579831932773109,
+      "overall_quality": 0.9558823529411764,
       "check_enumeration_equal": true
     },
     "B cost-optimal": {
       "feasible": true,
       "allocation": {
-        "calc": "anthropic/claude-haiku-5.5",
-        "judge": "anthropic/claude-sonnet-5.5"
+        "calc": "deepseek/deepseek-v4.1-flash",
+        "judge": "nvidia/nemotron-3-ultra-550b-a55b:free"
       },
-      "monthly_cost_usd": 9.899445523809524,
+      "monthly_cost_usd": 10.4214526,
       "cost_parts": {
-        "exec": 0.37563599999999997,
+        "exec": 0.42145259999999996,
         "retry": 0.0,
-        "verify": 9.523809523809524,
+        "verify": 10.0,
         "risk": 0.0
       },
       "quality": {
         "calc": 1.0,
-        "judge": 0.6428571428571429
+        "judge": 0.625
       },
-      "overall_quality": 0.9579831932773109,
+      "overall_quality": 0.9558823529411764,
       "check_enumeration_equal": true
     },
     "C security-constrained": {
       "feasible": true,
       "allocation": {
-        "calc": "anthropic/claude-haiku-5.5",
-        "judge": "anthropic/claude-sonnet-5.5"
+        "judge": "anthropic/claude-sonnet-5.5",
+        "calc": "deepseek/deepseek-v4.1-flash"
       },
-      "monthly_cost_usd": 9.899445523809524,
+      "monthly_cost_usd": 10.5753886,
       "cost_parts": {
-        "exec": 0.37563599999999997,
+        "exec": 0.5753885999999999,
         "retry": 0.0,
-        "verify": 9.523809523809524,
+        "verify": 10.0,
         "risk": 0.0
       },
       "quality": {
         "calc": 1.0,
-        "judge": 0.6428571428571429
+        "judge": 0.625
       },
-      "overall_quality": 0.9579831932773109,
+      "overall_quality": 0.9558823529411764,
       "check_enumeration_equal": true
     },
     "E risk-constrained": {
@@ -146,18 +164,18 @@
         "calc": "anthropic/claude-haiku-5.5",
         "judge": "anthropic/claude-sonnet-5.5"
       },
-      "monthly_cost_usd": 43.89944552380952,
+      "monthly_cost_usd": 45.08204671428571,
       "cost_parts": {
-        "exec": 0.37563599999999997,
+        "exec": 0.367761,
         "retry": 0.0,
-        "verify": 9.523809523809524,
+        "verify": 10.714285714285712,
         "risk": 34.0
       },
       "quality": {
-        "calc": 1.0,
-        "judge": 0.6428571428571429
+        "calc": 0.9928571428571429,
+        "judge": 0.625
       },
-      "overall_quality": 0.9579831932773109,
+      "overall_quality": 0.9495798319327731,
       "check_enumeration_equal": true
     },
     "F code allowed": {
@@ -187,61 +205,61 @@
         "value": 0.8,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.85,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.9,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.95,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.98,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 1.0,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       }
     ],
     "judge quality floor": [
@@ -249,41 +267,41 @@
         "value": 0.4,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.5,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.55,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.6,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.65,
@@ -302,28 +320,28 @@
           "judge": "anthropic/claude-sonnet-5.5",
           "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8655,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.3647,
+        "overall_quality": 0.956
       },
       {
         "value": 1,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 2,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.9968,
+        "overall_quality": 0.956
       },
       {
         "value": 5,
@@ -332,8 +350,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 11.082,
+        "overall_quality": 0.95
       },
       {
         "value": 10,
@@ -342,8 +360,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 11.082,
+        "overall_quality": 0.95
       },
       {
         "value": 50,
@@ -352,8 +370,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 11.082,
+        "overall_quality": 0.95
       }
     ],
     "Claude price ×": [
@@ -361,31 +379,31 @@
         "value": 0.25,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.6177,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.4599,
+        "overall_quality": 0.956
       },
       {
         "value": 0.5,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.7116,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.4984,
+        "overall_quality": 0.956
       },
       {
         "value": 1,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 2,
@@ -394,18 +412,18 @@
           "judge": "anthropic/claude-sonnet-5.5",
           "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 10.2071,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.7293,
+        "overall_quality": 0.956
       },
       {
         "value": 4,
         "feasible": true,
         "allocation": {
-          "judge": "anthropic/claude-sonnet-5.5",
-          "calc": "deepseek/deepseek-v4.1-flash"
+          "calc": "deepseek/deepseek-v4.1-flash",
+          "judge": "qwen/qwen3.7-plus"
         },
-        "monthly_cost_usd": 10.515,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.9873,
+        "overall_quality": 0.954
       }
     ],
     "retry/error frequency ×": [
@@ -413,51 +431,51 @@
         "value": 1,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 2,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 3,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 5,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 10,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       }
     ],
     "risk cost λ (Scenario E)": [
@@ -465,11 +483,11 @@
         "value": 0,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 0.0001,
@@ -478,8 +496,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 13.2994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 14.482,
+        "overall_quality": 0.95
       },
       {
         "value": 0.001,
@@ -488,8 +506,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 43.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 45.082,
+        "overall_quality": 0.95
       },
       {
         "value": 0.01,
@@ -498,8 +516,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 349.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 351.082,
+        "overall_quality": 0.95
       },
       {
         "value": 0.05,
@@ -508,8 +526,8 @@
           "calc": "anthropic/claude-haiku-5.5",
           "judge": "anthropic/claude-sonnet-5.5"
         },
-        "monthly_cost_usd": 1709.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 1711.082,
+        "overall_quality": 0.95
       }
     ],
     "reviewer cost USD/h": [
@@ -518,50 +536,50 @@
         "feasible": true,
         "allocation": {
           "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "qwen/qwen3.7-plus"
         },
-        "monthly_cost_usd": 0.3756,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 0.3035,
+        "overall_quality": 0.947
       },
       {
         "value": 5,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 5.1375,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 5.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 10,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 9.8994,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 10.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 30,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 28.9471,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 30.5754,
+        "overall_quality": 0.956
       },
       {
         "value": 60,
         "feasible": true,
         "allocation": {
-          "calc": "anthropic/claude-haiku-5.5",
-          "judge": "anthropic/claude-sonnet-5.5"
+          "judge": "anthropic/claude-sonnet-5.5",
+          "calc": "deepseek/deepseek-v4.1-flash"
         },
-        "monthly_cost_usd": 57.5185,
-        "overall_quality": 0.958
+        "monthly_cost_usd": 60.5754,
+        "overall_quality": 0.956
       }
     ]
   }
