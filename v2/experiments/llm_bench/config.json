@@ -4,7 +4,8 @@
     {"id": "anthropic/claude-sonnet-5.5", "label": "Claude Sonnet 5.5", "family": "Claude (baseline)", "developer_country": "US"},
     {"id": "anthropic/claude-haiku-5.5", "label": "Claude Haiku 5.5", "family": "Claude", "developer_country": "US"},
     {"id": "deepseek/deepseek-v4.1-flash", "label": "DeepSeek V4.1 Flash", "family": "Chinese-developed", "developer_country": "CN"},
-    {"id": "qwen/qwen3.7-plus", "label": "Qwen 3.7 Plus", "family": "Chinese-developed", "developer_country": "CN"},
+    {"id": "qwen/qwen3.7-plus", "label": "Qwen 3.7 Plus", "family": "Chinese-developed", "developer_country": "CN",
+     "request_extra": {"reasoning": {"max_tokens": 8000}}, "_why": "uncapped, it spent all 16,000 output tokens reasoning and never answered the calc task (runs 03 Dec)"},
     {"id": "nvidia/nemotron-3-ultra-550b-a55b:free", "label": "Nemotron 3 Ultra (free)", "family": "Current agent model", "developer_country": "US"}
   ],
   "baseline_model": "anthropic/claude-sonnet-5.5",

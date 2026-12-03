@@ -14,6 +14,14 @@ on:
         description: "Repeats per model × task × condition"
         required: false
         default: "2"
+      resume:
+        description: "Run id in results/ to complete (only the missing calls are made; blank = new run)"
+        required: false
+        default: ""
+      max_spend:
+        description: "Stop once this run has spent this many USD"
+        required: false
+        default: "0.50"
       deny_pass:
         description: "Also run a second pass with data_collection=deny (Scenario C evidence)"
         type: boolean
@@ -42,11 +50,12 @@ jobs:
           python-version: "3.12"
       - run: pip install requests numpy scipy matplotlib
       - name: Probe data routes
+        if: inputs.resume == ''
         run: python bench.py --probe --models "${{ inputs.models }}"
       - name: Benchmark
         timeout-minutes: 110      # stop here rather than lose everything: later steps still score and commit
         continue-on-error: true
-        run: python bench.py --models "${{ inputs.models }}" --repeats "${{ inputs.repeats }}"
+        run: python bench.py --models "${{ inputs.models }}" --repeats "${{ inputs.repeats }}" --max-spend "${{ inputs.max_spend }}" ${{ inputs.resume != '' && format('--resume {0}', inputs.resume) || '' }}
       - name: Benchmark (data_collection=deny)
         if: always() && inputs.deny_pass
         timeout-minutes: 30
@@ -57,7 +66,7 @@ jobs:
         continue-on-error: true
         run: |
           for d in results/*/; do
-            if [ -s "$d/calls.jsonl" ] && [ ! -f "$d/report.html" ]; then python report.py "$d" || echo "report failed for $d"; fi
+            if [ -s "$d/calls.jsonl" ] && { [ ! -f "$d/report.html" ] || [ "$d" = "results/${{ inputs.resume }}/" ]; }; then python report.py "$d" || echo "report failed for $d"; fi
           done
       - name: Commit results
         if: always()

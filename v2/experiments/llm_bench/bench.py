@@ -166,6 +166,9 @@ def call(model: str, messages: list, cfg: dict, deny: bool, key: str) -> dict:
             "usage": {"include": True}}
     if deny:
         body["provider"] = {"data_collection": "deny"}
+    extra = next((x for x in cfg["models"] if x["id"] == model), {}).get("request_extra")
+    if extra:   # per-model deployment setting, e.g. a reasoning-token cap (recorded in meta.json)
+        body.update(extra)
     t0 = time.time()
     try:
         r = requests.post(f"{API}/chat/completions", json=body, timeout=CALL_TIMEOUT,
@@ -235,6 +238,8 @@ def main():
     ap.add_argument("--repeats", type=int, default=0)
     ap.add_argument("--deny-data-collection", action="store_true")
     ap.add_argument("--mock", action="store_true")
+    ap.add_argument("--max-spend", type=float, default=0.50, help="stop once this run's billed USD exceeds this")
+    ap.add_argument("--resume", default="", help="run id in results/: add only the missing calls to that run")
     ap.add_argument("--probe", action="store_true", help="only run the data-route probe and update risk.json")
     a = ap.parse_args()
     cfg = json.loads((HERE / "config.json").read_text())
@@ -255,18 +260,45 @@ def main():
         return
     cases = {t: json.loads((HERE / "cases" / f"{t}.json").read_text()) for t in ("calc", "judge")}
     answers = json.loads((HERE / "cases" / "answers.json").read_text())
-    run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%MZ") + ("-deny" if a.deny_data_collection else "")
+    run_id = a.resume or (dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%MZ") + ("-deny" if a.deny_data_collection else ""))
     out = HERE / ("results_mock" if a.mock else "results") / run_id
     out.mkdir(parents=True, exist_ok=True)
     price = prices()   # public list, no key needed (also used to cost mock runs)
+    done, kept, old_meta = set(), [], {}
+    if a.resume:
+        # Keep every attempt of the earlier run except account-side refusals (403: the workspace budget ran out),
+        # which say nothing about the model, and attempts made under a model setting that has since changed.
+        old_meta = json.loads((out / "meta.json").read_text())
+        changed = {x["id"] for x in cfg["models"] if x.get("request_extra")} - set(old_meta.get("request_extra", {}))
+        for l in open(out / "calls.jsonl", encoding="utf-8"):
+            c = json.loads(l)
+            if c.get("status") == 403 or c["model"] in changed:
+                continue
+            kept.append(l)
+            if c["parsed"]:
+                done.add((c["model"], c["task"], c["condition"], c["repeat"]))
     meta = {"run_id": run_id, "mock": a.mock, "deny_data_collection": a.deny_data_collection, "repeats": repeats,
             "models": models, "temperature": cfg["temperature"], "list_prices_usd_per_token": {m: price.get(m) for m in models},
             "endpoints": {m: ([] if a.mock else endpoints(m)) for m in models}, "started": dt.datetime.now(dt.timezone.utc).isoformat()}
     rnd = random.Random(7)
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))   # written first: a cut-off run can still be scored
+    meta["request_extra"] = {x["id"]: x["request_extra"] for x in cfg["models"] if x.get("request_extra")}
+    if a.resume:
+        meta["started"] = old_meta.get("started")
+        meta["resumed"] = old_meta.get("resumed", []) + [dt.datetime.now(dt.timezone.utc).isoformat()]
+        meta["endpoints"] = old_meta.get("endpoints") or meta["endpoints"]
+    (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
     log = open(out / "calls.jsonl", "w", encoding="utf-8")
-    order = [(m, t, c, r) for r in range(1, repeats + 1) for t in a.tasks.split(",") for c in cfg["tasks"][t]["conditions"] for m in models]
+    log.writelines(kept)
+    log.flush()
+    order = [(m, t, c, r) for r in range(1, repeats + 1) for t in a.tasks.split(",") for c in cfg["tasks"][t]["conditions"]
+             for m in models if (m, t, c, r) not in done]
+    spent = 0.0
     for i, (m, t, c, r) in enumerate(order, 1):
+        if spent > a.max_spend:
+            print(f"spending cap reached (${spent:.3f} > ${a.max_spend:.2f}); stopping with {len(order) - i + 1} calls not made", flush=True)
+            meta["stopped_at_spend_cap"] = round(spent, 4)
+            break
         msgs = build_messages(t, c, cases[t])
         for attempt in range(1, MAX_ATTEMPTS + 1):
             res = mock_call(m, t, c, cases[t], answers, rnd) if a.mock else call(m, msgs, cfg, a.deny_data_collection, key)
@@ -276,6 +308,7 @@ def main():
             row = {"model": m, "task": t, "condition": c, "repeat": r, "attempt": attempt, **{k: v for k, v in res.items() if k != "text"},
                    "list_cost_usd": list_cost, "parsed": parsed is not None, "answers": parsed,
                    "raw": (res.get("text") or "")[:20000] if parsed is None else ""}
+            spent += row.get("billed_usd") or row.get("list_cost_usd") or 0.0
             log.write(json.dumps(row, ensure_ascii=False) + "\n")
             log.flush()
             print(f"[{i}/{len(order)}] {m} {t}/{c} r{r} a{attempt}: status {res.get('status')} parsed {parsed is not None} "
