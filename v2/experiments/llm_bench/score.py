@@ -98,7 +98,8 @@ def consistency(task: str, results: list[dict]) -> float | None:
 
 
 def summarise(run: Path) -> dict:
-    calls = [json.loads(l) for l in open(run / "calls.jsonl", encoding="utf-8")]
+    # 403 = the account refused the call (budget or key limit): says nothing about the model, so it is left out
+    calls = [c for c in (json.loads(l) for l in open(run / "calls.jsonl", encoding="utf-8")) if c.get("status") != 403]
     meta = json.loads((run / "meta.json").read_text())
     key = json.loads((HERE / "cases" / "answers.json").read_text())
     groups = defaultdict(list)

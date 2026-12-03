@@ -7,12 +7,12 @@
       "model": "anthropic/claude-haiku-5.5",
       "task": "calc",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 1.0,
       "quality_sd": 0.0,
       "consistency": null,
@@ -21,13 +21,11 @@
       "reasoning_tokens": 5564,
       "billed_usd_per_result": 0.003695,
       "list_usd_per_result": 0.003695,
-      "seconds_per_result": 26.47861385345459,
+      "seconds_per_result": 26.411481618881226,
       "providers": [
         "Claude Platform on AWS"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "by_field": {
         "target_pe": 1.0,
         "target_ev_ebitda": 1.0,
@@ -41,37 +39,13 @@
     {
       "model": "anthropic/claude-haiku-5.5",
       "task": "judge",
-      "condition": "no_skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
-    },
-    {
-      "model": "anthropic/claude-haiku-5.5",
-      "task": "judge",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 0.5357142857142857,
       "quality_sd": 0.0,
       "consistency": null,
@@ -80,13 +54,11 @@
       "reasoning_tokens": 2332,
       "billed_usd_per_result": 0.0021281,
       "list_usd_per_result": 0.0021281,
-      "seconds_per_result": 12.986024379730225,
+      "seconds_per_result": 12.941967248916626,
       "providers": [
         "Claude Platform on AWS"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "mae_pp": 1.6379353645671337,
       "brier": 0.230625
     },
@@ -94,12 +66,12 @@
       "model": "anthropic/claude-sonnet-5.5",
       "task": "calc",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 1.0,
       "quality_sd": 0.0,
       "consistency": null,
@@ -108,13 +80,11 @@
       "reasoning_tokens": 4881,
       "billed_usd_per_result": 0.06697,
       "list_usd_per_result": 0.06697,
-      "seconds_per_result": 39.84920048713684,
+      "seconds_per_result": 39.79267716407776,
       "providers": [
         "Claude Platform on AWS"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "by_field": {
         "target_pe": 1.0,
         "target_ev_ebitda": 1.0,
@@ -128,37 +98,13 @@
     {
       "model": "anthropic/claude-sonnet-5.5",
       "task": "judge",
-      "condition": "no_skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
-    },
-    {
-      "model": "anthropic/claude-sonnet-5.5",
-      "task": "judge",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 0.6428571428571429,
       "quality_sd": 0.0,
       "consistency": null,
@@ -167,13 +113,11 @@
       "reasoning_tokens": 0,
       "billed_usd_per_result": 0.019242,
       "list_usd_per_result": 0.019242000000000002,
-      "seconds_per_result": 5.643749713897705,
+      "seconds_per_result": 5.592364549636841,
       "providers": [
         "Claude Platform on AWS"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "mae_pp": 1.6007194960603817,
       "brier": 0.23137857142857143
     },
@@ -181,12 +125,12 @@
       "model": "deepseek/deepseek-v4.1-flash",
       "task": "calc",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 1.0,
       "quality_sd": 0.0,
       "consistency": null,
@@ -195,13 +139,11 @@
       "reasoning_tokens": 10949,
       "billed_usd_per_result": 0.00625734,
       "list_usd_per_result": 0.005831903499999999,
-      "seconds_per_result": 32.94427180290222,
+      "seconds_per_result": 32.659785985946655,
       "providers": [
         "Relace"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "by_field": {
         "target_pe": 1.0,
         "target_ev_ebitda": 1.0,
@@ -215,37 +157,13 @@
     {
       "model": "deepseek/deepseek-v4.1-flash",
       "task": "judge",
-      "condition": "no_skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
-    },
-    {
-      "model": "deepseek/deepseek-v4.1-flash",
-      "task": "judge",
       "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
+      "repeats": 1,
+      "attempts": 1,
       "successes": 1,
-      "success_rate": 0.5,
-      "error_rate": 0.5,
-      "retries_per_result": 1.0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "retries_per_result": 0.0,
       "quality": 0.5714285714285714,
       "quality_sd": 0.0,
       "consistency": null,
@@ -254,13 +172,11 @@
       "reasoning_tokens": 13848,
       "billed_usd_per_result": 0.00913909,
       "list_usd_per_result": 0.007201854999999999,
-      "seconds_per_result": 79.07417964935303,
+      "seconds_per_result": 78.96790409088135,
       "providers": [
         "InferenceNet"
       ],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ],
+      "errors": [],
       "mae_pp": 1.6735623769964996,
       "brier": 0.2617892857142857
     },
@@ -348,78 +264,6 @@
       "errors": [],
       "mae_pp": 1.6248729232566823,
       "brier": 0.22760985714285714
-    },
-    {
-      "model": "qwen/qwen3.7-plus",
-      "task": "calc",
-      "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
-    },
-    {
-      "model": "qwen/qwen3.7-plus",
-      "task": "judge",
-      "condition": "no_skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
-    },
-    {
-      "model": "qwen/qwen3.7-plus",
-      "task": "judge",
-      "condition": "skill",
-      "repeats": 2,
-      "attempts": 2,
-      "successes": 0,
-      "success_rate": 0.0,
-      "error_rate": 1.0,
-      "retries_per_result": null,
-      "quality": 0.0,
-      "quality_sd": 0.0,
-      "consistency": null,
-      "prompt_tokens": null,
-      "completion_tokens": null,
-      "reasoning_tokens": null,
-      "billed_usd_per_result": null,
-      "list_usd_per_result": null,
-      "seconds_per_result": null,
-      "providers": [],
-      "errors": [
-        "403: Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/tsuchibot-workspace/keys/0386e46"
-      ]
     }
   ],
   "judge_benchmarks": {

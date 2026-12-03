@@ -54,7 +54,8 @@ def load(run: Path):
 def table(s: dict, cfg: dict, risk: dict, condition="skill") -> dict:
     """Per (model, task): quality, success, cost split, seconds, risk; from the summary rows."""
     rows = {}
-    calls = [json.loads(l) for l in open(HERE / ("results_mock" if s.get("mock") else "results") / s["run"] / "calls.jsonl")]
+    calls = [c for c in (json.loads(l) for l in open(HERE / ("results_mock" if s.get("mock") else "results") / s["run"] / "calls.jsonl"))
+             if c.get("status") != 403]
     for r in s["rows"]:
         if r["condition"] != condition or not r["successes"]:
             continue
