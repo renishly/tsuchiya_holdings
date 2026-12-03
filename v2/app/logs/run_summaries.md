@@ -158,3 +158,45 @@ Model calls: 0; tokens in/out: 0/0; models: (none)
 
 ### Next planned
 steady
+
+## R-20261204-055924 — scheduled
+
+- Start / end (JST): 2026-12-04T05:59:24+09:00 / 2026-12-04T06:02:52+09:00
+- Iterations: 34; web requests by domain: {"www.tsuchiya.co.jp": 4, "irbank.net": 3, "www.tamahome.jp": 10, "www.nihonhouse-hd.co.jp": 5, "www.grandy.co.jp": 3, "www.stat-search.boj.or.jp": 1, "api.edinet-fsa.go.jp": 2, "www.tsuchiyahome.jp": 1, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: ['filings'].
+Review events: steady did not complete cleanly: {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 51, "changed": 0, "conflicts": 0, "total": 2783}, "filings": {"new": []}, "marketing": {"filings": {"values": 83, "ga
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 51, "changed": 0, "conflicts": 0, "total": 2783}, "filings": {"new": []}, "marketing": {"filings": {"values": 83, "gaps": ["土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31", "土屋ホールディングス FY ending 2017-10-31: o
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Review: Steady run completed core work (metrics saved: 2,783 rows, 51 added; P9 done) but marketing collection has data gaps: 土屋HD advertising spend not disclosed for FY2025, order tables missing for 土屋HD FY2017 and 日本ハウスHD FY2024, and a tsuchiya modelhouse path error (`/modelhouse/9583`). These are source-availability issues, not code failures; a re-run would not resolve them.
+
+No valuation moves since last review (2026-12-02 20:21): Average Valuated Price 179.372 (0%), Target P/E 10.9025 (0%), Target EV/EBITDA 10.6086 (0%), stock price ¥206 (0%). Peer inputs unchanged. 7-day history shows modest drift (Target P/E −4.4% from 11.41 to 10.90; Target EV/EBITDA −3.0% from 10.94 to 10.61) but all within the last-review snapshot. Nothing further to delegate.
+Model calls: 2; tokens in/out: 8248/1085; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 2783 rows total; 51 written this run
+- Alternative Data: 5591 rows total; 101 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261129-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady

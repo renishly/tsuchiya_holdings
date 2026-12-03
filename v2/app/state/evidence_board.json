@@ -2206,40 +2206,50 @@
    "source": "EDINET (universe companies)",
    "topic": "company and peers",
    "first_seen": "2026-12-02T20:19:37+09:00"
+  },
+  "E-6042735b": {
+   "id": "E-6042735b",
+   "date": "2026-12-03",
+   "ticker": "1911",
+   "title": "住友林業株式会社: 臨時報告書",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZLRJ",
+   "source": "EDINET (universe companies)",
+   "topic": "company and peers",
+   "first_seen": "2026-12-04T06:00:58+09:00"
   }
  },
  "last_check": "2026-12-02T20:21:07+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-03T01:48:55+09:00",
+   "checked": "2026-12-04T06:00:53+09:00",
    "error": null,
-   "seen": 10,
+   "seen": 9,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-03T01:49:00+09:00",
+   "checked": "2026-12-04T06:00:57+09:00",
    "error": null,
    "seen": 12,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-03T01:49:00+09:00",
+   "checked": "2026-12-04T06:00:58+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-03T01:49:02+09:00",
+   "checked": "2026-12-04T06:00:58+09:00",
    "error": null,
    "seen": 1,
-   "added": 0,
-   "added_at": "2026-12-02T20:19:37+09:00"
+   "added": 1,
+   "added_at": "2026-12-04T06:00:58+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-03T01:49:56+09:00",
+   "checked": "2026-12-04T06:02:04+09:00",
    "error": "429: server busy or error",
    "seen": 16,
    "added": 8,
