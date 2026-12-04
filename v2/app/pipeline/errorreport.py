@@ -33,6 +33,7 @@ SITE_ROLE = {  # domain -> (area, severity when it fails, why)
     "www.nihonhouse-hd.co.jp": ("Peers", "medium", "peer 決算短信 feed the peer multiples; marketing pages are supporting data only"),
     "www.grandy.co.jp": ("Peers", "medium", "peer 決算短信 feed the peer multiples; marketing pages are supporting data only"),
 }
+EVIDENCE_ONLY_SITES = {"api.gdeltproject.org"}   # A60: their failures are reported from the evidence board
 PEER_SITES = {"www.tamahome.jp", "www.nihonhouse-hd.co.jp", "www.grandy.co.jp"}
 KEY_METHODS = ["Target Price (P/E, v2.005)", "Target Price (EV/EBITDA, forward, F1)", "Target Price (own history, P/B, M2)",
                "Target Price (own history, EV/EBITDA, M2)", "Target Price (M1, P/B regression)", "Target Price (M1, EV/EBITDA regression)"]
@@ -73,6 +74,8 @@ def collect(st, cr: dict, base) -> list[dict]:
             host = url.split("/")[2] if "//" in url else "?"
             if host in known:
                 continue   # listed once below as a known outage
+            if host in EVIDENCE_ONLY_SITES:
+                continue   # listed once under "Debate evidence" from the evidence board's status
             if host in PEER_SITES and not any(k in url.lower() for k in ("/ir", ".pdf")):
                 continue   # a peer's marketing page: listed under "Marketing data" from the collector's status
             fails.setdefault(host, []).append(o[:80])
@@ -180,11 +183,18 @@ def collect(st, cr: dict, base) -> list[dict]:
     import evidence
     b = evidence.load_board()
     live = (os.getenv("DEBATE_SIGNAL_MODE") or "shadow").lower() == "live"
+    citable = {k: c for k, _l, _w, c in htmlpages.SOURCE_ROWS}
     for k, s in (b.get("sources") or {}).items():
-        if s.get("error"):
-            _issue(out, "Debate evidence", f"{k}: {s['error'][:100]}", "medium" if live else "low",
-                   "fewer items reach the news scouts" + ("; the Debate Signal is live in Md" if live else "; the Debate Signal is in shadow mode, so Md is unchanged"),
+        if not s.get("error"):
+            continue
+        if not citable.get(k, True):   # A60: context-only headlines (GDELT) never open the gate or get cited
+            _issue(out, "Debate evidence", f"{k}: {s['error'][:100]}", "low",
+                   "context-only headlines for the news scouts; never cited and never open the debate, so Md is unchanged",
                    (s.get("checked") or "")[:16].replace("T", " "))
+            continue
+        _issue(out, "Debate evidence", f"{k}: {s['error'][:100]}", "medium" if live else "low",
+               "fewer items reach the news scouts" + ("; the Debate Signal is live in Md" if live else "; the Debate Signal is in shadow mode, so Md is unchanged"),
+               (s.get("checked") or "")[:16].replace("T", " "))
     # ---- marketing
     mk = (st["documents"].get("marketing") or {}).get("sources") or {}
     for k, s in mk.items():
