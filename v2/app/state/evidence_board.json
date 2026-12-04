@@ -2216,40 +2216,50 @@
    "source": "EDINET (universe companies)",
    "topic": "company and peers",
    "first_seen": "2026-12-04T06:00:58+09:00"
+  },
+  "E-0933b735": {
+   "id": "E-0933b735",
+   "date": "2026-12-04",
+   "ticker": "1873",
+   "title": "2026年12月04日 2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+   "url": "https://www.nihonhouse-hd.co.jp/pdf/ir/20261204.pdf",
+   "source": "company IR page",
+   "topic": "company and peers",
+   "first_seen": "2026-12-04T19:39:43+09:00"
   }
  },
- "last_check": "2026-12-02T20:21:07+09:00",
+ "last_check": "2026-12-04T19:41:03+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-04T06:00:53+09:00",
+   "checked": "2026-12-04T19:39:43+09:00",
    "error": null,
-   "seen": 9,
+   "seen": 8,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-04T06:00:57+09:00",
+   "checked": "2026-12-04T19:39:47+09:00",
    "error": null,
    "seen": 12,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-04T06:00:58+09:00",
+   "checked": "2026-12-04T19:39:47+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-04T06:00:58+09:00",
+   "checked": "2026-12-04T19:39:48+09:00",
    "error": null,
    "seen": 1,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-04T06:00:58+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-04T06:02:04+09:00",
+   "checked": "2026-12-04T19:40:42+09:00",
    "error": "429: server busy or error",
    "seen": 16,
    "added": 8,

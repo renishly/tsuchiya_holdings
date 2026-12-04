@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-04T06:02:38+09:00",
+      "last_success": "2026-12-04T19:41:23+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-04T06:02:51+09:00",
+      "last_success": "2026-12-04T19:41:38+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-04T06:00:52+09:00",
+      "last_success": "2026-12-04T19:39:42+09:00",
       "fail_streak": 0
     }
   },
@@ -4054,9 +4054,9 @@
     },
     "debate_signal": {
       "value": 0.0,
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "mode": "live",
-      "expires": "2027-01-01",
+      "expires": "2027-01-03",
       "items": [],
       "note": ""
     },
@@ -4697,8 +4697,8 @@
   "current_run": null,
   "last_price": {
     "1840": {
-      "price": 206.0,
-      "quote_time": "2026-12-02T15:30:00+09:00"
+      "price": 205.0,
+      "quote_time": "2026-12-04T15:30:00+09:00"
     }
   },
   "history": [
@@ -5469,15 +5469,21 @@
       "ended": "2026-12-04T06:02:52+09:00",
       "iterations": 34,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261204-193846",
+      "ended": "2026-12-04T19:41:39+09:00",
+      "iterations": 21,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
-    "changelog": "v2.023",
+    "changelog": "v2.024",
     "research_summary": "2026-11-29-n284",
     "factor_monitor_removed": true,
     "summary_report": "reports/summary_2026-12-01.html",
     "old_debate_monitors_removed": true,
-    "md_case": "2026-12-02T20:21:07+09:00",
+    "md_case": "2026-12-04T19:41:03+09:00",
     "skills": {
       "guardrails": {
         "hash": "f87a90679fdc386f",
@@ -5609,7 +5615,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "5a0d2538b9483660",
+    "skill_tree_view": "3f83765f0ed1f9fc",
     "forecast": {
       "week": "2026-W49",
       "value": 180.58,
@@ -5628,22 +5634,22 @@
       "Run": {},
       "Filings and IR": {},
       "Market price": {
-        "last_new_data": "2026-12-02T20:22:31+09:00",
-        "fp": "0e54b03bd160"
+        "last_new_data": "2026-12-04T19:42:20+09:00",
+        "fp": "6258224b1189"
       },
       "Peers": {
-        "last_new_data": "2026-12-04T06:03:32+09:00"
+        "last_new_data": "2026-12-04T19:42:20+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-04T06:03:32+09:00"
+        "last_new_data": "2026-12-04T19:42:20+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-11-29T08:59:54+09:00",
         "fp": "863f62d245f2"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-04T06:03:32+09:00",
-        "fp": "dfa0b22b44df"
+        "last_new_data": "2026-12-04T19:42:20+09:00",
+        "fp": "512ab89c98f8"
       },
       "Marketing data": {
         "last_new_data": "2026-12-04T06:03:32+09:00",
