@@ -2226,44 +2226,198 @@
    "source": "company IR page",
    "topic": "company and peers",
    "first_seen": "2026-12-04T19:39:43+09:00"
+  },
+  "E-471d0e9c": {
+   "id": "E-471d0e9c",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan (smh.com.au)",
+   "url": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-f614b803": {
+   "id": "E-f614b803",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan (theage.com.au)",
+   "url": "https://www.theage.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-74250e63": {
+   "id": "E-74250e63",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "Healing , heart and connection take center stage in new album by San Diego musician (kpbs.org)",
+   "url": "https://www.kpbs.org/podcasts/kpbs-midday-edition/healing-heart-and-connection-take-center-stage-in-new-album-by-san-diego-musician",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-687cfd91": {
+   "id": "E-687cfd91",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "Avatar Capital Partners Acquires 1 , 300 - Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership (prnewswire.com)",
+   "url": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-a326676f": {
+   "id": "E-a326676f",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | Narooma News (naroomanewsonline.com.au)",
+   "url": "https://www.naroomanewsonline.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-63186863": {
+   "id": "E-63186863",
+   "date": "2026-12-04",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Examiner (examiner.com.au)",
+   "url": "https://www.examiner.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-02770399": {
+   "id": "E-02770399",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Armidale Express (armidaleexpress.com.au)",
+   "url": "https://www.armidaleexpress.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-b04c37b1": {
+   "id": "E-b04c37b1",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | Port Stephens Examiner (portstephensexaminer.com.au)",
+   "url": "https://www.portstephensexaminer.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-6617d364": {
+   "id": "E-6617d364",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Scone Advocate (sconeadvocate.com.au)",
+   "url": "https://www.sconeadvocate.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-0cf345b3": {
+   "id": "E-0cf345b3",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | Merimbula News Weekly (merimbulanewsweekly.com.au)",
+   "url": "https://www.merimbulanewsweekly.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-daa69248": {
+   "id": "E-daa69248",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Advocate (theadvocate.com.au)",
+   "url": "https://www.theadvocate.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-0b5824ca": {
+   "id": "E-0b5824ca",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Daily Advertiser (dailyadvertiser.com.au)",
+   "url": "https://www.dailyadvertiser.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-255cb8ed": {
+   "id": "E-255cb8ed",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | Eastern Riverina Chronicle (easternriverinachronicle.com.au)",
+   "url": "https://www.easternriverinachronicle.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-770521fa": {
+   "id": "E-770521fa",
+   "date": "2026-12-03",
+   "ticker": "",
+   "title": "Where Australians are travelling in 2027 : top overseas hotspots | The Singleton Argus (singletonargus.com.au)",
+   "url": "https://www.singletonargus.com.au/story/9402725/where-australians-are-travelling-in-2027-top-overseas-hotspots/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-05T11:55:12+09:00"
   }
  },
  "last_check": "2026-12-04T19:41:03+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-04T19:39:43+09:00",
+   "checked": "2026-12-05T11:54:55+09:00",
    "error": null,
    "seen": 8,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-04T19:39:47+09:00",
+   "checked": "2026-12-05T11:54:59+09:00",
    "error": null,
    "seen": 12,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-04T19:39:47+09:00",
+   "checked": "2026-12-05T11:55:00+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-04T19:39:48+09:00",
+   "checked": "2026-12-05T11:55:00+09:00",
    "error": null,
-   "seen": 1,
+   "seen": 0,
    "added": 0,
    "added_at": "2026-12-04T06:00:58+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-04T19:40:42+09:00",
-   "error": "429: server busy or error",
-   "seen": 16,
-   "added": 8,
-   "added_at": "2026-11-30T11:44:08+09:00"
+   "checked": "2026-12-05T11:55:12+09:00",
+   "error": null,
+   "seen": 14,
+   "added": 14,
+   "added_at": "2026-12-05T11:55:12+09:00"
   }
  }
 }
