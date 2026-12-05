@@ -13,3 +13,5 @@ R-20261204-193846,2026-12-04T19:41:38+09:00,scheduled,yes,"daily check (first ru
 R-20261204-193846,2026-12-04T19:41:38+09:00,scheduled,yes,"daily check (first run after the TSE close today) | md debate: 2 new item(s), 0 flagged, stopped gate 1 (scouts flagged nothing); Debate Signal ¥0 (live mode)",,5,11000,1875,nvidia/nemotron-3-ultra-550b-a55b:free,research,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
 R-20261205-115352,2026-12-05T11:55:26+09:00,scheduled,no,,,0,0,0,,baseline,"steady, run P9",no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
 R-20261205-115352,2026-12-05T11:55:26+09:00,scheduled,no,,,0,0,0,,research,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
+R-20261206-012042,2026-12-06T01:22:24+09:00,scheduled,no,,,0,0,0,,baseline,"steady, run P9",no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
+R-20261206-012042,2026-12-06T01:22:24+09:00,scheduled,no,,,0,0,0,,research,no,no,0,0,,,0,0,0,0,,,,ran: complete,ran: complete
