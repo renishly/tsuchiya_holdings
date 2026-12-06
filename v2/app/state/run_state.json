@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-06T11:21:30+09:00",
+      "last_success": "2026-12-07T01:22:45+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-06T11:21:41+09:00",
+      "last_success": "2026-12-07T01:23:01+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-06T11:20:33+09:00",
+      "last_success": "2026-12-07T01:22:24+09:00",
       "fail_streak": 0
     }
   },
@@ -102,18 +102,18 @@
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
     "filings": "2026-12-06",
-    "price_store": "2026-12-06",
+    "price_store": "2026-12-07",
     "rf_store": "2026-10-22",
     "marketing": "2026-12-06"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.tsuchiya.co.jp/wp-sitemap.xml\n"
     },
     "irbank.net": {
-      "date": "2026-12-06",
-      "txt": ""
+      "date": "2026-12-07",
+      "txt": "User-agent: *\nAllow: /\n\n# 検索結果ページ（無限URL生成）\nDisallow: /search\n\nSitemap: https://irbank.net/sitemap_index.xml\n"
     },
     "iestdot.com": {
       "date": "2026-10-09",
@@ -140,7 +140,7 @@
       "txt": ""
     },
     "www.mlit.go.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": ""
     },
     "laws.e-gov.go.jp": {
@@ -156,15 +156,15 @@
       "txt": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\nSitemap: https://logos-holdings.jp/sitemap.xml\r\nSitemap: https://logos-holdings.jp/sitemap.rss\n"
     },
     "www.nihonhouse-hd.co.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.nihonhouse-hd.co.jp/wp-sitemap.xml\n\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.xml\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.html\n"
     },
     "www.tamahome.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\nDisallow: /qkeioebqx4/wp-admin/\nAllow: /qkeioebqx4/wp-admin/admin-ajax.php\n\nSitemap: https://www.tamahome.jp/wp-sitemap.xml\n"
     },
     "www.grandy.co.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\r\nDisallow:\r\n"
     },
     "www.sekisuihouse.co.jp": {
@@ -176,11 +176,11 @@
       "txt": ""
     },
     "www.boj.or.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": ""
     },
     "www.simulation.jhf.go.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\r\nDisallow: /incomecalculationtool/\r\nDisallow: /incomecalculationtool-previous/"
     }
   },
@@ -4029,7 +4029,7 @@
           "202609": 148.9,
           "202610": 149.7
         },
-        "fetched": "2026-12-06",
+        "fetched": "2026-12-07",
         "source": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001"
       },
       "land": {
@@ -5540,6 +5540,12 @@
       "ended": "2026-12-06T11:21:41+09:00",
       "iterations": 23,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261207-012123",
+      "ended": "2026-12-07T01:23:01+09:00",
+      "iterations": 23,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -5680,14 +5686,14 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "7c28ddb9c5e31fd0",
+    "skill_tree_view": "0b5e8a759a1190a4",
     "forecast": {
-      "week": "2026-W49",
-      "value": 180.58,
-      "market": 210.0,
+      "week": "2026-W50",
+      "value": 179.054,
+      "market": 205.0,
       "view": "Underweight",
       "methods": {
-        "Target Price (P/E, v2.005)": 88.7739,
+        "Target Price (P/E, v2.005)": 83.8032,
         "Target Price (EV/EBITDA, forward, F1)": 167.958,
         "Target Price (own history, P/B, M2)": 192.098,
         "Target Price (own history, EV/EBITDA, M2)": 167.914,
@@ -5703,18 +5709,18 @@
         "fp": "6258224b1189"
       },
       "Peers": {
-        "last_new_data": "2026-12-06T01:23:05+09:00"
+        "last_new_data": "2026-12-07T01:23:44+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-06T01:23:05+09:00"
+        "last_new_data": "2026-12-07T01:23:44+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-06T09:32:56+09:00",
         "fp": "6e8a5c60743f"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-05T11:56:05+09:00",
-        "fp": "bb385c850162"
+        "last_new_data": "2026-12-07T01:23:44+09:00",
+        "fp": "ccd5ddbf1c93"
       },
       "Marketing data": {
         "last_new_data": "2026-12-06T11:22:24+09:00",
@@ -5728,17 +5734,7 @@
     "last_summary": "2026-12-01T18:59:50+09:00",
     "latest_file": "reports/summary_2026-12-01.html"
   },
-  "known_outages": {
-    "irbank.net": {
-      "since": "2026-12-03T01:48:32+09:00",
-      "last_ok": "2026-12-02T20:19:23+09:00",
-      "noted": "2026-12-06T01:21:24+09:00",
-      "last_seen": "2026-12-06T11:20:22+09:00",
-      "code": 403,
-      "evidence": "refused on every request",
-      "url": "https://irbank.net/1873"
-    }
-  },
+  "known_outages": {},
   "outage_history": [
     {
       "host": "irbank.net",
@@ -5761,6 +5757,17 @@
       "evidence": "maintenance page, Retry-After 3600",
       "url": "https://www.grandy.co.jp/ir/library",
       "ended": "2026-11-27T12:38:56+09:00"
+    },
+    {
+      "host": "irbank.net",
+      "since": "2026-12-03T01:48:32+09:00",
+      "last_ok": "2026-12-02T20:19:23+09:00",
+      "noted": "2026-12-06T01:21:24+09:00",
+      "last_seen": "2026-12-06T11:20:22+09:00",
+      "code": 403,
+      "evidence": "refused on every request",
+      "url": "https://irbank.net/1873",
+      "ended": "2026-12-07T01:21:59+09:00"
     }
   ]
 }

@@ -2380,44 +2380,55 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-05T11:55:12+09:00"
+  },
+  "E-baf86a34": {
+   "id": "E-baf86a34",
+   "date": "2026-12-05",
+   "ticker": "",
+   "title": "India hikes rates sharply as inflation risks mount (thedailystar.net)",
+   "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-07T01:22:45+09:00"
   }
  },
  "last_check": "2026-12-04T19:41:03+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-06T11:20:34+09:00",
+   "checked": "2026-12-07T01:22:25+09:00",
    "error": null,
    "seen": 8,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-06T11:20:37+09:00",
+   "checked": "2026-12-07T01:22:29+09:00",
    "error": null,
    "seen": 12,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "jhf": {
-   "checked": "2026-12-06T11:20:37+09:00",
+   "checked": "2026-12-07T01:22:30+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-06T11:20:37+09:00",
+   "checked": "2026-12-07T01:22:31+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-04T06:00:58+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-06T11:21:29+09:00",
-   "error": "429: server busy or error",
-   "seen": 14,
-   "added": 0,
-   "added_at": "2026-12-05T11:55:12+09:00"
+   "checked": "2026-12-07T01:22:45+09:00",
+   "error": null,
+   "seen": 1,
+   "added": 1,
+   "added_at": "2026-12-07T01:22:45+09:00"
   }
  }
 }
