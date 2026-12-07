@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-07T01:22:45+09:00",
+      "last_success": "2026-12-07T11:34:06+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-07T01:23:01+09:00",
+      "last_success": "2026-12-07T11:34:15+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-07T01:22:24+09:00",
+      "last_success": "2026-12-07T11:33:05+09:00",
       "fail_streak": 0
     }
   },
@@ -101,10 +101,10 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-06",
+    "filings": "2026-12-07",
     "price_store": "2026-12-07",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-06"
+    "marketing": "2026-12-07"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -4064,7 +4064,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-06T11:20:28+09:00",
+          "checked": "2026-12-07T11:33:00+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4074,14 +4074,14 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-06T11:20:29+09:00",
+          "checked": "2026-12-07T11:33:01+09:00",
           "ok": true,
           "detail": "41 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-06T11:20:32+09:00",
+          "checked": "2026-12-07T11:33:04+09:00",
           "ok": true,
-          "detail": "81 events (6 completion/roof-raising)"
+          "detail": "87 events (6 completion/roof-raising)"
         },
         "tama_shops": {
           "checked": "2026-12-04T06:00:44+09:00",
@@ -4282,6 +4282,21 @@
           }
         },
         "tsu_events": {
+          "/event/13851": {
+            "type": "イベント",
+            "title": "【札幌市】屯田6条モデルD にてグランドオープンイベントを開催！",
+            "pref": "北海道"
+          },
+          "/event/14075": {
+            "type": "イベント",
+            "title": "【きたかみ展勝地】X&#8217;mas Marche",
+            "pref": "岩手県"
+          },
+          "/event/13732": {
+            "type": "イベント",
+            "title": "【五所川原市・青森市の物件をご紹介！】分譲地＆分譲住宅販売相談会",
+            "pref": "青森県"
+          },
           "/event/14209": {
             "type": "相談会・セミナー",
             "title": "【宮城県】高性能住宅の魅力を知る住まい体感会",
@@ -4338,7 +4353,7 @@
             "pref": "長野県"
           },
           "/event/13827": {
-            "type": "見学会",
+            "type": "相談会・セミナー",
             "title": "【長野市】家選び相談会",
             "pref": "長野県"
           },
@@ -4646,6 +4661,21 @@
             "type": "相談会・セミナー",
             "title": "【東京・オーナー様向け】補助金を活用した太陽光・蓄電池相談会",
             "pref": "東京都"
+          },
+          "/event/14016": {
+            "type": "イベント",
+            "title": "【矢巾町】引越す前の暮らし相談会",
+            "pref": "岩手県"
+          },
+          "/event/14013": {
+            "type": "見学会",
+            "title": "北上市しらゆりⅡ 分譲住宅「家族で感じる暮らし体験会」開催！",
+            "pref": "岩手県"
+          },
+          "/event/14007": {
+            "type": "見学会",
+            "title": "【盛岡市厨川】LIZNAS納得相談会｜見学会・無料宿泊体験",
+            "pref": "岩手県"
           },
           "/event/7805": {
             "type": "見学会",
@@ -5546,6 +5576,12 @@
       "ended": "2026-12-07T01:23:01+09:00",
       "iterations": 23,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261207-113202",
+      "ended": "2026-12-07T11:34:15+09:00",
+      "iterations": 23,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -5686,7 +5722,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "0b5e8a759a1190a4",
+    "skill_tree_view": "20d93b314621f752",
     "forecast": {
       "week": "2026-W50",
       "value": 179.054,
@@ -5723,8 +5759,8 @@
         "fp": "ccd5ddbf1c93"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-06T11:22:24+09:00",
-        "fp": "4b92e4fdb6fd"
+        "last_new_data": "2026-12-07T11:34:56+09:00",
+        "fp": "185822a9cd4d"
       },
       "Dashboard": {}
     },
