@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-08T05:46:46+09:00",
+      "last_success": "2026-12-08T16:09:28+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-08T05:46:59+09:00",
+      "last_success": "2026-12-08T16:09:39+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-08T05:45:41+09:00",
+      "last_success": "2026-12-08T16:07:21+09:00",
       "fail_streak": 0
     }
   },
@@ -3881,6 +3881,23 @@
           "operating_profit": 5.0,
           "eps": 0.19
         }
+      },
+      "https://www.tsuchiya.co.jp/wp-content/uploads/2026/12/9b333ecbe91a2c3c4000b620d7c4436c.pdf": {
+        "kind": "revision",
+        "title": "2026.12.08 IRニュース 「通期業績予想の修正及び子会社株式の減損損失計上（個別）に関するお知らせ」",
+        "date": "2026-12-08",
+        "url": "https://www.tsuchiya.co.jp/wp-content/uploads/2026/12/9b333ecbe91a2c3c4000b620d7c4436c.pdf",
+        "fy": "FY ending 2026-10",
+        "prev": {
+          "revenue": 33500.0,
+          "operating_profit": 0.0,
+          "eps": 0.0
+        },
+        "new": {
+          "revenue": 31433.0,
+          "operating_profit": -627.0,
+          "eps": 0.81
+        }
       }
     },
     "md_series": {
@@ -4055,10 +4072,12 @@
     },
     "debate_signal": {
       "value": 0.0,
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "mode": "live",
-      "expires": "2027-01-03",
-      "items": [],
+      "expires": "2027-01-07",
+      "items": [
+        "E-645414cb"
+      ],
       "note": ""
     },
     "marketing": {
@@ -4773,8 +4792,8 @@
   "current_run": null,
   "last_price": {
     "1840": {
-      "price": 205.0,
-      "quote_time": "2026-12-04T15:30:00+09:00"
+      "price": 204.0,
+      "quote_time": "2026-12-08T15:30:00+09:00"
     }
   },
   "history": [
@@ -5593,6 +5612,12 @@
       "ended": "2026-12-08T05:46:59+09:00",
       "iterations": 24,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261208-160625",
+      "ended": "2026-12-08T16:09:40+09:00",
+      "iterations": 21,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -5601,7 +5626,7 @@
     "factor_monitor_removed": true,
     "summary_report": "reports/summary_2026-12-01.html",
     "old_debate_monitors_removed": true,
-    "md_case": "2026-12-04T19:41:03+09:00",
+    "md_case": "2026-12-08T16:09:05+09:00",
     "skills": {
       "guardrails": {
         "hash": "f87a90679fdc386f",
@@ -5733,7 +5758,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "feed09c167abbb3b",
+    "skill_tree_view": "f6d5202dede8cbf1",
     "forecast": {
       "week": "2026-W50",
       "value": 179.054,
@@ -5752,22 +5777,22 @@
       "Run": {},
       "Filings and IR": {},
       "Market price": {
-        "last_new_data": "2026-12-04T19:42:20+09:00",
-        "fp": "6258224b1189"
+        "last_new_data": "2026-12-08T16:10:22+09:00",
+        "fp": "8ab73437be0e"
       },
       "Peers": {
-        "last_new_data": "2026-12-08T05:47:41+09:00"
+        "last_new_data": "2026-12-08T16:10:22+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-08T05:47:41+09:00"
+        "last_new_data": "2026-12-08T16:10:22+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-06T09:32:56+09:00",
         "fp": "6e8a5c60743f"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-07T01:23:44+09:00",
-        "fp": "ccd5ddbf1c93"
+        "last_new_data": "2026-12-08T16:10:22+09:00",
+        "fp": "3079d58db06b"
       },
       "Marketing data": {
         "last_new_data": "2026-12-08T05:47:41+09:00",
