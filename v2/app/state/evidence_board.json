@@ -1757,16 +1757,6 @@
    "topic": "company and peers",
    "first_seen": "2026-11-27T12:39:31+09:00"
   },
-  "E-adf7e5b1": {
-   "id": "E-adf7e5b1",
-   "date": "2026-08-10",
-   "ticker": "8999",
-   "title": "2026.8.10 2027年3月期 第１四半期決算短信",
-   "url": "https://www.grandy.co.jp/assets/images/ir/news/20260810-202703-1Q.pdf",
-   "source": "company IR page",
-   "topic": "company and peers",
-   "first_seen": "2026-11-27T12:39:31+09:00"
-  },
   "E-6a7ee5a0": {
    "id": "E-6a7ee5a0",
    "date": "2026-11-27",
@@ -2427,35 +2417,35 @@
  "last_check": "2026-12-08T16:09:05+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-08T16:07:22+09:00",
+   "checked": "2026-12-09T04:31:04+09:00",
    "error": null,
    "seen": 6,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-08T16:07:25+09:00",
+   "checked": "2026-12-09T04:31:08+09:00",
    "error": null,
    "seen": 13,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-08T16:07:25+09:00"
   },
   "jhf": {
-   "checked": "2026-12-08T16:07:26+09:00",
+   "checked": "2026-12-09T04:31:09+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-08T16:07:28+09:00",
+   "checked": "2026-12-09T04:31:10+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-04T06:00:58+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-08T16:08:22+09:00",
+   "checked": "2026-12-09T04:32:08+09:00",
    "error": "429: server busy or error",
    "seen": 1,
    "added": 1,
