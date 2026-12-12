@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-11T09:08:07+09:00",
+      "last_success": "2026-12-12T09:29:39+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-11T09:08:22+09:00",
+      "last_success": "2026-12-12T09:29:49+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-11T09:07:02+09:00",
+      "last_success": "2026-12-12T09:28:43+09:00",
       "fail_streak": 0
     }
   },
@@ -101,18 +101,18 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-11",
-    "price_store": "2026-12-11",
+    "filings": "2026-12-12",
+    "price_store": "2026-12-12",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-11"
+    "marketing": "2026-12-12"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.tsuchiya.co.jp/wp-sitemap.xml\n"
     },
     "irbank.net": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": ""
     },
     "iestdot.com": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -140,7 +140,7 @@
       "txt": ""
     },
     "www.mlit.go.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": ""
     },
     "laws.e-gov.go.jp": {
@@ -156,15 +156,15 @@
       "txt": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\nSitemap: https://logos-holdings.jp/sitemap.xml\r\nSitemap: https://logos-holdings.jp/sitemap.rss\n"
     },
     "www.nihonhouse-hd.co.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.nihonhouse-hd.co.jp/wp-sitemap.xml\n\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.xml\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.html\n"
     },
     "www.tamahome.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\nDisallow: /qkeioebqx4/wp-admin/\nAllow: /qkeioebqx4/wp-admin/admin-ajax.php\n\nSitemap: https://www.tamahome.jp/wp-sitemap.xml\n"
     },
     "www.grandy.co.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\r\nDisallow:\r\n"
     },
     "www.sekisuihouse.co.jp": {
@@ -176,11 +176,11 @@
       "txt": ""
     },
     "www.boj.or.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": ""
     },
     "www.simulation.jhf.go.jp": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "txt": "User-agent: *\r\nDisallow: /incomecalculationtool/\r\nDisallow: /incomecalculationtool-previous/"
     }
   },
@@ -4047,7 +4047,7 @@
           "202610": 149.8,
           "202611": 149.8
         },
-        "fetched": "2026-12-11",
+        "fetched": "2026-12-12",
         "source": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001"
       },
       "land": {
@@ -4084,7 +4084,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-11T09:06:31+09:00",
+          "checked": "2026-12-12T09:28:38+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4094,14 +4094,14 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-11T09:06:32+09:00",
+          "checked": "2026-12-12T09:28:39+09:00",
           "ok": true,
           "detail": "41 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-11T09:06:35+09:00",
+          "checked": "2026-12-12T09:28:42+09:00",
           "ok": true,
-          "detail": "87 events (5 completion/roof-raising)"
+          "detail": "94 events (4 completion/roof-raising)"
         },
         "tama_shops": {
           "checked": "2026-12-11T09:06:53+09:00",
@@ -4302,6 +4302,61 @@
           }
         },
         "tsu_events": {
+          "/event/14456": {
+            "type": "イベント",
+            "title": "【函館市】オーナー様クリスマス感謝祭",
+            "pref": "北海道"
+          },
+          "/event/14160": {
+            "type": "相談会・セミナー",
+            "title": "【北海道函館市】知っておきたい住まいの費用相談会",
+            "pref": "北海道"
+          },
+          "/event/14167": {
+            "type": "相談会・セミナー",
+            "title": "【北海道釧路市】暮らしのお金を考える相談会",
+            "pref": "北海道"
+          },
+          "/event/14164": {
+            "type": "相談会・セミナー",
+            "title": "【北海道千歳市】住んでからのお金の勉強会",
+            "pref": "北海道"
+          },
+          "/event/14157": {
+            "type": "相談会・セミナー",
+            "title": "【北海道帯広市】暮らしのライフプラン相談会",
+            "pref": "北海道"
+          },
+          "/event/14169": {
+            "type": "相談会・セミナー",
+            "title": "【北海道室蘭市】マイホームのお金まるわかり相談会",
+            "pref": "北海道"
+          },
+          "/event/14155": {
+            "type": "相談会・セミナー",
+            "title": "【北海道苫小牧市】これからの住まいのお金相談会",
+            "pref": "北海道"
+          },
+          "/event/14166": {
+            "type": "相談会・セミナー",
+            "title": "【北海道北見市】これからの家計と住まい相談会",
+            "pref": "北海道"
+          },
+          "/event/14151": {
+            "type": "相談会・セミナー",
+            "title": "【北海道旭川市・東川町】住まいのこれからの費用相談会",
+            "pref": "北海道"
+          },
+          "/event/14149": {
+            "type": "相談会・セミナー",
+            "title": "【北海道岩見沢市】住んでからの費用相談会",
+            "pref": "北海道"
+          },
+          "/event/14138": {
+            "type": "相談会・セミナー",
+            "title": "【北海道札幌市】未来の住まい費用相談会",
+            "pref": "北海道"
+          },
           "/event/13538": {
             "type": "見学会",
             "title": "【帯広市】エアコン1台でもあったか体感会",
@@ -4492,11 +4547,6 @@
             "title": "住まいの性能と心地好さを体感するモデルハウス見学会",
             "pref": "unknown"
           },
-          "/event/13590": {
-            "type": "イベント",
-            "title": "【郡山市】本当の高性能体感会 -冬-",
-            "pref": "福島県"
-          },
           "/event/13439": {
             "type": "イベント",
             "title": "東京・銀座から始める 先輩移住者の本音と暮らしの体験談・個別相談会",
@@ -4576,21 +4626,6 @@
             "type": "イベント",
             "title": "【1日5組限定】東京から始める「軽井沢 二拠点生活」個別相談会",
             "pref": "東京都"
-          },
-          "/event/12899": {
-            "type": "見学会",
-            "title": "北上市しらゆりⅡ 分譲住宅「選べる体験・見学会」開催！",
-            "pref": "岩手県"
-          },
-          "/event/12924": {
-            "type": "イベント",
-            "title": "【矢巾町】矢巾モデル OPEN HOUSE",
-            "pref": "岩手県"
-          },
-          "/event/12988": {
-            "type": "見学会",
-            "title": "【花巻市】オーナー様邸完成見学会を開催！",
-            "pref": "岩手県"
           },
           "/event/13139": {
             "type": "宿泊体験",
@@ -4788,8 +4823,8 @@
   "current_run": null,
   "last_price": {
     "1840": {
-      "price": 203.0,
-      "quote_time": "2026-12-10T15:30:00+09:00"
+      "price": 204.0,
+      "quote_time": "2026-12-11T15:30:00+09:00"
     }
   },
   "history": [
@@ -5638,6 +5673,12 @@
       "ended": "2026-12-11T09:08:22+09:00",
       "iterations": 35,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261212-092734",
+      "ended": "2026-12-12T09:29:49+09:00",
+      "iterations": 24,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -5778,7 +5819,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "cf9007b089eb114c",
+    "skill_tree_view": "6cdbaac05011f0e3",
     "forecast": {
       "week": "2026-W50",
       "value": 179.054,
@@ -5797,26 +5838,26 @@
       "Run": {},
       "Filings and IR": {},
       "Market price": {
-        "last_new_data": "2026-12-11T09:09:00+09:00",
-        "fp": "ae00e1138ca9"
+        "last_new_data": "2026-12-12T09:30:31+09:00",
+        "fp": "7e083ec692e3"
       },
       "Peers": {
-        "last_new_data": "2026-12-11T09:09:00+09:00"
+        "last_new_data": "2026-12-12T09:30:31+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-11T09:09:00+09:00"
+        "last_new_data": "2026-12-12T09:30:31+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-06T09:32:56+09:00",
         "fp": "6e8a5c60743f"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-11T09:09:00+09:00",
-        "fp": "d59554f8d6fd"
+        "last_new_data": "2026-12-12T09:30:31+09:00",
+        "fp": "8b1caa71ef29"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-11T09:09:00+09:00",
-        "fp": "469a23436fed"
+        "last_new_data": "2026-12-12T09:30:31+09:00",
+        "fp": "b9d429c9a200"
       },
       "Dashboard": {}
     },
@@ -5831,7 +5872,7 @@
       "since": "2026-12-07T11:32:42+09:00",
       "last_ok": "2026-12-07T01:22:22+09:00",
       "noted": "2026-12-10T07:25:03+09:00",
-      "last_seen": "2026-12-11T09:06:22+09:00",
+      "last_seen": "2026-12-12T09:28:30+09:00",
       "code": 403,
       "evidence": "refused on every request",
       "url": "https://irbank.net/1873"

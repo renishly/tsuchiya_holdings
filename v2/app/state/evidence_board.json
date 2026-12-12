@@ -2432,40 +2432,50 @@
    "source": "EDINET (universe companies)",
    "topic": "company and peers",
    "first_seen": "2026-12-11T09:07:11+09:00"
+  },
+  "E-000a14cc": {
+   "id": "E-000a14cc",
+   "date": "2026-12-11",
+   "ticker": "",
+   "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表 ～不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加～",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-12T09:28:48+09:00"
   }
  },
  "last_check": "2026-12-08T16:09:05+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-11T09:07:06+09:00",
+   "checked": "2026-12-12T09:28:44+09:00",
    "error": null,
-   "seen": 6,
+   "seen": 5,
    "added": 0,
    "added_at": "2026-12-02T20:19:32+09:00"
   },
   "mlit": {
-   "checked": "2026-12-11T09:07:10+09:00",
+   "checked": "2026-12-12T09:28:48+09:00",
    "error": null,
-   "seen": 14,
+   "seen": 15,
    "added": 1,
-   "added_at": "2026-12-11T09:07:10+09:00"
+   "added_at": "2026-12-12T09:28:48+09:00"
   },
   "jhf": {
-   "checked": "2026-12-11T09:07:11+09:00",
+   "checked": "2026-12-12T09:28:49+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-11T09:07:11+09:00",
+   "checked": "2026-12-12T09:28:49+09:00",
    "error": null,
-   "seen": 1,
-   "added": 1,
+   "seen": 0,
+   "added": 0,
    "added_at": "2026-12-11T09:07:11+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-11T09:08:07+09:00",
+   "checked": "2026-12-12T09:29:39+09:00",
    "error": "429: server busy or error",
    "seen": 1,
    "added": 1,
