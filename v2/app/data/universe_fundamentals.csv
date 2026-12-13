@@ -4585,34 +4585,34 @@ ticker,fy_end,item,value,published,doc_id,basis
 8904,2013-08-31,revenue,37945535000.0,2013-12-07,S100BVOT,prior-year column (4)
 8904,2013-08-31,roe,0.109,2013-12-07,S100BVOT,prior-year column (4)
 8904,2013-08-31,total_assets,37226117000.0,2013-12-07,S100BVOT,prior-year column (4)
-8904,2014-08-31,bps,1519.82,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,eps,98.97,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,net_assets,22477007000.0,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,net_income,1462419000.0,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,ordinary_profit,2404337000.0,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,revenue,37195186000.0,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,roe,0.066,2014-12-07,S100BVOT,prior-year column (3)
-8904,2014-08-31,total_assets,35971810000.0,2014-12-07,S100BVOT,prior-year column (3)
-8904,2015-08-31,bps,1556.16,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,eps,73.11,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,net_assets,23059046000.0,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,net_income,1082941000.0,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,ordinary_profit,1743731000.0,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,revenue,34739855000.0,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,roe,0.048,2015-12-07,S100HHR7,prior-year column (4)
-8904,2015-08-31,total_assets,35786617000.0,2015-12-07,S100HHR7,prior-year column (4)
-8904,2016-08-31,bps,1585.55,2016-12-07,S100K9GI,prior-year column (4)
+8904,2014-08-31,bps,1519.82,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,eps,98.97,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,net_assets,22477007000.0,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,net_income,1462419000.0,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,ordinary_profit,2404337000.0,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,revenue,37195186000.0,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,roe,0.066,2014-12-07,S100EO15,prior-year column (4)
+8904,2014-08-31,total_assets,35971810000.0,2014-12-07,S100EO15,prior-year column (4)
+8904,2015-08-31,bps,1556.16,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,eps,73.11,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,net_assets,23059046000.0,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,net_income,1082941000.0,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,ordinary_profit,1743731000.0,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,revenue,34739855000.0,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,roe,0.048,2015-12-07,S100EO15,prior-year column (3)
+8904,2015-08-31,total_assets,35786617000.0,2015-12-07,S100EO15,prior-year column (3)
+8904,2016-08-31,bps,1585.55,2016-12-07,S100EO15,prior-year column (2)
 8904,2016-08-31,cash,10770086000.0,2016-12-07,S100BVOT,prior-year column (1)
 8904,2016-08-31,debt,5753000000.0,2016-12-07,S100BVOT,prior-year column (1)
 8904,2016-08-31,depreciation,175065000.0,2016-12-07,S100BVOT,prior-year column (1)
-8904,2016-08-31,eps,58.3,2016-12-07,S100K9GI,prior-year column (4)
-8904,2016-08-31,net_assets,23118531000.0,2016-12-07,S100K9GI,prior-year column (4)
-8904,2016-08-31,net_income,851927000.0,2016-12-07,S100K9GI,prior-year column (4)
+8904,2016-08-31,eps,58.3,2016-12-07,S100EO15,prior-year column (2)
+8904,2016-08-31,net_assets,23118531000.0,2016-12-07,S100EO15,prior-year column (2)
+8904,2016-08-31,net_income,851927000.0,2016-12-07,S100EO15,prior-year column (2)
 8904,2016-08-31,operating_profit,1367060000.0,2016-12-07,S100BVOT,prior-year column (1)
-8904,2016-08-31,ordinary_profit,1566785000.0,2016-12-07,S100K9GI,prior-year column (4)
-8904,2016-08-31,revenue,34685137000.0,2016-12-07,S100K9GI,prior-year column (4)
-8904,2016-08-31,roe,0.037,2016-12-07,S100K9GI,prior-year column (4)
-8904,2016-08-31,total_assets,34960751000.0,2016-12-07,S100K9GI,prior-year column (4)
+8904,2016-08-31,ordinary_profit,1566785000.0,2016-12-07,S100EO15,prior-year column (2)
+8904,2016-08-31,revenue,34685137000.0,2016-12-07,S100EO15,prior-year column (2)
+8904,2016-08-31,roe,0.037,2016-12-07,S100EO15,prior-year column (2)
+8904,2016-08-31,total_assets,34960751000.0,2016-12-07,S100EO15,prior-year column (2)
 8904,2017-08-31,bps,1634.15,2017-11-30,S100BVOT,current-year column
 8904,2017-08-31,cash,12482670000.0,2017-11-30,S100BVOT,current-year column
 8904,2017-08-31,debt,7208918000.0,2017-11-30,S100BVOT,current-year column
@@ -4625,18 +4625,18 @@ ticker,fy_end,item,value,published,doc_id,basis
 8904,2017-08-31,revenue,37191819000.0,2017-11-30,S100BVOT,current-year column
 8904,2017-08-31,roe,0.055,2017-11-30,S100BVOT,current-year column
 8904,2017-08-31,total_assets,37536597000.0,2017-11-30,S100BVOT,current-year column
-8904,2018-08-31,bps,1648.67,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,cash,14230579000.0,2018-12-07,S100HHR7,prior-year column (1)
-8904,2018-08-31,debt,8315259000.0,2018-12-07,S100HHR7,prior-year column (1)
-8904,2018-08-31,depreciation,169533000.0,2018-12-07,S100HHR7,prior-year column (1)
-8904,2018-08-31,eps,53.04,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,net_assets,24038822000.0,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,net_income,773382000.0,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,operating_profit,1862036000.0,2018-12-07,S100HHR7,prior-year column (1)
-8904,2018-08-31,ordinary_profit,2081041000.0,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,revenue,38450926000.0,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,roe,0.032,2018-12-07,S100MXVN,prior-year column (3)
-8904,2018-08-31,total_assets,39526321000.0,2018-12-07,S100MXVN,prior-year column (3)
+8904,2018-08-31,bps,1648.67,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,cash,14230579000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,debt,8315259000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,depreciation,169533000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,eps,53.04,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,net_assets,24038822000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,net_income,773382000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,operating_profit,1862036000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,ordinary_profit,2081041000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,revenue,38450926000.0,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,roe,0.032,2018-11-29,S100EO15,current-year column
+8904,2018-08-31,total_assets,39541844000.0,2018-11-29,S100EO15,current-year column
 8904,2019-08-31,bps,1693.62,2019-11-28,S100HHR7,current-year column
 8904,2019-08-31,cash,10956297000.0,2019-11-28,S100HHR7,current-year column
 8904,2019-08-31,debt,11003281000.0,2019-11-28,S100HHR7,current-year column
@@ -4673,18 +4673,18 @@ ticker,fy_end,item,value,published,doc_id,basis
 8904,2021-08-31,revenue,45327930000.0,2021-11-25,S100MXVN,current-year column
 8904,2021-08-31,roe,0.054,2021-11-25,S100MXVN,current-year column
 8904,2021-08-31,total_assets,53466956000.0,2021-11-25,S100MXVN,current-year column
-8904,2022-08-31,bps,1884.98,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,cash,13741896000.0,2022-12-07,S100SDYE,prior-year column (1)
-8904,2022-08-31,debt,27438159000.0,2022-12-07,S100SDYE,prior-year column (1)
-8904,2022-08-31,depreciation,323262000.0,2022-12-07,S100SDYE,prior-year column (1)
-8904,2022-08-31,eps,131.21,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,net_assets,26887033000.0,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,net_income,1870460000.0,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,operating_profit,2325747000.0,2022-12-07,S100SDYE,prior-year column (1)
-8904,2022-08-31,ordinary_profit,2420082000.0,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,revenue,58753402000.0,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,roe,0.071,2022-12-07,S100X6R9,prior-year column (3)
-8904,2022-08-31,total_assets,60683562000.0,2022-12-07,S100X6R9,prior-year column (3)
+8904,2022-08-31,bps,1884.98,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,cash,13741896000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,debt,27438159000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,depreciation,323262000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,eps,131.21,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,net_assets,26887033000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,net_income,1870460000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,operating_profit,2325747000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,ordinary_profit,2420082000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,revenue,58753402000.0,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,roe,0.071,2022-11-30,S100PPZS,current-year column
+8904,2022-08-31,total_assets,60683562000.0,2022-11-30,S100PPZS,current-year column
 8904,2023-08-31,bps,1932.02,2023-11-30,S100SDYE,current-year column
 8904,2023-08-31,cash,13042487000.0,2023-11-30,S100SDYE,current-year column
 8904,2023-08-31,debt,36207760000.0,2023-11-30,S100SDYE,current-year column
