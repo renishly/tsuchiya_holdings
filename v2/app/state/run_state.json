@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-14T07:52:24+09:00",
+      "last_success": "2026-12-15T12:37:59+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-14T07:52:43+09:00",
+      "last_success": "2026-12-15T12:38:12+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-14T07:51:09+09:00",
+      "last_success": "2026-12-15T12:35:28+09:00",
       "fail_streak": 0
     }
   },
@@ -101,18 +101,18 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-14",
-    "price_store": "2026-12-14",
+    "filings": "2026-12-15",
+    "price_store": "2026-12-15",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-14"
+    "marketing": "2026-12-15"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.tsuchiya.co.jp/wp-sitemap.xml\n"
     },
     "irbank.net": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": ""
     },
     "iestdot.com": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -140,7 +140,7 @@
       "txt": ""
     },
     "www.mlit.go.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": ""
     },
     "laws.e-gov.go.jp": {
@@ -156,15 +156,15 @@
       "txt": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\nSitemap: https://logos-holdings.jp/sitemap.xml\r\nSitemap: https://logos-holdings.jp/sitemap.rss\n"
     },
     "www.nihonhouse-hd.co.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.nihonhouse-hd.co.jp/wp-sitemap.xml\n\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.xml\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.html\n"
     },
     "www.tamahome.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\nDisallow: /qkeioebqx4/wp-admin/\nAllow: /qkeioebqx4/wp-admin/admin-ajax.php\n\nSitemap: https://www.tamahome.jp/wp-sitemap.xml\n"
     },
     "www.grandy.co.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\r\nDisallow:\r\n"
     },
     "www.sekisuihouse.co.jp": {
@@ -176,11 +176,11 @@
       "txt": ""
     },
     "www.boj.or.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": ""
     },
     "www.simulation.jhf.go.jp": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "txt": "User-agent: *\r\nDisallow: /incomecalculationtool/\r\nDisallow: /incomecalculationtool-previous/"
     }
   },
@@ -565,7 +565,15 @@
         "treasury": 467600.0
       }
     },
-    "seen_recent": [],
+    "seen_recent": [
+      {
+        "docID": "S100ZNRG",
+        "docTypeCode": "180",
+        "periodEnd": null,
+        "docDescription": "臨時報告書",
+        "submitDateTime": "2026-12-14 14:38"
+      }
+    ],
     "peer:8999": {
       "fy": {
         "latest": {
@@ -3950,6 +3958,15 @@
           "operating_profit": -627.0,
           "eps": 0.81
         }
+      },
+      "https://www.tsuchiya.co.jp/wp-content/uploads/2026/12/f649166774f5f17fb4f08ed79f13b6cc.pdf": {
+        "kind": "annual",
+        "title": "2026.12.14 決算短信 「2026年10月期 決算短信」",
+        "date": "2026-12-14",
+        "url": "https://www.tsuchiya.co.jp/wp-content/uploads/2026/12/f649166774f5f17fb4f08ed79f13b6cc.pdf",
+        "forecast_fy": "FY ending 2027-10",
+        "forecast_op": 250.0,
+        "unit_scale": 1000000
       }
     },
     "md_series": {
@@ -4099,7 +4116,7 @@
           "202610": 149.8,
           "202611": 149.8
         },
-        "fetched": "2026-12-14",
+        "fetched": "2026-12-15",
         "source": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001"
       },
       "land": {
@@ -4107,15 +4124,15 @@
       }
     },
     "md_context": {
-      "forecast_fy": null,
-      "forecast_operating_profit": null,
-      "guidance_date": null,
-      "months_left": 0.0,
-      "discount_baseline": 0.0,
+      "forecast_fy": "FY ending 2027-10",
+      "forecast_operating_profit": 250000000.0,
+      "guidance_date": "2026-12-14",
+      "months_left": 10.51,
+      "discount_baseline": 42564666.666666664,
       "supply_costs_pct": null,
       "land_price_pct": null,
       "order_momentum_pct": null,
-      "cap": 0.0,
+      "cap": 111865089.79413053,
       "cap_rule": "largest past guidance miss × months left / 12 (shrinks as the fiscal year ends)"
     },
     "peer_bps": {
@@ -4136,7 +4153,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-14T07:51:08+09:00",
+          "checked": "2026-12-15T12:35:24+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4146,14 +4163,14 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-12T09:28:39+09:00",
+          "checked": "2026-12-15T12:35:25+09:00",
           "ok": true,
-          "detail": "41 model houses"
+          "detail": "39 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-12T09:28:42+09:00",
+          "checked": "2026-12-15T12:35:28+09:00",
           "ok": true,
-          "detail": "94 events (4 completion/roof-raising)"
+          "detail": "90 events (5 completion/roof-raising)"
         },
         "tama_shops": {
           "checked": "2026-12-11T09:06:53+09:00",
@@ -4346,6 +4363,31 @@
           }
         },
         "tsu_events": {
+          "/event/14513": {
+            "type": "相談会・セミナー",
+            "title": "【函館市】未来設計から考える住まいのお金相談会",
+            "pref": "北海道"
+          },
+          "/event/14482": {
+            "type": "イベント",
+            "title": "【北海道室蘭市】八丁平クリスマス感謝祭",
+            "pref": "北海道"
+          },
+          "/event/14119": {
+            "type": "イベント",
+            "title": "【長野市】本当の高性能をさわる会",
+            "pref": "長野県"
+          },
+          "/event/13849": {
+            "type": "見学会",
+            "title": "【仙台市太白区】お客様邸完成見学会を開催！",
+            "pref": "宮城県"
+          },
+          "/event/14120": {
+            "type": "見学会",
+            "title": "【宮城県名取市】杜せきのした駅 徒歩12分！増田Ⅱモデル GRAND OPEN！",
+            "pref": "宮城県"
+          },
           "/event/14456": {
             "type": "イベント",
             "title": "【函館市】オーナー様クリスマス感謝祭",
@@ -4401,6 +4443,11 @@
             "title": "【北海道札幌市】未来の住まい費用相談会",
             "pref": "北海道"
           },
+          "/event/14180": {
+            "type": "見学会",
+            "title": "【北海道釧路市】ナイト見学会を開催！",
+            "pref": "北海道"
+          },
           "/event/13538": {
             "type": "見学会",
             "title": "【帯広市】エアコン1台でもあったか体感会",
@@ -4411,15 +4458,10 @@
             "title": "【宇都宮市】駒生町モデル あたたかさ体験会",
             "pref": "栃木県"
           },
-          "/event/14059": {
-            "type": "見学会",
-            "title": "【札幌市】 オーナー様邸見学会",
-            "pref": "北海道"
-          },
-          "/event/13851": {
+          "/event/13625": {
             "type": "イベント",
-            "title": "【札幌市】屯田6条モデルD にてグランドオープンイベントを開催！",
-            "pref": "北海道"
+            "title": "【佐久市】オーナー様邸 暖かさの理由体験会",
+            "pref": "長野県"
           },
           "/event/14075": {
             "type": "イベント",
@@ -4433,7 +4475,7 @@
           },
           "/event/14209": {
             "type": "相談会・セミナー",
-            "title": "【宮城県】高性能住宅の魅力を知る住まい体感会",
+            "title": "【宮城県】高性能住宅の魅力を知る快適性能体感会",
             "pref": "宮城県"
           },
           "/event/14210": {
@@ -4445,11 +4487,6 @@
             "type": "宿泊体験",
             "title": "【仙台市太白区】無料 宿泊体験棟（分譲住宅）のご案内",
             "pref": "宮城県"
-          },
-          "/event/14133": {
-            "type": "イベント",
-            "title": "【岩見沢市】家の“中身”で選ぶ人へ。構造現場見学会",
-            "pref": "北海道"
           },
           "/event/14038": {
             "type": "相談会・セミナー",
@@ -4506,20 +4543,10 @@
             "title": "【帯広市】人もペットも、心地好く暮らす。ペット共生住宅見学会を開催！",
             "pref": "北海道"
           },
-          "/event/13803": {
-            "type": "見学会",
-            "title": "【釧路市】冬のあったか住まい体感会",
-            "pref": "北海道"
-          },
           "/event/14010": {
             "type": "イベント",
             "title": "【青森県青森市】本当の高性能体感会 -冬-",
             "pref": "青森県"
-          },
-          "/event/13995": {
-            "type": "相談会・セミナー",
-            "title": "【郡山市鳴神】本当の自由設計相談会",
-            "pref": "福島県"
           },
           "/event/13659": {
             "type": "イベント",
@@ -4561,11 +4588,6 @@
             "title": "【青森市大野】お客様邸完成見学会を開催！",
             "pref": "青森県"
           },
-          "/event/13868": {
-            "type": "イベント",
-            "title": "【郡山市鳴神】本当の高性能体感会 -冬-",
-            "pref": "福島県"
-          },
           "/event/13932": {
             "type": "見学会",
             "title": "暮らしやすい間取りを見つけるモデルハウス見学会",
@@ -4606,24 +4628,9 @@
             "title": "東京・銀座から始める「北海道移住・二拠点生活」個別相談会",
             "pref": "東京都"
           },
-          "/event/13495": {
-            "type": "見学会",
-            "title": "【北見市】桂町平屋MODEL にてグランドオープンイベントを開催！",
-            "pref": "北海道"
-          },
-          "/event/13628": {
-            "type": "イベント",
-            "title": "【苫小牧市】土屋グループクリスマス感謝祭",
-            "pref": "北海道"
-          },
           "/event/13262": {
             "type": "イベント",
             "title": "【北上モデルハウス】TSUCHIYA Cafe Vol.48",
-            "pref": "岩手県"
-          },
-          "/event/13266": {
-            "type": "見学会",
-            "title": "北上市しらゆりⅡ 分譲住宅「選べる 住宅あったか体験会」開催！",
             "pref": "岩手県"
           },
           "/event/13350": {
@@ -4641,16 +4648,6 @@
             "title": "【盛岡市厨川】見学会・相談会｜無料宿泊体験",
             "pref": "岩手県"
           },
-          "/event/13531": {
-            "type": "相談会・セミナー",
-            "title": "【函館市桔梗町】函館モデルハウス「未来基準の住まい体験会 ―断熱材の厚み・新仕様を模型で体感―」",
-            "pref": "北海道"
-          },
-          "/event/13524": {
-            "type": "イベント",
-            "title": "【旭川市】AS末広モデルグランドオープン！",
-            "pref": "北海道"
-          },
           "/event/11455": {
             "type": "宿泊体験",
             "title": "【宇都宮市】無料 宿泊体験棟（分譲住宅）のご案内",
@@ -4666,10 +4663,10 @@
             "title": "【1日5組限定】「この土地、買って大丈夫？」軽井沢 土地探し・総予算 個別相談会",
             "pref": "東京都"
           },
-          "/event/13125": {
-            "type": "イベント",
-            "title": "【1日5組限定】東京から始める「軽井沢 二拠点生活」個別相談会",
-            "pref": "東京都"
+          "/event/13301": {
+            "type": "見学会",
+            "title": "【帯広市】2棟同時オープンハウス 開催！",
+            "pref": "北海道"
           },
           "/event/13139": {
             "type": "宿泊体験",
@@ -4685,11 +4682,6 @@
             "type": "イベント",
             "title": "【北海道エリア】来場キャンペーン「NORD PRIME」ツアー",
             "pref": "北海道"
-          },
-          "/event/12393": {
-            "type": "宿泊体験",
-            "title": "【北上市しらゆり】無料 宿泊体験棟（分譲住宅）のご案内",
-            "pref": "岩手県"
           },
           "/event/12093": {
             "type": "宿泊体験",
@@ -4760,6 +4752,11 @@
             "type": "相談会・セミナー",
             "title": "【東京・オーナー様向け】補助金を活用した太陽光・蓄電池相談会",
             "pref": "東京都"
+          },
+          "/event/14614": {
+            "type": "見学会",
+            "title": "【北上市】こだわりを感じる オーナー様邸完成見学会",
+            "pref": "岩手県"
           },
           "/event/14016": {
             "type": "イベント",
@@ -4867,8 +4864,8 @@
   "current_run": null,
   "last_price": {
     "1840": {
-      "price": 204.0,
-      "quote_time": "2026-12-11T15:30:00+09:00"
+      "price": 207.0,
+      "quote_time": "2026-12-14T15:30:00+09:00"
     }
   },
   "history": [
@@ -5741,6 +5738,12 @@
       "ended": "2026-12-14T07:52:43+09:00",
       "iterations": 23,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261215-123419",
+      "ended": "2026-12-15T12:38:12+09:00",
+      "iterations": 24,
+      "attention": 1
     }
   ],
   "dashboard_sent": {
@@ -5881,7 +5884,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "0fe2586230cd1237",
+    "skill_tree_view": "c63e136564eb8f66",
     "forecast": {
       "week": "2026-W51",
       "value": 179.163,
@@ -5900,26 +5903,26 @@
       "Run": {},
       "Filings and IR": {},
       "Market price": {
-        "last_new_data": "2026-12-12T09:30:31+09:00",
-        "fp": "7e083ec692e3"
+        "last_new_data": "2026-12-15T12:38:55+09:00",
+        "fp": "f6ed6beaf74c"
       },
       "Peers": {
-        "last_new_data": "2026-12-14T07:53:24+09:00"
+        "last_new_data": "2026-12-15T12:38:55+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-14T07:53:24+09:00"
+        "last_new_data": "2026-12-15T12:38:55+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-13T16:45:29+09:00",
         "fp": "14a722f6f984"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-12T09:30:31+09:00",
-        "fp": "8b1caa71ef29"
+        "last_new_data": "2026-12-15T12:38:55+09:00",
+        "fp": "119db3d5bd17"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-14T07:53:24+09:00",
-        "fp": "2d0d91844bed"
+        "last_new_data": "2026-12-15T12:38:55+09:00",
+        "fp": "c22934c4dd99"
       },
       "Dashboard": {}
     },
@@ -5934,7 +5937,7 @@
       "since": "2026-12-07T11:32:42+09:00",
       "last_ok": "2026-12-07T01:22:22+09:00",
       "noted": "2026-12-10T07:25:03+09:00",
-      "last_seen": "2026-12-14T07:51:00+09:00",
+      "last_seen": "2026-12-15T12:35:13+09:00",
       "code": 403,
       "evidence": "refused on every request",
       "url": "https://irbank.net/1873"

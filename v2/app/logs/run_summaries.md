@@ -888,3 +888,46 @@ Model calls: 2; tokens in/out: 8134/756; models: nvidia/nemotron-3-ultra-550b-a5
 
 ### Next planned
 steady
+
+## R-20261215-123419 — scheduled
+
+- Start / end (JST): 2026-12-15T12:34:19+09:00 / 2026-12-15T12:38:12+09:00
+- Iterations: 24; web requests by domain: {"www.tsuchiya.co.jp": 2, "irbank.net": 3, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 4, "www.grandy.co.jp": 2, "www.stat-search.boj.or.jp": 1, "api.edinet-fsa.go.jp": 3, "www.tsuchiyahome.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.gdeltproject.org": 1}
+
+**NEEDS ATTENTION**
+- New EDINET filing: 臨時報告書 (S100ZNRG)
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: ['filings'].
+Review events: needs attention: New EDINET filing: 臨時報告書 (S100ZNRG); Average Valuated Price 179.163 -> 221.873 (+23.8%) since the review of 2026-12-14T07:52+09:00
+Model unavailable: the provider couldn't serve this request (404); check the model ID and that it supports tool calling (review skipped; it is retried next run).
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 63, "changed": 2, "conflicts": 0, "total": 3381}, "filings": {"new": [{"docID": "S100ZNRG", "docTypeCode": "180", "periodEnd": null, "docDescription": "臨時報告書", "submitDateTime": "2026-12-14 14:38"}]}, "marketing": {"f
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Model calls: 11; tokens in/out: 15173/3406; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 3381 rows total; 65 written this run
+- Alternative Data: 5893 rows total; 129 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261213-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady
