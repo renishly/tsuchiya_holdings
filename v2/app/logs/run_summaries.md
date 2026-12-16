@@ -931,3 +931,45 @@ Model calls: 11; tokens in/out: 15173/3406; models: nvidia/nemotron-3-ultra-550b
 
 ### Next planned
 steady
+
+## R-20261216-115604 — scheduled
+
+- Start / end (JST): 2026-12-16T11:56:04+09:00 / 2026-12-16T12:00:14+09:00
+- Iterations: 23; web requests by domain: {"www.tsuchiya.co.jp": 2, "irbank.net": 3, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 4, "www.grandy.co.jp": 2, "www.stat-search.boj.or.jp": 1, "api.edinet-fsa.go.jp": 2, "www.tsuchiyahome.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: ['filings'].
+Review events: Average Valuated Price 179.163 -> 221.692 (+23.7%) since the review of 2026-12-14T07:52+09:00; md debate: 10 new item(s), 0 flagged, stopped gate 1 (scouts flagged nothing); Debate Signal ¥0 (live mode)
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 58, "changed": 0, "conflicts": 0, "total": 3439}, "filings": {"new": []}, "marketing": {"filings": {"values": 83, "gaps": ["土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31", "土屋ホールディングス FY ending 2017-10-31: o
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Review: **Review**
+
+**Average Valuated Price +23.7% (179.2 → 221.7)** driven primarily by M1 model inputs (≈57% combined weight), not peer multiples. Peer forward P/Es barely moved: タマホーム 14.46→14.40, 日本ハウスHD 3.76→3.83, グランディハウス 14.23→14.41. Target P/E +0.6%, Target EV/EBITDA +0.4%. Stock price −1.5% (204→201). The “md debate: 10 new items, stopped gate 1” indicates the research pipeline refreshed M1 fits/weights but scouts flagged nothing; those model outputs feed the P/B and EV/EBITDA regression components that dominate the weighted average. No baseline data issue (steady + P9 completed clean). Student should verify the M1 model changes before relying on the new Average Valuated Price.
+Model calls: 9; tokens in/out: 20378/5750; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 3439 rows total; 58 written this run
+- Alternative Data: 5926 rows total; 129 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261213-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady
