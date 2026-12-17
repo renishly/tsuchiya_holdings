@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-17T02:58:45+09:00",
+      "last_success": "2026-12-17T10:48:34+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-17T02:58:56+09:00",
+      "last_success": "2026-12-17T10:48:45+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-17T02:57:45+09:00",
+      "last_success": "2026-12-17T10:47:30+09:00",
       "fail_streak": 0
     }
   },
@@ -101,10 +101,10 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-16",
+    "filings": "2026-12-17",
     "price_store": "2026-12-17",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-16"
+    "marketing": "2026-12-17"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -4151,7 +4151,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-16T11:57:06+09:00",
+          "checked": "2026-12-17T10:47:25+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4161,14 +4161,14 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-16T11:57:07+09:00",
+          "checked": "2026-12-17T10:47:26+09:00",
           "ok": true,
           "detail": "39 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-16T11:57:10+09:00",
+          "checked": "2026-12-17T10:47:30+09:00",
           "ok": true,
-          "detail": "86 events (5 completion/roof-raising)"
+          "detail": "121 events (5 completion/roof-raising)"
         },
         "tama_shops": {
           "checked": "2026-12-11T09:06:53+09:00",
@@ -4361,6 +4361,181 @@
           }
         },
         "tsu_events": {
+          "/event/14423": {
+            "type": "相談会・セミナー",
+            "title": "【長野県長野市】デザインと暮らしやすさを考える設計相談会",
+            "pref": "栃木県"
+          },
+          "/event/14390": {
+            "type": "相談会・セミナー",
+            "title": "【北海道室蘭市】ライフスタイルに合わせた自由設計相談会",
+            "pref": "北海道"
+          },
+          "/event/14351": {
+            "type": "相談会・セミナー",
+            "title": "【青森県】将来の暮らしまで考える間取り相談会",
+            "pref": "青森県"
+          },
+          "/event/14401": {
+            "type": "相談会・セミナー",
+            "title": "【岩手県】自分らしい住まいの自由設計相談会",
+            "pref": "岩手県"
+          },
+          "/event/14403": {
+            "type": "相談会・セミナー",
+            "title": "【福島県】こだわりを叶える注文住宅設計相談会",
+            "pref": "福島県"
+          },
+          "/event/14402": {
+            "type": "相談会・セミナー",
+            "title": "【秋田県】間取りから始める理想の家づくり相談会",
+            "pref": "秋田県"
+          },
+          "/event/14408": {
+            "type": "相談会・セミナー",
+            "title": "【群馬県】暮らしやすさから考える間取り相談会",
+            "pref": "群馬県"
+          },
+          "/event/14344": {
+            "type": "相談会・セミナー",
+            "title": "【北海道旭川市】本当の自由設計相談会",
+            "pref": "北海道"
+          },
+          "/event/14356": {
+            "type": "相談会・セミナー",
+            "title": "【北海道函館市】自分たちだけの住まいづくり相談会",
+            "pref": "北海道"
+          },
+          "/event/14374": {
+            "type": "相談会・セミナー",
+            "title": "【北海道北見市】理想の暮らしを叶える間取り相談会",
+            "pref": "北海道"
+          },
+          "/event/14357": {
+            "type": "相談会・セミナー",
+            "title": "【北海道千歳市】家事も暮らしも快適になる間取り相談会",
+            "pref": "北海道"
+          },
+          "/event/14342": {
+            "type": "相談会・セミナー",
+            "title": "【北海道岩見沢市】家族にぴったりの間取り相談会",
+            "pref": "北海道"
+          },
+          "/event/14354": {
+            "type": "相談会・セミナー",
+            "title": "【北海道帯広市】暮らしに合わせた間取りづくり相談会",
+            "pref": "北海道"
+          },
+          "/event/14388": {
+            "type": "相談会・セミナー",
+            "title": "【北海道釧路市】自由設計で広がる家づくり相談会",
+            "pref": "北海道"
+          },
+          "/event/14405": {
+            "type": "相談会・セミナー",
+            "title": "【栃木県】家族の想いをカタチにする自由設計相談会",
+            "pref": "栃木県"
+          },
+          "/event/14406": {
+            "type": "相談会・セミナー",
+            "title": "【長野県佐久市】家族の暮らしをデザインする間取り相談会",
+            "pref": "長野県"
+          },
+          "/event/14340": {
+            "type": "相談会・セミナー",
+            "title": "【北海道札幌エリア】建築士と考える自由設計相談会",
+            "pref": "北海道"
+          },
+          "/event/14353": {
+            "type": "相談会・セミナー",
+            "title": "【北海道苫小牧市】毎日がもっと心地よくなる間取り相談会",
+            "pref": "北海道"
+          },
+          "/event/14350": {
+            "type": "相談会・セミナー",
+            "title": "【北海道苫小牧市】数字だけではわからない住宅性能体感会",
+            "pref": "北海道"
+          },
+          "/event/14298": {
+            "type": "相談会・セミナー",
+            "title": "【北海道札幌エリア】暖かさの違いを実感する断熱性能体感会",
+            "pref": "北海道"
+          },
+          "/event/14352": {
+            "type": "相談会・セミナー",
+            "title": "【北海道帯広市】住んでから差がつく住宅性能体感会",
+            "pref": "北海道"
+          },
+          "/event/14341": {
+            "type": "相談会・セミナー",
+            "title": "【北海道岩見沢市】本当の高性能住宅体感会",
+            "pref": "北海道"
+          },
+          "/event/14391": {
+            "type": "相談会・セミナー",
+            "title": "【北海道室蘭市】住宅性能にこだわる家づくり体感会",
+            "pref": "北海道"
+          },
+          "/event/14358": {
+            "type": "相談会・セミナー",
+            "title": "【北海道千歳市】高性能住宅の魅力を知る快適空間体感会",
+            "pref": "北海道"
+          },
+          "/event/14387": {
+            "type": "相談会・セミナー",
+            "title": "【北海道北見市】断熱性能から考える家づくり体感会",
+            "pref": "北海道"
+          },
+          "/event/14355": {
+            "type": "相談会・セミナー",
+            "title": "【北海道函館市】快適な暮らしを叶える住宅性能体感会",
+            "pref": "北海道"
+          },
+          "/event/14343": {
+            "type": "相談会・セミナー",
+            "title": "【北海道旭川市】住宅性能で選ぶ快適空間体感会",
+            "pref": "北海道"
+          },
+          "/event/14407": {
+            "type": "相談会・セミナー",
+            "title": "【長野県佐久市】住んでわかる住宅性能体感会",
+            "pref": "長野県"
+          },
+          "/event/14409": {
+            "type": "相談会・セミナー",
+            "title": "【群馬県】これからの暮らしを考える高性能住宅体感会",
+            "pref": "群馬県"
+          },
+          "/event/14427": {
+            "type": "相談会・セミナー",
+            "title": "【秋田県】家を建てる前に知っておきたい住宅性能体感会",
+            "pref": "秋田県"
+          },
+          "/event/14429": {
+            "type": "相談会・セミナー",
+            "title": "【栃木県】暖かさと快適さを体感する家づくり体感会",
+            "pref": "栃木県"
+          },
+          "/event/14426": {
+            "type": "相談会・セミナー",
+            "title": "【岩手県】見えないところにこだわる家づくり体感会",
+            "pref": "岩手県"
+          },
+          "/event/14428": {
+            "type": "相談会・セミナー",
+            "title": "【福島県】ずっと快適に暮らすための住宅性能体感会",
+            "pref": "福島県"
+          },
+          "/event/14430": {
+            "type": "相談会・セミナー",
+            "title": "【長野県長野市】暮らしの質を高める高性能住宅体感会",
+            "pref": "長野県"
+          },
+          "/event/14424": {
+            "type": "相談会・セミナー",
+            "title": "【青森県】心地よい暮らしを支える住宅性能体感会",
+            "pref": "青森県"
+          },
           "/event/14513": {
             "type": "相談会・セミナー",
             "title": "【函館市】未来設計から考える住まいのお金相談会",
@@ -4842,8 +5017,8 @@
   "current_run": null,
   "last_price": {
     "1840": {
-      "price": 201.0,
-      "quote_time": "2026-12-15T15:30:00+09:00"
+      "price": 194.0,
+      "quote_time": "2026-12-16T15:30:00+09:00"
     }
   },
   "history": [
@@ -5734,6 +5909,12 @@
       "ended": "2026-12-17T02:58:56+09:00",
       "iterations": 21,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261217-104630",
+      "ended": "2026-12-17T10:48:46+09:00",
+      "iterations": 22,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -5874,7 +6055,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "83618369dd449695",
+    "skill_tree_view": "8e8b7e1f3f7c182a",
     "forecast": {
       "week": "2026-W51",
       "value": 179.163,
@@ -5893,26 +6074,26 @@
       "Run": {},
       "Filings and IR": {},
       "Market price": {
-        "last_new_data": "2026-12-16T12:00:54+09:00",
-        "fp": "926d5204193b"
+        "last_new_data": "2026-12-17T10:49:27+09:00",
+        "fp": "05af353174ca"
       },
       "Peers": {
-        "last_new_data": "2026-12-17T02:59:40+09:00"
+        "last_new_data": "2026-12-17T10:49:27+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-17T02:59:40+09:00"
+        "last_new_data": "2026-12-17T10:49:27+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-13T16:45:29+09:00",
         "fp": "14a722f6f984"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-16T12:00:54+09:00",
-        "fp": "8f544b9bfe4d"
+        "last_new_data": "2026-12-17T10:49:27+09:00",
+        "fp": "8582cfd35ec5"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-16T12:00:54+09:00",
-        "fp": "12400bf18340"
+        "last_new_data": "2026-12-17T10:49:27+09:00",
+        "fp": "5c4be973b56a"
       },
       "Dashboard": {}
     },
@@ -5927,7 +6108,7 @@
       "since": "2026-12-07T11:32:42+09:00",
       "last_ok": "2026-12-07T01:22:22+09:00",
       "noted": "2026-12-10T07:25:03+09:00",
-      "last_seen": "2026-12-17T02:57:38+09:00",
+      "last_seen": "2026-12-17T10:47:19+09:00",
       "code": 403,
       "evidence": "refused on every request",
       "url": "https://irbank.net/1873"

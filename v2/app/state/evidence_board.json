@@ -2523,44 +2523,88 @@
    "source": "MLIT press releases",
    "topic": "housing policy and finance",
    "first_seen": "2026-12-16T11:57:16+09:00"
+  },
+  "E-eef7c22c": {
+   "id": "E-eef7c22c",
+   "date": "2026-12-15",
+   "ticker": "",
+   "title": "North Korea to strengthen nuclear program plans (dailyliberal.com.au)",
+   "url": "https://www.dailyliberal.com.au/story/9409534/north-korea-to-strengthen-nuclear-program-plans/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-17T10:48:34+09:00"
+  },
+  "E-6bfa4fe5": {
+   "id": "E-6bfa4fe5",
+   "date": "2026-12-15",
+   "ticker": "",
+   "title": "Asian stocks near three - week low amid AI worries (dailyliberal.com.au)",
+   "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-17T10:48:34+09:00"
+  },
+  "E-94883e65": {
+   "id": "E-94883e65",
+   "date": "2026-12-15",
+   "ticker": "",
+   "title": "SBI , Kbank Agree to Test Stablecoin Transfers as BOJ Meeting Nears (econotimes.com)",
+   "url": "https://econotimes.com/SBI-Kbank-Agree-to-Test-Stablecoin-Transfers-as-BOJ-Meeting-Nears-1786594",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-17T10:48:34+09:00"
+  },
+  "E-0256e77b": {
+   "id": "E-0256e77b",
+   "date": "2026-12-15",
+   "ticker": "",
+   "title": "North Korea to strengthen nuclear program plans (singletonargus.com.au)",
+   "url": "https://www.singletonargus.com.au/story/9409534/north-korea-to-strengthen-nuclear-program-plans/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-17T10:48:34+09:00"
   }
  },
  "last_check": "2026-12-16T11:58:55+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-17T02:57:46+09:00",
+   "checked": "2026-12-17T10:47:31+09:00",
    "error": null,
    "seen": 7,
    "added": 0,
    "added_at": "2026-12-15T12:35:30+09:00"
   },
   "mlit": {
-   "checked": "2026-12-17T02:57:51+09:00",
+   "checked": "2026-12-17T10:47:35+09:00",
    "error": null,
    "seen": 16,
    "added": 0,
    "added_at": "2026-12-16T11:57:16+09:00"
   },
   "jhf": {
-   "checked": "2026-12-17T02:57:52+09:00",
+   "checked": "2026-12-17T10:47:36+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-17T02:57:54+09:00",
+   "checked": "2026-12-17T10:47:36+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-15T12:35:35+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-17T02:58:45+09:00",
-   "error": "429: server busy or error",
-   "seen": 0,
-   "added": 0,
-   "added_at": "2026-12-07T01:22:45+09:00"
+   "checked": "2026-12-17T10:48:34+09:00",
+   "error": null,
+   "seen": 4,
+   "added": 4,
+   "added_at": "2026-12-17T10:48:34+09:00"
   }
  }
 }
