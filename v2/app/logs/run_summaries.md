@@ -1138,3 +1138,43 @@ Model calls: 11; tokens in/out: 13332/2653; models: nvidia/nemotron-3-ultra-550b
 
 ### Next planned
 steady
+
+## R-20261218-224946 — scheduled
+
+- Start / end (JST): 2026-12-18T22:49:46+09:00 / 2026-12-18T22:54:22+09:00
+- Iterations: 20; web requests by domain: {"www.tsuchiya.co.jp": 2, "irbank.net": 3, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 4, "www.grandy.co.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.edinet-fsa.go.jp": 2, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: [].
+Review events: daily check (first run after the TSE close today); md debate: 7 new item(s), 0 flagged, stopped gate 1 (scouts flagged nothing); Debate Signal ¥0 (live mode)
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 4, "changed": 30, "conflicts": 0, "total": 3559}}
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Review: Daily check only. No watched value moved ≥ 3% since the last review (Average Valuated Price +0.06%, Target P/E +0.5%, Target EV/EBITDA +0.3%, 1840 price +1.1%). Peer multiples essentially flat (タマホーム +0.05%, 日本ハウスHD 0%, グランディハウス +1.1% on price). Steady refresh and P9 completed normally. MD debate produced 7 new items but zero flags; gate 1 stopped, signal ¥0. Nothing to follow up.
+Model calls: 11; tokens in/out: 17636/3322; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 3559 rows total; 34 written this run
+- Alternative Data: 5997 rows total; 0 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261213-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady

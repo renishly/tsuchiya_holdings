@@ -2588,40 +2588,60 @@
     "checked": "2026-12-18T09:32:59+09:00",
     "written_by": "code"
    }
+  },
+  "E-1508c78d": {
+   "id": "E-1508c78d",
+   "date": "2026-12-18",
+   "ticker": "",
+   "title": "金融市場調節方針の変更について",
+   "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-18T22:50:42+09:00"
+  },
+  "E-d6c0163f": {
+   "id": "E-d6c0163f",
+   "date": "2026-12-18",
+   "ticker": "",
+   "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+   "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-18T22:50:42+09:00"
   }
  },
- "last_check": "2026-12-16T11:58:55+09:00",
+ "last_check": "2026-12-18T22:53:40+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-18T09:33:01+09:00",
+   "checked": "2026-12-18T22:50:42+09:00",
    "error": null,
-   "seen": 7,
-   "added": 0,
-   "added_at": "2026-12-15T12:35:30+09:00"
+   "seen": 9,
+   "added": 2,
+   "added_at": "2026-12-18T22:50:42+09:00"
   },
   "mlit": {
-   "checked": "2026-12-18T09:33:06+09:00",
+   "checked": "2026-12-18T22:50:45+09:00",
    "error": null,
    "seen": 16,
    "added": 0,
    "added_at": "2026-12-16T11:57:16+09:00"
   },
   "jhf": {
-   "checked": "2026-12-18T09:33:07+09:00",
-   "error": "403: Forbidden",
+   "checked": "2026-12-18T22:50:46+09:00",
+   "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-18T09:33:07+09:00",
+   "checked": "2026-12-18T22:50:47+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-15T12:35:35+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-18T09:34:06+09:00",
+   "checked": "2026-12-18T22:51:43+09:00",
    "error": "429: server busy or error",
    "seen": 4,
    "added": 4,
