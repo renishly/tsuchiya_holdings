@@ -2567,40 +2567,61 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-17T10:48:34+09:00"
+  },
+  "E-8a758b3c": {
+   "id": "E-8a758b3c",
+   "date": "2026-12-18",
+   "ticker": "1840",
+   "title": "Marketing digest 2026-12-18: 土屋ホーム model houses: 41 → 39  (-2); 土屋ホーム events listed: 87 → 122  (+35)",
+   "url": "digest:E-8a758b3c",
+   "source": "Marketing digest (code)",
+   "topic": "company and peers",
+   "first_seen": "2026-12-18T09:32:59+09:00",
+   "excerpt": "Marketing digest 2026-12-18 (written by code from the agent's weekly marketing data; previous digest 2026-12-11).\n土屋ホーム model houses: 41 → 39  (-2)\n土屋ホーム events listed: 87 → 122  (+35)\nSources: tsuchiyahome.jp/modelhouse/, tsuchiyahome.jp/event/, tamahome.jp/modelhouse/, nihonhouse-hd.co.jp/modelhouse/.",
+   "excerpt_long": "Marketing digest 2026-12-18 (written by code from the agent's weekly marketing data; previous digest 2026-12-11).\n土屋ホーム model houses: 41 → 39 (-2)\n土屋ホーム events listed: 87 → 122 (+35)\nSources: tsuchiyahome.jp/modelhouse/, tsuchiyahome.jp/event/, tamahome.jp/modelhouse/, nihonhouse-hd.co.jp/modelhouse/.",
+   "link": {
+    "resolved": true,
+    "type": "txt",
+    "pages": 1,
+    "chars": 304,
+    "sha256": "fd103b4a8872f61589a7ed02396f84a69884db39e997ef4fbfe0276e0577381a",
+    "checked": "2026-12-18T09:32:59+09:00",
+    "written_by": "code"
+   }
   }
  },
  "last_check": "2026-12-16T11:58:55+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-17T23:21:50+09:00",
+   "checked": "2026-12-18T09:33:01+09:00",
    "error": null,
    "seen": 7,
    "added": 0,
    "added_at": "2026-12-15T12:35:30+09:00"
   },
   "mlit": {
-   "checked": "2026-12-17T23:21:54+09:00",
+   "checked": "2026-12-18T09:33:06+09:00",
    "error": null,
    "seen": 16,
    "added": 0,
    "added_at": "2026-12-16T11:57:16+09:00"
   },
   "jhf": {
-   "checked": "2026-12-17T23:21:54+09:00",
+   "checked": "2026-12-18T09:33:07+09:00",
    "error": "403: Forbidden",
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-17T23:21:55+09:00",
+   "checked": "2026-12-18T09:33:07+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-15T12:35:35+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-17T23:22:48+09:00",
+   "checked": "2026-12-18T09:34:06+09:00",
    "error": "429: server busy or error",
    "seen": 4,
    "added": 4,
