@@ -2608,44 +2608,97 @@
    "source": "Bank of Japan (news feed)",
    "topic": "housing policy and finance",
    "first_seen": "2026-12-18T22:50:42+09:00"
+  },
+  "E-8f6d9cf3": {
+   "id": "E-8f6d9cf3",
+   "date": "2026-12-17",
+   "ticker": "",
+   "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com (naturalnews.com)",
+   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-19T09:29:16+09:00"
+  },
+  "E-ebe472ed": {
+   "id": "E-ebe472ed",
+   "date": "2026-12-17",
+   "ticker": "",
+   "title": "Asian stocks rally as AI trades roar back , central banks loom (thestar.com.my)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-19T09:29:16+09:00"
+  },
+  "E-6c327cf9": {
+   "id": "E-6c327cf9",
+   "date": "2026-12-17",
+   "ticker": "",
+   "title": "Japan Household Financial Assets Hit Record 2 , 522 T . Yen (nippon.com)",
+   "url": "https://www.nippon.com/en/articles/-/59100",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-19T09:29:16+09:00"
+  },
+  "E-497ae012": {
+   "id": "E-497ae012",
+   "date": "2026-12-18",
+   "ticker": "1840",
+   "title": "訂正半期報告書－第51期(2025/11/01－2026/04/30)",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP69",
+   "source": "EDINET",
+   "topic": "company and peers",
+   "first_seen": "2026-12-19T09:29:16+09:00"
+  },
+  "E-780014f9": {
+   "id": "E-780014f9",
+   "date": "2026-12-18",
+   "ticker": "1840",
+   "title": "確認書",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP6F",
+   "source": "EDINET",
+   "topic": "company and peers",
+   "first_seen": "2026-12-19T09:29:16+09:00"
   }
  },
- "last_check": "2026-12-18T22:53:40+09:00",
+ "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-18T22:50:42+09:00",
+   "checked": "2026-12-19T09:28:54+09:00",
    "error": null,
    "seen": 9,
-   "added": 2,
+   "added": 0,
    "added_at": "2026-12-18T22:50:42+09:00"
   },
   "mlit": {
-   "checked": "2026-12-18T22:50:45+09:00",
+   "checked": "2026-12-19T09:28:58+09:00",
    "error": null,
    "seen": 16,
    "added": 0,
    "added_at": "2026-12-16T11:57:16+09:00"
   },
   "jhf": {
-   "checked": "2026-12-18T22:50:46+09:00",
+   "checked": "2026-12-19T09:28:59+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-18T22:50:47+09:00",
+   "checked": "2026-12-19T09:28:59+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-15T12:35:35+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-18T22:51:43+09:00",
-   "error": "429: server busy or error",
-   "seen": 4,
-   "added": 4,
-   "added_at": "2026-12-17T10:48:34+09:00"
+   "checked": "2026-12-19T09:29:16+09:00",
+   "error": null,
+   "seen": 3,
+   "added": 3,
+   "added_at": "2026-12-19T09:29:16+09:00"
   }
  }
 }

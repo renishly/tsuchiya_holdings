@@ -1,8 +1,8 @@
 {
  "closeout": {
-  "p4_hash": "ad0e7d938e8157f6b2098d9dff6041a5a984fa9399f3e5c9423b9cdc18c002a4",
-  "p5_hash": "ad0e7d938e8157f6b2098d9dff6041a5a984fa9399f3e5c9423b9cdc18c002a4",
-  "p5_date": "2026-12-18"
+  "p4_hash": "c361064b9e16cc6d00deab4f8c577b4a744cf45b79312a2ba362ab2c6eea6414",
+  "p5_hash": "c361064b9e16cc6d00deab4f8c577b4a744cf45b79312a2ba362ab2c6eea6414",
+  "p5_date": "2026-12-19"
  },
  "delegation_history": [
   {
@@ -123,10 +123,10 @@
   }
  ],
  "review_snapshot": {
-  "date": "2026-12-18T22:54+09:00",
-  "run_id": "R-20261218-224946",
+  "date": "2026-12-19T09:30+09:00",
+  "run_id": "R-20261219-092746",
   "values": {
-   "average_valuated_price": 221.283,
+   "average_valuated_price": 221.32,
    "target_pe": 10.6312,
    "target_ev_ebitda": 10.4296,
    "stock_price_jpy": 193.0
