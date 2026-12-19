@@ -1,7 +1,7 @@
 {
  "closeout": {
-  "p4_hash": "c361064b9e16cc6d00deab4f8c577b4a744cf45b79312a2ba362ab2c6eea6414",
-  "p5_hash": "c361064b9e16cc6d00deab4f8c577b4a744cf45b79312a2ba362ab2c6eea6414",
+  "p4_hash": "ffdd110f5949eeadd7ff0d30986788a6748669a11a7f72dc6c2d63549f0f9d3b",
+  "p5_hash": "ffdd110f5949eeadd7ff0d30986788a6748669a11a7f72dc6c2d63549f0f9d3b",
   "p5_date": "2026-12-19"
  },
  "delegation_history": [
@@ -123,8 +123,8 @@
   }
  ],
  "review_snapshot": {
-  "date": "2026-12-19T09:30+09:00",
-  "run_id": "R-20261219-092746",
+  "date": "2026-12-19T22:15+09:00",
+  "run_id": "R-20261219-221318",
   "values": {
    "average_valuated_price": 221.32,
    "target_pe": 10.6312,
@@ -155,7 +155,7 @@
    }
   }
  },
- "last_daily_review": "2026-12-18",
+ "last_daily_review": "2026-12-19",
  "consensus_snapshot": {
   "date": "2026-10-23T09:03+09:00",
   "run_id": "R-20261023-085922",

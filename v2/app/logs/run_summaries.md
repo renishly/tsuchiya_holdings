@@ -1234,3 +1234,43 @@ Model calls: 8; tokens in/out: 15077/3233; models: nvidia/nemotron-3-ultra-550b-
 
 ### Next planned
 steady
+
+## R-20261219-221318 — scheduled
+
+- Start / end (JST): 2026-12-19T22:13:18+09:00 / 2026-12-19T22:15:18+09:00
+- Iterations: 20; web requests by domain: {"www.tsuchiya.co.jp": 2, "irbank.net": 3, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 4, "www.grandy.co.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.edinet-fsa.go.jp": 2, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: [].
+Review events: daily check (first run after the TSE close today)
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 0, "changed": 1, "conflicts": 0, "total": 3613}}
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Review: Quiet daily check — no material change in Average Valuated Price (¥221.32), Target P/E (10.63×), Target EV/EBITDA (10.43×) or 1840 price (¥193) since this morning's review; peer inputs unchanged.
+Model calls: 1; tokens in/out: 3774/385; models: nvidia/nemotron-3-ultra-550b-a55b:free
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 3613 rows total; 1 written this run
+- Alternative Data: 6030 rows total; 0 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261213-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady
