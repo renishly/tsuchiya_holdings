@@ -893,7 +893,7 @@
   "approved_at": "2026-10-30T08:22:58+09:00"
  },
  "md": {
-  "fitted": "2026-12-13T16:44:17+09:00",
+  "fitted": "2026-12-20T06:39:43+09:00",
   "tsuchiya_revenue": 31456837000.0,
   "standing_approval": {
    "date": "2026-10-30",
@@ -954,7 +954,7 @@
   }
  },
  "pending": {
-  "version": "2026-12-13-n284",
+  "version": "2026-12-20-n284",
   "status": "pending approval",
   "m1": {
    "year_effects": {
@@ -1226,7 +1226,7 @@
     "year_effect": "2026"
    }
   },
-  "created": "2026-12-13T16:44:20+09:00",
+  "created": "2026-12-20T06:39:46+09:00",
   "screen": {
    "1419": {
     "share": 0.706,
@@ -1841,7 +1841,6 @@
   "panel": {
    "rows": 284,
    "companies": 32
-  },
-  "summary": "Universe: 32 housebuilders pass the ≥50% residential-revenue screen (284 firm-years); Tsuchiya (1840) qualifies at 100%. M1 P/B equation: ROE 6.39, growth −0.30, log revenue 0.02 (scale 0.36). M1 EV/EBITDA: margin −3.81, growth 0.45, log revenue −0.06 (scale 0.46). Tsuchiya fitted multiples: P/B 0.48 (0.30–0.77), EV/EBITDA 13.6 (7.5–24.7) with 2026 year effect.\n\nAnnual backtest (9-month hold, 2016–2025): three methods accepted (mean IC>0, t≥2): M1 EV/EBITDA (IC 0.18, t 3.85), M1 P/B (IC 0.14, t 2.48), P/E peers trailing (IC 0.14, t 2.64). Four methods rejected. Proposed weights: M1 EV/EBITDA 26.6%, P/E 22.7%, M1 P/B 22.2%, each other 7.1%.\n\nWeaknesses: small panel (32 names), survivorship bias from missing prices of delisted firms, forward P/E and EV/EBITDA used live but backtested on trailing figures, only 3 of 7 methods meet acceptance.\n\n(Code check: 1 number(s) not found in the results and not verified: 1840)"
+  }
  }
 }
