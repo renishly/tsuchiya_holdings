@@ -2796,40 +2796,60 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-23T10:23:33+09:00"
+  },
+  "E-0a21494d": {
+   "id": "E-0a21494d",
+   "date": "2026-12-24",
+   "ticker": "",
+   "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+   "url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-24T23:50:24+09:00"
+  },
+  "E-d6087887": {
+   "id": "E-d6087887",
+   "date": "2026-12-24",
+   "ticker": "2974",
+   "title": "大英産業株式会社: 臨時報告書",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQHD",
+   "source": "EDINET (universe companies)",
+   "topic": "company and peers",
+   "first_seen": "2026-12-24T23:50:29+09:00"
   }
  },
  "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-24T10:27:50+09:00",
+   "checked": "2026-12-24T23:50:24+09:00",
    "error": null,
-   "seen": 8,
-   "added": 0,
-   "added_at": "2026-12-23T10:23:09+09:00"
+   "seen": 9,
+   "added": 1,
+   "added_at": "2026-12-24T23:50:24+09:00"
   },
   "mlit": {
-   "checked": "2026-12-24T10:27:54+09:00",
+   "checked": "2026-12-24T23:50:27+09:00",
    "error": null,
    "seen": 19,
    "added": 0,
    "added_at": "2026-12-23T10:23:12+09:00"
   },
   "jhf": {
-   "checked": "2026-12-24T10:27:54+09:00",
+   "checked": "2026-12-24T23:50:27+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-24T10:27:54+09:00",
+   "checked": "2026-12-24T23:50:29+09:00",
    "error": null,
-   "seen": 0,
-   "added": 0,
-   "added_at": "2026-12-22T01:52:06+09:00"
+   "seen": 1,
+   "added": 1,
+   "added_at": "2026-12-24T23:50:29+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-24T10:28:45+09:00",
+   "checked": "2026-12-24T23:51:23+09:00",
    "error": "429: server busy or error",
    "seen": 5,
    "added": 2,
