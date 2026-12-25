@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-24T23:51:24+09:00",
+      "last_success": "2026-12-25T10:20:50+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-24T23:51:39+09:00",
+      "last_success": "2026-12-25T10:21:03+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2026-12-24T23:50:23+09:00",
+      "last_success": "2026-12-25T10:19:45+09:00",
       "fail_streak": 0
     }
   },
@@ -101,18 +101,18 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-24",
-    "price_store": "2026-12-24",
+    "filings": "2026-12-25",
+    "price_store": "2026-12-25",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-24"
+    "marketing": "2026-12-25"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.tsuchiya.co.jp/wp-sitemap.xml\n"
     },
     "irbank.net": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": ""
     },
     "iestdot.com": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -140,7 +140,7 @@
       "txt": ""
     },
     "www.mlit.go.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": ""
     },
     "laws.e-gov.go.jp": {
@@ -156,15 +156,15 @@
       "txt": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\nSitemap: https://logos-holdings.jp/sitemap.xml\r\nSitemap: https://logos-holdings.jp/sitemap.rss\n"
     },
     "www.nihonhouse-hd.co.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.nihonhouse-hd.co.jp/wp-sitemap.xml\n\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.xml\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.html\n"
     },
     "www.tamahome.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\nDisallow: /qkeioebqx4/wp-admin/\nAllow: /qkeioebqx4/wp-admin/admin-ajax.php\n\nSitemap: https://www.tamahome.jp/wp-sitemap.xml\n"
     },
     "www.grandy.co.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\r\nDisallow:\r\n"
     },
     "www.sekisuihouse.co.jp": {
@@ -176,11 +176,11 @@
       "txt": ""
     },
     "www.boj.or.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": ""
     },
     "www.simulation.jhf.go.jp": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "txt": "User-agent: *\r\nDisallow: /incomecalculationtool/\r\nDisallow: /incomecalculationtool-previous/"
     }
   },
@@ -4131,7 +4131,7 @@
           "202610": 149.8,
           "202611": 149.8
         },
-        "fetched": "2026-12-24",
+        "fetched": "2026-12-25",
         "source": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001"
       },
       "land": {
@@ -4142,12 +4142,12 @@
       "forecast_fy": "FY ending 2027-10",
       "forecast_operating_profit": 250000000.0,
       "guidance_date": "2026-12-14",
-      "months_left": 10.22,
-      "discount_baseline": 41367535.416666664,
+      "months_left": 10.18,
+      "discount_baseline": null,
       "supply_costs_pct": null,
       "land_price_pct": null,
       "order_momentum_pct": null,
-      "cap": 108718884.1436706,
+      "cap": null,
       "cap_rule": "largest past guidance miss × months left / 12 (shrinks as the fiscal year ends)"
     },
     "peer_bps": {
@@ -4166,7 +4166,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-24T10:27:44+09:00",
+          "checked": "2026-12-25T10:19:15+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4176,37 +4176,37 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-24T10:27:45+09:00",
+          "checked": "2026-12-25T10:19:16+09:00",
           "ok": true,
           "detail": "41 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-24T10:27:48+09:00",
+          "checked": "2026-12-25T10:19:19+09:00",
           "ok": true,
-          "detail": "137 events (7 completion/roof-raising)"
+          "detail": "141 events (7 completion/roof-raising)"
         },
         "tama_shops": {
-          "checked": "2026-12-18T09:32:51+09:00",
+          "checked": "2026-12-25T10:19:37+09:00",
           "ok": true,
           "detail": "30 shops in 7 prefectures"
         },
         "tama_events": {
-          "checked": "2026-12-18T09:32:54+09:00",
+          "checked": "2026-12-25T10:19:40+09:00",
           "ok": true,
-          "detail": "2 promotional notices in 30 days"
+          "detail": "1 promotional notices in 30 days"
         },
         "nh_modelhouses": {
-          "checked": "2026-12-18T09:32:56+09:00",
+          "checked": "2026-12-25T10:19:42+09:00",
           "ok": true,
           "detail": "3 opening notice(s); model houses per prefecture are on separate pages, not counted"
         },
         "nh_events": {
-          "checked": "2026-12-18T09:32:58+09:00",
+          "checked": "2026-12-25T10:19:44+09:00",
           "ok": true,
-          "detail": "96 events"
+          "detail": "81 events"
         },
         "grandy": {
-          "checked": "2026-12-18T09:32:59+09:00",
+          "checked": "2026-12-25T10:19:45+09:00",
           "ok": true,
           "detail": "reachable (no parser yet)"
         },
@@ -4384,6 +4384,26 @@
           }
         },
         "tsu_events": {
+          "/event/14725": {
+            "type": "イベント",
+            "title": "【北海道札幌市】オーナー様感謝祭",
+            "pref": "北海道"
+          },
+          "/event/12652": {
+            "type": "宿泊体験",
+            "title": "【五所川原市】無料 宿泊体験棟（分譲住宅）のご案内",
+            "pref": "青森県"
+          },
+          "/event/14421": {
+            "type": "イベント",
+            "title": "【長野市】長野モデルハウス 土地からの総額相談会",
+            "pref": "長野県"
+          },
+          "/event/14616": {
+            "type": "見学会",
+            "title": "【北見市】桂町平屋MODEL にてオープンハウスイベント開催！",
+            "pref": "北海道"
+          },
           "/event/14177": {
             "type": "相談会・セミナー",
             "title": "【北海道室蘭市】家づくりの第一歩！土地・間取り相談会",
@@ -5071,15 +5091,15 @@
           }
         }
       },
-      "last_peers": "2026-12-18",
+      "last_peers": "2026-12-25",
       "digest_last": {
-        "mh": 39,
-        "ev": 122,
-        "comp": 5,
+        "mh": 41,
+        "ev": 141,
+        "comp": 7,
         "tama_hk": 6,
         "tama_th": 24,
         "nh_new": 3,
-        "date": "2026-12-18"
+        "date": "2026-12-25"
       }
     },
     "trends": {
@@ -6114,6 +6134,12 @@
       "ended": "2026-12-24T23:51:39+09:00",
       "iterations": 20,
       "attention": 0
+    },
+    {
+      "run_id": "R-20261225-101817",
+      "ended": "2026-12-25T10:21:03+09:00",
+      "iterations": 34,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -6254,7 +6280,7 @@
       }
     },
     "skill_tree": "767746ea7e8bbe31",
-    "skill_tree_view": "ff9a6ae9fd1eecbf",
+    "skill_tree_view": "d19b651fe8dfa973",
     "forecast": {
       "week": "2026-W52",
       "value": 221.394,
@@ -6277,22 +6303,22 @@
         "fp": "202734425967"
       },
       "Peers": {
-        "last_new_data": "2026-12-24T23:52:18+09:00"
+        "last_new_data": "2026-12-25T10:21:50+09:00"
       },
       "Valuation": {
-        "last_new_data": "2026-12-24T23:52:18+09:00"
+        "last_new_data": "2026-12-25T10:21:50+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-20T06:40:55+09:00",
         "fp": "0e98fbf2ec80"
       },
       "Debate evidence": {
-        "last_new_data": "2026-12-24T23:52:18+09:00",
-        "fp": "83f4ed67ee2c"
+        "last_new_data": "2026-12-25T10:21:50+09:00",
+        "fp": "ea03361c9a25"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-23T10:24:38+09:00",
-        "fp": "4a88e9911c8d"
+        "last_new_data": "2026-12-25T10:21:50+09:00",
+        "fp": "301b0d7ffd0a"
       },
       "Dashboard": {}
     },
@@ -6302,7 +6328,17 @@
     "last_summary": "2026-12-17T23:23:50+09:00",
     "latest_file": "reports/summary_2026-12-17.html"
   },
-  "known_outages": {},
+  "known_outages": {
+    "irbank.net": {
+      "since": "2026-12-22T01:51:34+09:00",
+      "last_ok": "2026-12-21T09:24:11+09:00",
+      "noted": "2026-12-25T10:18:50+09:00",
+      "last_seen": "2026-12-25T10:19:07+09:00",
+      "code": 403,
+      "evidence": "refused on every request",
+      "url": "https://irbank.net/1873"
+    }
+  },
   "outage_history": [
     {
       "host": "irbank.net",
