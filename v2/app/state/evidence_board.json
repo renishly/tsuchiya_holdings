@@ -2837,44 +2837,188 @@
     "checked": "2026-12-25T10:19:45+09:00",
     "written_by": "code"
    }
+  },
+  "E-f2a5e5f3": {
+   "id": "E-f2a5e5f3",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+   "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:04+09:00"
+  },
+  "E-62d1ecfb": {
+   "id": "E-62d1ecfb",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "建築着工統計調査報告（令和８年１１月分）",
+   "url": "https://www.mlit.go.jp/report/press/joho04_hh_001405.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-2207b3e2": {
+   "id": "E-2207b3e2",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "12月の主要建設資材の需給動向は全ての調査対象資材において均衡 ～主要建設資材需給・価格動向調査（令和8年12月1～5日現在）の結果～",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo14_hh_000001_00394.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-9909b3bf": {
+   "id": "E-9909b3bf",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "不動産価格指数（令和８年９月・令和８年第３四半期分）を公表 ～不動産価格指数、住宅は前月比0.1％減少、商業用は前期比0.0％～",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00289.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-2280957a": {
+   "id": "E-2280957a",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "既存住宅販売量指数 令和８年９月分を公表（試験運用） ～全国において、前月比1.1％増加～",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00285.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-c8e5178a": {
+   "id": "E-c8e5178a",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "金利上昇局面における住宅ローンの選択肢が拡がります！ ～「住宅ローン対策パッケージ」をとりまとめ～",
+   "url": "https://www.mlit.go.jp/report/press/house02_hh_000252.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-7bf74873": {
+   "id": "E-7bf74873",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "建築分野におけるＤＸを推進します！ ～「建築ライフサイクルDX戦略」をとりまとめ～",
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001177.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-aae317b9": {
+   "id": "E-aae317b9",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "住宅の省エネ化への支援強化に関する予算案を閣議決定！国土交通省・環境省・経済産業省が連携して取り組みます！ ～省エネ住宅の新築、住宅の省エネリフォームを支援する「みらいエコ・ストック2027事業」を創設します～",
+   "url": "https://www.mlit.go.jp/report/press/house04_hh_001386.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-7d5dda78": {
+   "id": "E-7d5dda78",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "株式会社中東が日本農林規格による格付が適当でない集成材及び直交集成板を出荷した事案について",
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001176.html",
+   "source": "MLIT press releases",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-25T23:46:07+09:00"
+  },
+  "E-681e8322": {
+   "id": "E-681e8322",
+   "date": "2026-12-25",
+   "ticker": "3288",
+   "title": "株式会社オープンハウスグループ: 臨時報告書",
+   "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZQPH",
+   "source": "EDINET (universe companies)",
+   "topic": "company and peers",
+   "first_seen": "2026-12-25T23:46:09+09:00"
+  },
+  "E-f8dd2064": {
+   "id": "E-f8dd2064",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies (irishsun.com)",
+   "url": "http://www.irishsun.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-25T23:47:06+09:00"
+  },
+  "E-972f68c1": {
+   "id": "E-972f68c1",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies (zimbabwestar.com)",
+   "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-25T23:47:06+09:00"
+  },
+  "E-554e8735": {
+   "id": "E-554e8735",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies (afghanistannews.net)",
+   "url": "http://www.afghanistannews.net/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-25T23:47:06+09:00"
+  },
+  "E-afb3beae": {
+   "id": "E-afb3beae",
+   "date": "2026-12-25",
+   "ticker": "",
+   "title": "From Hostel Bunks To Powder Slopes : A Malaysian Cinderella Week In Hokkaido (therakyatpost.com)",
+   "url": "https://www.therakyatpost.com/living/2026/12/25/from-hostel-bunks-to-powder-slopes-a-malaysian-cinderella-week-in-hokkaido/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-25T23:47:06+09:00"
   }
  },
  "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-25T10:19:47+09:00",
+   "checked": "2026-12-25T23:46:04+09:00",
    "error": null,
-   "seen": 9,
-   "added": 0,
-   "added_at": "2026-12-24T23:50:24+09:00"
+   "seen": 10,
+   "added": 1,
+   "added_at": "2026-12-25T23:46:04+09:00"
   },
   "mlit": {
-   "checked": "2026-12-25T10:19:50+09:00",
+   "checked": "2026-12-25T23:46:07+09:00",
    "error": null,
-   "seen": 19,
-   "added": 0,
-   "added_at": "2026-12-23T10:23:12+09:00"
+   "seen": 27,
+   "added": 8,
+   "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2026-12-25T10:19:51+09:00",
+   "checked": "2026-12-25T23:46:07+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-25T10:19:51+09:00",
+   "checked": "2026-12-25T23:46:09+09:00",
    "error": null,
-   "seen": 1,
-   "added": 0,
-   "added_at": "2026-12-24T23:50:29+09:00"
+   "seen": 2,
+   "added": 1,
+   "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-25T10:20:49+09:00",
-   "error": "429: server busy or error",
-   "seen": 5,
-   "added": 2,
-   "added_at": "2026-12-23T10:23:33+09:00"
+   "checked": "2026-12-25T23:47:06+09:00",
+   "error": null,
+   "seen": 4,
+   "added": 4,
+   "added_at": "2026-12-25T23:47:06+09:00"
   }
  }
 }

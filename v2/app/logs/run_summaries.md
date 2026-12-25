@@ -1744,3 +1744,43 @@ Model calls: 1; tokens in/out: 0/0; models: (none)
 
 ### Next planned
 steady
+
+## R-20261225-234509 — scheduled
+
+- Start / end (JST): 2026-12-25T23:45:09+09:00 / 2026-12-25T23:47:20+09:00
+- Iterations: 20; web requests by domain: {"www.tsuchiya.co.jp": 2, "irbank.net": 3, "www.tamahome.jp": 2, "www.nihonhouse-hd.co.jp": 4, "www.grandy.co.jp": 2, "www.boj.or.jp": 1, "www.mlit.go.jp": 2, "www.simulation.jhf.go.jp": 1, "api.edinet-fsa.go.jp": 2, "api.gdeltproject.org": 1}
+
+### Plan
+Routine work by code; the model reviews only when an event needs judgement.
+Next phase: steady; remaining: []; daily due: [].
+Review events: Average Valuated Price 221.32 -> 234.435 (+5.9%) since the review of 2026-12-19T22:15+09:00; Target P/E 10.6312 -> 11.2286 (+5.6%) since the review of 2026-12-19T22:15+09:00; Target EV/EBITDA 10.4296 -> 10.7965 (+3.5%) since the review of 2026-12-19T22:15+09:00; daily check (first run after the TSE close today)
+Model unavailable: the provider couldn't serve this request (404); check the model ID and that it supports tool calling (review skipped; it is retried next run).
+Subagent baseline: code: steady -> {"peer_inputs": {}, "metrics": {"csv": "Baseline Metrics", "saved": true, "added": 4, "changed": 30, "conflicts": 0, "total": 3967}}
+Subagent baseline: code: run P9 -> {"phase": "P9", "status": "complete"}
+Model calls: 1; tokens in/out: 0/0; models: (none)
+
+### Phases worked
+- P9: complete
+- P4: complete
+- P5: complete
+
+### Rows added / changed
+- Securities Reports: 728 rows total; 0 written this run
+- Integrated Reports: 5 rows total; 0 written this run
+- Baseline Metrics: 3967 rows total; 34 written this run
+- Alternative Data: 6233 rows total; 0 written this run
+
+### Validation
+{"bs_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "gross_profit_identity": {"passed": 9, "failed": 0, "not_checked": 6}, "segment_sum": {"passed": 9, "failed": 0, "not_checked": 6}, "cash_rollforward": {"passed": 4, "failed": 0, "not_checked": 11}, "eps_plausibility": {"passed": 9, "failed": 0, "not_checked": 6}, "unit_scale": {"passed": 63, "failed": 0, "not_checked": 0}, "cross_document": {"passed": 129, "failed": 0, "not_checked": 0}, "cross_source": {"passed": 3, "failed": 0, "not_checked": 0}, "reextract": {"sampled": 0, "matched": 0, "mismatched": 0}}
+
+### Pending approvals
+- AR-20261220-01: model_params — Use the new M1 coefficients and method weights in the daily valuation
+
+### Refusals and injection attempts
+- none
+
+### Notes
+- none
+
+### Next planned
+steady
