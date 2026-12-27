@@ -2981,44 +2981,55 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-25T23:47:06+09:00"
+  },
+  "E-7ccb37ce": {
+   "id": "E-7ccb37ce",
+   "date": "2026-12-26",
+   "ticker": "",
+   "title": "College couple arrested over Christmas Eve brawl in Sapporo parking lot (tokyoreporter.com)",
+   "url": "https://www.tokyoreporter.com/japan-news/college-couple-arrested-over-christmas-eve-brawl-in-sapporo-parking-lot/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-27T09:43:32+09:00"
   }
  },
  "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-26T23:09:43+09:00",
+   "checked": "2026-12-27T09:43:14+09:00",
    "error": null,
-   "seen": 10,
+   "seen": 9,
    "added": 0,
    "added_at": "2026-12-25T23:46:04+09:00"
   },
   "mlit": {
-   "checked": "2026-12-26T23:09:47+09:00",
+   "checked": "2026-12-27T09:43:18+09:00",
    "error": null,
    "seen": 27,
    "added": 0,
    "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2026-12-26T23:09:47+09:00",
+   "checked": "2026-12-27T09:43:19+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-26T23:09:49+09:00",
+   "checked": "2026-12-27T09:43:19+09:00",
    "error": null,
-   "seen": 1,
+   "seen": 0,
    "added": 0,
    "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-26T23:10:44+09:00",
-   "error": "429: server busy or error",
-   "seen": 4,
-   "added": 4,
-   "added_at": "2026-12-25T23:47:06+09:00"
+   "checked": "2026-12-27T09:43:32+09:00",
+   "error": null,
+   "seen": 5,
+   "added": 1,
+   "added_at": "2026-12-27T09:43:32+09:00"
   }
  }
 }
