@@ -3002,44 +3002,319 @@
    "source": "Bank of Japan (news feed)",
    "topic": "housing policy and finance",
    "first_seen": "2026-12-28T10:03:16+09:00"
+  },
+  "E-8116a312": {
+   "id": "E-8116a312",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "7 ways to travel for less in 2027 (presstelegram.com)",
+   "url": "https://www.presstelegram.com/2026/12/28/travel-for-less-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-5c0c748f": {
+   "id": "E-5c0c748f",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "7 ways to travel for less in 2027 (ocregister.com)",
+   "url": "https://www.ocregister.com/2026/12/28/travel-for-less-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-11ce5a2b": {
+   "id": "E-11ce5a2b",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "US dollar strengthens amid shaky sentiment ; yen on intervention watch (businesstimes.com.sg)",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-ed226131": {
+   "id": "E-ed226131",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Trump Names America Most Dangerous Enemy , And He Picked The Man Who Runs It (zerohedge.com)",
+   "url": "https://www.zerohedge.com/political/trump-names-americas-most-dangerous-enemy-and-he-picked-man-who-runs-it",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-82b6d512": {
+   "id": "E-82b6d512",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 % (naharnet.com)",
+   "url": "https://naharnet.com/stories/en/324640-world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-dca67fe3": {
+   "id": "E-dca67fe3",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Gold falls below $3 , 590 , silver sheds over 2 % as U . S . dollar strengthens following strikes on Cuba – Kitco AM Report (kitco.com)",
+   "url": "http://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-a3552c01": {
+   "id": "E-a3552c01",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "The Non - Negotiables Shaping Asia Travel Interest Today : Agoda (southeastasiapost.com)",
+   "url": "http://www.southeastasiapost.com/news/279529010/the-non-negotiables-shaping-asia-travel-interest-today-agoda",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-386532bc": {
+   "id": "E-386532bc",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Two Reversal Points Meet at the Turn of the Year (investorideas.com)",
+   "url": "https://www.investorideas.com/news/2026/mining/12282-two-reversal-points-meet-at-the-turn-of-the-year.asp",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-cff2f43d": {
+   "id": "E-cff2f43d",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Asia FX : Yen approaches five - month low as BOJ flags inflation risks from currency (hellenicshippingnews.com)",
+   "url": "https://www.hellenicshippingnews.com/asia-fx-yen-approaches-five-month-low-as-boj-flags-inflation-risks-from-currency/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-bfeeab96": {
+   "id": "E-bfeeab96",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Risk - sensitive currencies slide on chip worries ; yen on intervention watch (bworldonline.com)",
+   "url": "https://bworldonline.com/banking-finance/2026/12/28/803558/risk-sensitive-currencies-slide-on-chip-worries-yen-on-intervention-watch/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-e9544c06": {
+   "id": "E-e9544c06",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Japan life insurers revamp products in battle for savings (bworldonline.com)",
+   "url": "https://bworldonline.com/bloomberg/2026/12/28/803557/japan-life-insurers-revamp-products-in-battle-for-savings/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-dcb27a15": {
+   "id": "E-dcb27a15",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "(247wallst.com)",
+   "url": "https://247wallst.com/activity-cards/api/feed/more?limit=12&pitches=1&cursor=1798421400000:01MAX67QXHRKNPNWX72QKPY3Q0",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-78f34eec": {
+   "id": "E-78f34eec",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "The Non - Negotiables Shaping Asia Travel Interest Today : Agoda (asiabulletin.com)",
+   "url": "http://www.asiabulletin.com/news/279529010/the-non-negotiables-shaping-asia-travel-interest-today-agoda",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-d6d37c0f": {
+   "id": "E-d6d37c0f",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Extreme snowfall kills at least nine in Kashmir region (aol.co.uk)",
+   "url": "https://www.aol.co.uk/articles/extreme-snowfall-kills-least-nine-093650000.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-9eb171b8": {
+   "id": "E-9eb171b8",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (northerndailyleader.com.au)",
+   "url": "https://www.northerndailyleader.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-af0dc4d3": {
+   "id": "E-af0dc4d3",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (canberratimes.com.au)",
+   "url": "https://www.canberratimes.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-bd7e244a": {
+   "id": "E-bd7e244a",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "The Non - Negotiables Shaping Asia Travel Interest Today : Agoda (japanherald.com)",
+   "url": "http://www.japanherald.com/news/279529010/the-non-negotiables-shaping-asia-travel-interest-today-agoda",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-5096e4b5": {
+   "id": "E-5096e4b5",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Nikkei Falls Below 60 , 000 Monday as Analysts Forecast 82 , 000 in 2027 (newsonjapan.com)",
+   "url": "https://newsonjapan.com/article/151875.php",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-7304c93b": {
+   "id": "E-7304c93b",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Global stocks falter on chip worries (businessday.co.za)",
+   "url": "https://www.businessday.co.za/markets/2026-12-28-global-stocks-falter-on-chip-worries/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-3a9246d5": {
+   "id": "E-3a9246d5",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (dailyadvertiser.com.au)",
+   "url": "https://www.dailyadvertiser.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-9424f3fa": {
+   "id": "E-9424f3fa",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "The Non - Negotiables Shaping Asia Travel Interest Today : Agoda (srilankasource.com)",
+   "url": "http://www.srilankasource.com/news/279529010/the-non-negotiables-shaping-asia-travel-interest-today-agoda",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-562bf72a": {
+   "id": "E-562bf72a",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (singletonargus.com.au)",
+   "url": "https://www.singletonargus.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-e223dab6": {
+   "id": "E-e223dab6",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (bendigoadvertiser.com.au)",
+   "url": "https://www.bendigoadvertiser.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-3aadca49": {
+   "id": "E-3aadca49",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "10 Stock Markets to Watch in 2027 as AI Jitters , Higher Interest Rates and Oil Shocks Rattle Global Investors (ibtimes.com.au)",
+   "url": "https://www.ibtimes.com.au/10-stock-markets-shaping-global-outlook-2027-1882084",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-074ebe60": {
+   "id": "E-074ebe60",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Stocks falter on chip worries amid AI stock value doubt (westernadvocate.com.au)",
+   "url": "https://www.westernadvocate.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T02:46:12+09:00"
   }
  },
  "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-28T10:03:16+09:00",
+   "checked": "2026-12-29T02:45:05+09:00",
    "error": null,
    "seen": 10,
-   "added": 1,
+   "added": 0,
    "added_at": "2026-12-28T10:03:16+09:00"
   },
   "mlit": {
-   "checked": "2026-12-28T10:03:20+09:00",
+   "checked": "2026-12-29T02:45:09+09:00",
    "error": null,
    "seen": 27,
    "added": 0,
    "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2026-12-28T10:03:21+09:00",
+   "checked": "2026-12-29T02:45:10+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-28T10:03:21+09:00",
+   "checked": "2026-12-29T02:45:11+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-28T10:04:15+09:00",
-   "error": "429: server busy or error",
-   "seen": 5,
-   "added": 1,
-   "added_at": "2026-12-27T09:43:32+09:00"
+   "checked": "2026-12-29T02:46:12+09:00",
+   "error": null,
+   "seen": 25,
+   "added": 25,
+   "added_at": "2026-12-29T02:46:12+09:00"
   }
  }
 }
