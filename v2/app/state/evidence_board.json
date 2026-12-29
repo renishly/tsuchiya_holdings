@@ -3277,44 +3277,109 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-29T02:46:12+09:00"
+  },
+  "E-5d9723b0": {
+   "id": "E-5d9723b0",
+   "date": "2026-12-29",
+   "ticker": "",
+   "title": "貸出約定平均金利（11月）",
+   "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+   "source": "Bank of Japan (news feed)",
+   "topic": "housing policy and finance",
+   "first_seen": "2026-12-29T12:42:21+09:00"
+  },
+  "E-eea9de97": {
+   "id": "E-eea9de97",
+   "date": "2026-12-29",
+   "ticker": "",
+   "title": "Drunken construction worker threatens Sapporo concept cafe staff with scissors (tokyoreporter.com)",
+   "url": "https://www.tokyoreporter.com/japan-news/drunken-construction-worker-threatens-sapporo-concept-cafe-staff-with-scissors/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T12:42:38+09:00"
+  },
+  "E-e6a153ae": {
+   "id": "E-e6a153ae",
+   "date": "2026-12-29",
+   "ticker": "",
+   "title": "Locals say if youre living in Japan , Tokyo doesnt even make the top 10 places to be (japantoday.com)",
+   "url": "https://japantoday.com/category/features/lifestyle/locals-say-if-you%E2%80%99re-living-in-japan-tokyo-doesn%E2%80%99t-even-make-the-top-ten-places-to-be",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T12:42:38+09:00"
+  },
+  "E-ca95b6c6": {
+   "id": "E-ca95b6c6",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "Japan Pursues Zero Typhoon Damage by 2050 as Godzilla El Nino Emerges (newsonjapan.com)",
+   "url": "https://newsonjapan.com/article/151876.php",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T12:42:38+09:00"
+  },
+  "E-7d65fca9": {
+   "id": "E-7d65fca9",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "7 ways to travel for less in 2027 (mcall.com)",
+   "url": "https://www.mcall.com/2026/12/28/travel-for-less-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T12:42:38+09:00"
+  },
+  "E-a9fbf1ce": {
+   "id": "E-a9fbf1ce",
+   "date": "2026-12-28",
+   "ticker": "",
+   "title": "7 ways to travel for less in 2027 (dailydemocrat.com)",
+   "url": "https://www.dailydemocrat.com/2026/12/28/travel-for-less-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2026-12-29T12:42:38+09:00"
   }
  },
  "last_check": "2026-12-19T09:29:52+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-29T02:45:05+09:00",
+   "checked": "2026-12-29T12:42:21+09:00",
    "error": null,
-   "seen": 10,
-   "added": 0,
-   "added_at": "2026-12-28T10:03:16+09:00"
+   "seen": 11,
+   "added": 1,
+   "added_at": "2026-12-29T12:42:21+09:00"
   },
   "mlit": {
-   "checked": "2026-12-29T02:45:09+09:00",
+   "checked": "2026-12-29T12:42:24+09:00",
    "error": null,
    "seen": 27,
    "added": 0,
    "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2026-12-29T02:45:10+09:00",
+   "checked": "2026-12-29T12:42:24+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-29T02:45:11+09:00",
+   "checked": "2026-12-29T12:42:24+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-29T02:46:12+09:00",
+   "checked": "2026-12-29T12:42:38+09:00",
    "error": null,
    "seen": 25,
-   "added": 25,
-   "added_at": "2026-12-29T02:46:12+09:00"
+   "added": 5,
+   "added_at": "2026-12-29T12:42:38+09:00"
   }
  }
 }
