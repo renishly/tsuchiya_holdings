@@ -480,36 +480,6 @@
    "topic": "housing policy and finance",
    "first_seen": "backfill"
   },
-  "E-3506165d": {
-   "id": "E-3506165d",
-   "date": "2026-09-02",
-   "ticker": "",
-   "title": "一級建築士の懲戒処分について",
-   "url": "https://www.mlit.go.jp/report/press/house05_hh_001147.html",
-   "source": "MLIT press releases",
-   "topic": "housing policy and finance",
-   "first_seen": "backfill"
-  },
-  "E-40e8d3a7": {
-   "id": "E-40e8d3a7",
-   "date": "2026-09-02",
-   "ticker": "",
-   "title": "令和8年一級建築士試験「学科の試験」合格者を決定 ～7,619 人の合格者、26.2％の合格率～",
-   "url": "https://www.mlit.go.jp/report/press/house05_hh_001146.html",
-   "source": "MLIT press releases",
-   "topic": "housing policy and finance",
-   "first_seen": "backfill"
-  },
-  "E-c33e10ac": {
-   "id": "E-c33e10ac",
-   "date": "2026-09-02",
-   "ticker": "",
-   "title": "米国における都市開発事業への日本企業の参入を支援します ～米国の住宅不足解消に貢献～",
-   "url": "https://www.mlit.go.jp/report/press/sogo07_hh_000820.html",
-   "source": "MLIT press releases",
-   "topic": "housing policy and finance",
-   "first_seen": "backfill"
-  },
   "E-580ba48e": {
    "id": "E-580ba48e",
    "date": "2026-10-01",
@@ -3637,44 +3607,242 @@
    "topic": "politics and macro",
    "context_only": true,
    "first_seen": "2026-12-31T00:05:32+09:00"
+  },
+  "E-204d6ea0": {
+   "id": "E-204d6ea0",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Bangkok Post - Spice Market new repertoire (bangkokpost.com)",
+   "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3380188/spice-markets-new-repertoire",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-1866f4a9": {
+   "id": "E-1866f4a9",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Stocks drift , dollar stands tall as AI worries loom over 2027 (businessday.co.za)",
+   "url": "https://www.businessday.co.za/markets/2026-12-31-stocks-drift-dollar-stands-tall-as-ai-worries-loom-over-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-0a54f0b7": {
+   "id": "E-0a54f0b7",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Yuto Kawaguchi : Teen ringleader handed life term over fatal assault , robbery of Hokkaido student (tokyoreporter.com)",
+   "url": "https://www.tokyoreporter.com/japan-news/yuto-kawaguchi-teen-ringleader-handed-life-term-over-fatal-assault-robbery-of-hokkaido-student/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-fea268df": {
+   "id": "E-fea268df",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Review of 2026 : One battle after another (risk.net)",
+   "url": "https://www.risk.net/risk-management/7965509/review-of-2026-one-battle-after-another",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-da4014a9": {
+   "id": "E-da4014a9",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Tiny Metal Got a Snowboard Collab From Offshore Snow Shapes (bleedingcool.com)",
+   "url": "https://bleedingcool.com/pop-culture/tiny-metal-got-a-snowboard-collab-from-offshore-snow-shapes/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-f9d3a54f": {
+   "id": "E-f9d3a54f",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Stocks dip , dollar stands tall as AI worries loom over 2027 (asiaone.com)",
+   "url": "https://www.asiaone.com:443/money/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-5675318c": {
+   "id": "E-5675318c",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Asian stocks dip as AI worries loom over 2027 (newcastleherald.com.au)",
+   "url": "https://www.newcastleherald.com.au/story/9415767/asian-stocks-dip-as-ai-worries-loom-over-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-cd32fab7": {
+   "id": "E-cd32fab7",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Asian stocks dip as AI worries loom over 2027 (northerndailyleader.com.au)",
+   "url": "https://www.northerndailyleader.com.au/story/9415767/asian-stocks-dip-as-ai-worries-loom-over-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-bb91f768": {
+   "id": "E-bb91f768",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Young Manager Leads Recovery Efforts in Quake - Hit Wakura Onsen (nippon.com)",
+   "url": "https://www.nippon.com/en/articles/-/59697",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-dea33a14": {
+   "id": "E-dea33a14",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Hokkaido woman re - arrested for hacking elderly neighbor to death , stealing car (tokyoreporter.com)",
+   "url": "https://www.tokyoreporter.com/japan-news/hokkaido-woman-re-arrested-for-hacking-elderly-neighbor-to-death-stealing-car/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-b0e27768": {
+   "id": "E-b0e27768",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Stocks dip , dollar stands tall as AI worries loom over 2027 (bdnews24.com)",
+   "url": "https://bdnews24.com/business/q7n5h06qey",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-61d4e6b4": {
+   "id": "E-61d4e6b4",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Stocks dip , dollar stands tall as AI worries loom over 2027 (dunyanews.tv)",
+   "url": "https://dunyanews.tv/en/Business/991128-stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-d884892e": {
+   "id": "E-d884892e",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "CAPA TV insights from the industry leading observers : part three – LATAM , HK Express , Copa & more (centreforaviation.com)",
+   "url": "https://centreforaviation.com/analysis/reports/capa-tv-insights-from-the-industrys-leading-observers-part-three--latam-hk-express-copa--more-759652",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-40e0084f": {
+   "id": "E-40e0084f",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Japan : The Top News Stories of 2026 (nippon.com)",
+   "url": "https://www.nippon.com/en/articles/-/58704",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-65efc7de": {
+   "id": "E-65efc7de",
+   "date": "2026-12-30",
+   "ticker": "",
+   "title": "Heavy Snow and Blizzards Forecast for New Year Day in Japan (newsonjapan.com)",
+   "url": "https://newsonjapan.com/article/151902.php",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-0fd44faa": {
+   "id": "E-0fd44faa",
+   "date": "2026-12-30",
+   "ticker": "",
+   "title": "The Greater Gardening of 2026 – Part 56 – End Evaluation (freethoughtblogs.com)",
+   "url": "https://freethoughtblogs.com/affinity/2026/12/30/the-greater-gardening-of-2026-part-56-end-evaluation/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-cc204a7a": {
+   "id": "E-cc204a7a",
+   "date": "2026-12-30",
+   "ticker": "",
+   "title": "The best places to visit in 2027 (keyt.com)",
+   "url": "https://keyt.com/lifestyle/entertainment/cnn-style/2026/12/29/the-best-places-to-visit-in-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
+  },
+  "E-a325ef36": {
+   "id": "E-a325ef36",
+   "date": "2026-12-30",
+   "ticker": "",
+   "title": "The best places to visit in 2027 (kesq.com)",
+   "url": "https://kesq.com/entertainment/cnn-style/2026/12/29/the-best-places-to-visit-in-2027/",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-01T00:16:41+09:00"
   }
  },
  "last_check": "2026-12-30T10:54:12+09:00",
  "sources": {
   "boj": {
-   "checked": "2026-12-31T10:43:02+09:00",
+   "checked": "2027-01-01T00:16:22+09:00",
    "error": null,
    "seen": 11,
    "added": 0,
    "added_at": "2026-12-29T12:42:21+09:00"
   },
   "mlit": {
-   "checked": "2026-12-31T10:43:05+09:00",
-   "error": null,
+   "checked": "2027-01-01T00:16:23+09:00",
+   "error": "404: Not Found",
    "seen": 27,
    "added": 0,
    "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2026-12-31T10:43:05+09:00",
+   "checked": "2027-01-01T00:16:25+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2026-12-31T10:43:05+09:00",
+   "checked": "2027-01-01T00:16:26+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2026-12-31T10:44:00+09:00",
-   "error": "429: server busy or error",
+   "checked": "2027-01-01T00:16:41+09:00",
+   "error": null,
    "seen": 25,
-   "added": 25,
-   "added_at": "2026-12-31T00:05:32+09:00"
+   "added": 18,
+   "added_at": "2027-01-01T00:16:41+09:00"
   }
  }
 }
