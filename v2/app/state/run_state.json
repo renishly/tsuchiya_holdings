@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T00:16:41+09:00",
+      "last_success": "2027-01-01T10:56:49+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T00:17:00+09:00",
+      "last_success": "2027-01-01T10:57:10+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T00:16:21+09:00",
+      "last_success": "2027-01-01T10:55:35+09:00",
       "fail_streak": 0
     }
   },
@@ -101,10 +101,10 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2026-12-31",
+    "filings": "2027-01-01",
     "price_store": "2027-01-01",
     "rf_store": "2026-10-22",
-    "marketing": "2026-12-31"
+    "marketing": "2027-01-01"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -626,7 +626,7 @@
       "latest_facts": {
         "docID": "S100YIKY",
         "source_url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIKY",
-        "fetched": "2026-12-01T18:55:50+09:00",
+        "fetched": "2027-01-01T10:54:30+09:00",
         "debt": 36781427000.0,
         "cash": 9922635000.0,
         "op": 1892909000.0,
@@ -4158,19 +4158,16 @@
     },
     "debate_signal": {
       "value": 0.0,
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "mode": "live",
-      "expires": "2027-01-29",
-      "items": [
-        "E-c8e5178a",
-        "E-aae317b9"
-      ],
+      "expires": "2027-01-31",
+      "items": [],
       "note": ""
     },
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2026-12-31T10:42:55+09:00",
+          "checked": "2027-01-01T10:55:04+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4180,37 +4177,37 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2026-12-31T10:42:57+09:00",
+          "checked": "2027-01-01T10:55:05+09:00",
           "ok": true,
           "detail": "42 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2026-12-31T10:43:00+09:00",
+          "checked": "2027-01-01T10:55:09+09:00",
           "ok": true,
           "detail": "141 events (7 completion/roof-raising)"
         },
         "tama_shops": {
-          "checked": "2026-12-25T10:19:37+09:00",
+          "checked": "2027-01-01T10:55:27+09:00",
           "ok": true,
           "detail": "30 shops in 7 prefectures"
         },
         "tama_events": {
-          "checked": "2026-12-25T10:19:40+09:00",
+          "checked": "2027-01-01T10:55:30+09:00",
           "ok": true,
           "detail": "1 promotional notices in 30 days"
         },
         "nh_modelhouses": {
-          "checked": "2026-12-25T10:19:42+09:00",
+          "checked": "2027-01-01T10:55:31+09:00",
           "ok": true,
           "detail": "3 opening notice(s); model houses per prefecture are on separate pages, not counted"
         },
         "nh_events": {
-          "checked": "2026-12-25T10:19:44+09:00",
+          "checked": "2027-01-01T10:55:34+09:00",
           "ok": true,
           "detail": "81 events"
         },
         "grandy": {
-          "checked": "2026-12-25T10:19:45+09:00",
+          "checked": "2027-01-01T10:55:35+09:00",
           "ok": true,
           "detail": "reachable (no parser yet)"
         },
@@ -5099,15 +5096,15 @@
           }
         }
       },
-      "last_peers": "2026-12-25",
+      "last_peers": "2027-01-01",
       "digest_last": {
-        "mh": 41,
+        "mh": 42,
         "ev": 141,
         "comp": 7,
         "tama_hk": 6,
         "tama_th": 24,
         "nh_new": 3,
-        "date": "2026-12-25"
+        "date": "2027-01-01"
       }
     },
     "trends": {
@@ -6232,6 +6229,12 @@
       "ended": "2027-01-01T00:17:01+09:00",
       "iterations": 20,
       "attention": 0
+    },
+    {
+      "run_id": "R-20270101-105423",
+      "ended": "2027-01-01T10:57:10+09:00",
+      "iterations": 33,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -6240,7 +6243,7 @@
     "factor_monitor_removed": true,
     "summary_report": "reports/summary_2026-12-17.html",
     "old_debate_monitors_removed": true,
-    "md_case": "2026-12-30T10:54:12+09:00",
+    "md_case": "2027-01-01T10:56:39+09:00",
     "skills": {
       "guardrails": {
         "hash": "f87a90679fdc386f",
@@ -6395,7 +6398,7 @@
         "fp": "602265027f4b"
       },
       "Peers": {
-        "last_new_data": "2027-01-01T00:17:25+09:00"
+        "last_new_data": "2027-01-01T10:57:30+09:00"
       },
       "Valuation": {
         "last_new_data": "2027-01-01T00:17:25+09:00"
@@ -6405,12 +6408,12 @@
         "fp": "24c6bb0c028b"
       },
       "Debate evidence": {
-        "last_new_data": "2027-01-01T00:17:25+09:00",
-        "fp": "e42c74c9849f"
+        "last_new_data": "2027-01-01T10:57:30+09:00",
+        "fp": "81ce393c96b9"
       },
       "Marketing data": {
-        "last_new_data": "2026-12-29T12:43:13+09:00",
-        "fp": "0168a752e4d5"
+        "last_new_data": "2027-01-01T10:57:30+09:00",
+        "fp": "9f1490694501"
       },
       "Dashboard": {}
     },
@@ -6420,17 +6423,7 @@
     "last_summary": "2026-12-17T23:23:50+09:00",
     "latest_file": "reports/summary_2026-12-17.html"
   },
-  "known_outages": {
-    "irbank.net": {
-      "since": "2026-12-22T01:51:34+09:00",
-      "last_ok": "2026-12-21T09:24:11+09:00",
-      "noted": "2026-12-25T10:18:50+09:00",
-      "last_seen": "2027-01-01T00:16:15+09:00",
-      "code": 403,
-      "evidence": "refused on every request",
-      "url": "https://irbank.net/1873"
-    }
-  },
+  "known_outages": {},
   "outage_history": [
     {
       "host": "irbank.net",
@@ -6475,6 +6468,17 @@
       "evidence": "refused on every request",
       "url": "https://irbank.net/1873",
       "ended": "2026-12-20T22:16:56+09:00"
+    },
+    {
+      "host": "irbank.net",
+      "since": "2026-12-22T01:51:34+09:00",
+      "last_ok": "2026-12-21T09:24:11+09:00",
+      "noted": "2026-12-25T10:18:50+09:00",
+      "last_seen": "2027-01-01T00:16:15+09:00",
+      "code": 403,
+      "evidence": "refused on every request",
+      "url": "https://irbank.net/1873",
+      "ended": "2027-01-01T10:54:42+09:00"
     }
   ]
 }

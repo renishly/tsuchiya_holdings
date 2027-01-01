@@ -1,7 +1,7 @@
 {
  "closeout": {
-  "p4_hash": "2d2514d6b423e89b39f93299835739a83b14708aa929e6d9c83fecd25b641d4d",
-  "p5_hash": "2d2514d6b423e89b39f93299835739a83b14708aa929e6d9c83fecd25b641d4d",
+  "p4_hash": "76192101a6a6800d27b0c94ea502db449d12bd059171ba313598d6fb9f0aa9fb",
+  "p5_hash": "76192101a6a6800d27b0c94ea502db449d12bd059171ba313598d6fb9f0aa9fb",
   "p5_date": "2027-01-01"
  },
  "delegation_history": [
@@ -123,35 +123,35 @@
   }
  ],
  "review_snapshot": {
-  "date": "2026-12-30T10:54+09:00",
-  "run_id": "R-20261230-105202",
+  "date": "2027-01-01T10:56+09:00",
+  "run_id": "R-20270101-105423",
   "values": {
-   "average_valuated_price": 234.972,
-   "target_pe": 11.4917,
-   "target_ev_ebitda": 10.9551,
-   "stock_price_jpy": 204.0
+   "average_valuated_price": 234.881,
+   "target_pe": 11.4481,
+   "target_ev_ebitda": 10.9337,
+   "stock_price_jpy": 207.0
   },
   "peers": {
    "1419": {
     "name": "タマホーム",
-    "price": 2170.0,
+    "price": 2165.0,
     "eps_forecast": 137.99,
-    "pe_forward": 15.7258,
-    "ev_ebitda": 9.15143
+    "pe_forward": 15.6895,
+    "ev_ebitda": 9.12809
    },
    "1873": {
     "name": "日本ハウスホールディングス",
-    "price": 342.0,
+    "price": 343.0,
     "eps_forecast": 90.45,
-    "pe_forward": 3.78109,
-    "ev_ebitda": 4.70202
+    "pe_forward": 3.79215,
+    "ev_ebitda": 4.71229
    },
    "8999": {
     "name": "グランディハウス",
-    "price": 567.0,
+    "price": 563.0,
     "eps_forecast": 37.88,
-    "pe_forward": 14.9683,
-    "ev_ebitda": 19.012
+    "pe_forward": 14.8627,
+    "ev_ebitda": 18.9608
    }
   }
  },
