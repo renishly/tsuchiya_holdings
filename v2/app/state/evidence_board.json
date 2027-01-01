@@ -3826,44 +3826,154 @@
     "checked": "2027-01-01T10:55:35+09:00",
     "written_by": "code"
    }
+  },
+  "E-935ba8e0": {
+   "id": "E-935ba8e0",
+   "date": "2027-01-01",
+   "ticker": "",
+   "title": "Heavy Snow Threatens New Year Travel Across Japan on Saturday (newsonjapan.com)",
+   "url": "https://newsonjapan.com/article/151903.php",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-bd509418": {
+   "id": "E-bd509418",
+   "date": "2027-01-01",
+   "ticker": "",
+   "title": "Neuromuscular Blockade Tied to Fewer Airway Events in Kids (medscape.com)",
+   "url": "https://www.medscape.com/viewarticle/neuromuscular-blocking-agent-use-linked-lower-odds-airway-2026a1001egq",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-da9a2fae": {
+   "id": "E-da9a2fae",
+   "date": "2027-01-01",
+   "ticker": "",
+   "title": "Bangkok Post - Guru Weekly Buzz : Jan 1 – 7 (bangkokpost.com)",
+   "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3380411/gurus-weekly-buzz-jan-17",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-cd609d65": {
+   "id": "E-cd609d65",
+   "date": "2027-01-01",
+   "ticker": "",
+   "title": "In the Year of the Sheep , Takaichi cant sleep (thestar.com.my)",
+   "url": "https://www.thestar.com.my/business/insight/2027/01/01/in-the-year-of-the-sheep-takaichi-cant-sleep",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-2b94dc90": {
+   "id": "E-2b94dc90",
+   "date": "2027-01-01",
+   "ticker": "",
+   "title": "2026 Greatest Hits : The Most Popular Articles Of The Past Year And A Look Ahead (zerohedge.com)",
+   "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-d6eb5cf3": {
+   "id": "E-d6eb5cf3",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Global stocks wobble as oil surges (omanobserver.om)",
+   "url": "https://www.omanobserver.om/article/1201885/business/global-stocks-wobble-as-oil-surges",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-63a95e20": {
+   "id": "E-63a95e20",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "# StandTogether campaign launched to unite Australians after division (cairnspost.com.au)",
+   "url": "https://www.cairnspost.com.au/news/national/stand-together-media-giants-unite-for-major-campaign-fighting-hate-and-division/news-story/7bffb926efae12d76530788d2fea4e38?nk=c2ffa51f901a3347a666880118b6636a-1798742817",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-642a49d2": {
+   "id": "E-642a49d2",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran (mvariety.com)",
+   "url": "https://www.mvariety.com/business/business_news/oil-and-copper-jump-as-trump-imposes-new-tariffs-and-speculation-grows-over-iran/article_29ec2b5e-b89e-44b7-867b-6d5fe24b68bd.html",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-97729804": {
+   "id": "E-97729804",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Oil and copper jump as Trump Iran warnings and new tariffs jolt markets (middle-east-online.com)",
+   "url": "https://middle-east-online.com/en/oil-and-copper-jump-trumps-iran-warnings-and-new-tariffs-jolt-markets",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
+  },
+  "E-2248e693": {
+   "id": "E-2248e693",
+   "date": "2026-12-31",
+   "ticker": "",
+   "title": "Japan Snow Threat : Check JAL Waiver Status Before Flying to Aomori or Akita (travelerstoday.com)",
+   "url": "https://www.travelerstoday.com/articles/61744/20261231/japan-snow-threat-check-jal-waiver-status-before-flying-aomori-akita.htm",
+   "source": "GDELT news (context only)",
+   "topic": "politics and macro",
+   "context_only": true,
+   "first_seen": "2027-01-02T00:49:13+09:00"
   }
  },
  "last_check": "2027-01-01T10:56:39+09:00",
  "sources": {
   "boj": {
-   "checked": "2027-01-01T10:55:36+09:00",
+   "checked": "2027-01-02T00:48:56+09:00",
    "error": null,
-   "seen": 11,
+   "seen": 10,
    "added": 0,
    "added_at": "2026-12-29T12:42:21+09:00"
   },
   "mlit": {
-   "checked": "2027-01-01T10:55:36+09:00",
+   "checked": "2027-01-02T00:48:57+09:00",
    "error": "404: Not Found",
    "seen": 27,
    "added": 0,
    "added_at": "2026-12-25T23:46:07+09:00"
   },
   "jhf": {
-   "checked": "2027-01-01T10:55:37+09:00",
+   "checked": "2027-01-02T00:48:58+09:00",
    "error": null,
    "seen": 1,
    "added": 0,
    "added_at": "2026-12-01T18:56:33+09:00"
   },
   "edinet": {
-   "checked": "2027-01-01T10:55:37+09:00",
+   "checked": "2027-01-02T00:48:59+09:00",
    "error": null,
    "seen": 0,
    "added": 0,
    "added_at": "2026-12-25T23:46:09+09:00"
   },
   "gdelt": {
-   "checked": "2027-01-01T10:56:29+09:00",
-   "error": "429: server busy or error",
+   "checked": "2027-01-02T00:49:13+09:00",
+   "error": null,
    "seen": 25,
-   "added": 18,
-   "added_at": "2027-01-01T00:16:41+09:00"
+   "added": 10,
+   "added_at": "2027-01-02T00:49:13+09:00"
   }
  }
 }

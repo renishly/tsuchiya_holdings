@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T10:56:49+09:00",
+      "last_success": "2027-01-02T00:49:14+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T10:57:10+09:00",
+      "last_success": "2027-01-02T00:49:36+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-01T10:55:35+09:00",
+      "last_success": "2027-01-02T00:48:55+09:00",
       "fail_streak": 0
     }
   },
@@ -102,18 +102,18 @@
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
     "filings": "2027-01-01",
-    "price_store": "2027-01-01",
+    "price_store": "2027-01-02",
     "rf_store": "2026-10-22",
     "marketing": "2027-01-01"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.tsuchiya.co.jp/wp-sitemap.xml\n"
     },
     "irbank.net": {
-      "date": "2027-01-01",
-      "txt": ""
+      "date": "2027-01-02",
+      "txt": "User-agent: *\nAllow: /\n\n# 検索結果ページ（無限URL生成）\nDisallow: /search\n\nSitemap: https://irbank.net/sitemap_index.xml\n"
     },
     "iestdot.com": {
       "date": "2026-10-09",
@@ -140,7 +140,7 @@
       "txt": ""
     },
     "www.mlit.go.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": ""
     },
     "laws.e-gov.go.jp": {
@@ -156,15 +156,15 @@
       "txt": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\nSitemap: https://logos-holdings.jp/sitemap.xml\r\nSitemap: https://logos-holdings.jp/sitemap.rss\n"
     },
     "www.nihonhouse-hd.co.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.nihonhouse-hd.co.jp/wp-sitemap.xml\n\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.xml\nSitemap: https://www.nihonhouse-hd.co.jp/sitemap.html\n"
     },
     "www.tamahome.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\nDisallow: /qkeioebqx4/wp-admin/\nAllow: /qkeioebqx4/wp-admin/admin-ajax.php\n\nSitemap: https://www.tamahome.jp/wp-sitemap.xml\n"
     },
     "www.grandy.co.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\r\nDisallow:\r\n"
     },
     "www.sekisuihouse.co.jp": {
@@ -176,11 +176,11 @@
       "txt": ""
     },
     "www.boj.or.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": ""
     },
     "www.simulation.jhf.go.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\r\nDisallow: /incomecalculationtool/\r\nDisallow: /incomecalculationtool-previous/"
     }
   },
@@ -4132,7 +4132,7 @@
           "202610": 149.8,
           "202611": 149.8
         },
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "source": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?db=PR01&code=PRCG20_2200320001"
       },
       "land": {
@@ -4143,7 +4143,7 @@
       "forecast_fy": "FY ending 2027-10",
       "forecast_operating_profit": 250000000.0,
       "guidance_date": "2026-12-14",
-      "months_left": 9.95,
+      "months_left": 9.92,
       "discount_baseline": null,
       "supply_costs_pct": null,
       "land_price_pct": null,
@@ -6235,6 +6235,12 @@
       "ended": "2027-01-01T10:57:10+09:00",
       "iterations": 33,
       "attention": 0
+    },
+    {
+      "run_id": "R-20270102-004813",
+      "ended": "2027-01-02T00:49:36+09:00",
+      "iterations": 21,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
@@ -6398,18 +6404,18 @@
         "fp": "602265027f4b"
       },
       "Peers": {
-        "last_new_data": "2027-01-01T10:57:30+09:00"
+        "last_new_data": "2027-01-02T00:49:58+09:00"
       },
       "Valuation": {
-        "last_new_data": "2027-01-01T00:17:25+09:00"
+        "last_new_data": "2027-01-02T00:49:58+09:00"
       },
       "Research (M1, backtest)": {
         "last_new_data": "2026-12-27T07:24:22+09:00",
         "fp": "24c6bb0c028b"
       },
       "Debate evidence": {
-        "last_new_data": "2027-01-01T10:57:30+09:00",
-        "fp": "81ce393c96b9"
+        "last_new_data": "2027-01-02T00:49:58+09:00",
+        "fp": "d83f1e5ed74e"
       },
       "Marketing data": {
         "last_new_data": "2027-01-01T10:57:30+09:00",
