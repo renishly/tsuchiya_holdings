@@ -28,13 +28,13 @@
     "P4": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-02T00:49:14+09:00",
+      "last_success": "2027-01-02T11:00:25+09:00",
       "fail_streak": 0
     },
     "P5": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-02T00:49:36+09:00",
+      "last_success": "2027-01-02T11:00:37+09:00",
       "fail_streak": 0
     },
     "P6": {
@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-02T00:48:55+09:00",
+      "last_success": "2027-01-02T10:59:24+09:00",
       "fail_streak": 0
     }
   },
@@ -101,10 +101,10 @@
     "listings": "2026-10-09",
     "legal": "2026-10-09",
     "news_searched": "2026-10-09",
-    "filings": "2027-01-01",
+    "filings": "2027-01-02",
     "price_store": "2027-01-02",
     "rf_store": "2026-10-22",
-    "marketing": "2027-01-01"
+    "marketing": "2027-01-02"
   },
   "robots": {
     "www.tsuchiya.co.jp": {
@@ -128,7 +128,7 @@
       "txt": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-admin/\r\n\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.xml\r\nSitemap: https://tsuchiyafudosan.jp/sitemap.rss\r\n\r\n"
     },
     "www.tsuchiyahome.jp": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "txt": "User-agent: *\nSitemap: https://www.tsuchiyahome.jp/sitemap.xml\n"
     },
     "www.hometopia.jp": {
@@ -4167,7 +4167,7 @@
     "marketing": {
       "sources": {
         "filings": {
-          "checked": "2027-01-01T10:55:04+09:00",
+          "checked": "2027-01-02T10:59:19+09:00",
           "ok": true,
           "detail": "83 values; 土屋ホールディングス: 広告宣伝費 not disclosed in FY ending 2025-10-31; 土屋ホールディングス FY ending 2017-10-31: order table not found; 日本ハウスホールディングス FY ending 2024-04-30: order table not found",
           "gaps": [
@@ -4177,12 +4177,12 @@
           ]
         },
         "tsuchiya_modelhouses": {
-          "checked": "2027-01-01T10:55:05+09:00",
+          "checked": "2027-01-02T10:59:21+09:00",
           "ok": true,
           "detail": "42 model houses"
         },
         "tsuchiya_events": {
-          "checked": "2027-01-01T10:55:09+09:00",
+          "checked": "2027-01-02T10:59:24+09:00",
           "ok": true,
           "detail": "141 events (7 completion/roof-raising)"
         },
@@ -6240,6 +6240,12 @@
       "run_id": "R-20270102-004813",
       "ended": "2027-01-02T00:49:36+09:00",
       "iterations": 21,
+      "attention": 0
+    },
+    {
+      "run_id": "R-20270102-105836",
+      "ended": "2027-01-02T11:00:37+09:00",
+      "iterations": 22,
       "attention": 0
     }
   ],
