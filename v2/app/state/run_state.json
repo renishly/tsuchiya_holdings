@@ -58,7 +58,7 @@
     "P9": {
       "status": "complete",
       "cursor": null,
-      "last_success": "2027-01-02T10:59:24+09:00",
+      "last_success": "2027-01-02T23:27:53+09:00",
       "fail_streak": 0
     }
   },
@@ -6247,13 +6247,19 @@
       "ended": "2027-01-02T11:00:37+09:00",
       "iterations": 22,
       "attention": 0
+    },
+    {
+      "run_id": "R-20270102-232717",
+      "ended": "2027-01-02T23:29:17+09:00",
+      "iterations": 20,
+      "attention": 0
     }
   ],
   "dashboard_sent": {
     "changelog": "v2.024",
     "research_summary": "2026-12-13-n284",
     "factor_monitor_removed": true,
-    "summary_report": "reports/summary_2026-12-17.html",
+    "summary_report": "reports/summary_2027-01-02.html",
     "old_debate_monitors_removed": true,
     "md_case": "2027-01-01T10:56:39+09:00",
     "skills": {
@@ -6432,8 +6438,8 @@
     "data_points": "3806867218c2"
   },
   "reports": {
-    "last_summary": "2026-12-17T23:23:50+09:00",
-    "latest_file": "reports/summary_2026-12-17.html"
+    "last_summary": "2027-01-02T23:29:08+09:00",
+    "latest_file": "reports/summary_2027-01-02.html"
   },
   "known_outages": {},
   "outage_history": [

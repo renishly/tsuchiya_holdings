@@ -123,8 +123,8 @@
   }
  ],
  "review_snapshot": {
-  "date": "2027-01-01T10:56+09:00",
-  "run_id": "R-20270101-105423",
+  "date": "2027-01-02T23:29+09:00",
+  "run_id": "R-20270102-232717",
   "values": {
    "average_valuated_price": 234.881,
    "target_pe": 11.4481,
@@ -155,7 +155,7 @@
    }
   }
  },
- "last_daily_review": "2026-12-19",
+ "last_daily_review": "2027-01-02",
  "consensus_snapshot": {
   "date": "2026-10-23T09:03+09:00",
   "run_id": "R-20261023-085922",
